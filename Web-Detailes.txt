@@ -1,0 +1,1804 @@
+========================================================================================
+BEYONDSURE INSURANCE BROKER WEBSITE - COMPLETE PROJECT & SECTION DIRECTORY
+========================================================================================
+Root Folder          : insurance-broker-website/
+Total HTML Pages     : 77
+Total Main Sections  : 871 top-level <section> blocks
+Total Sub-Sections   : 86 nested <section> blocks (clauses / tree / cover groups)
+Total Non-HTML Files : 460 (CSS, JS, images, icons/vendor, docs/config)
+
+PAGE & SECTION SUMMARY BY FOLDER
+----------------------------------------------------------------------------------------
+  (root)         |  3 pages |  22 sections (+ 8 nested sub-sections)  --  ROOT PAGES
+  insurance/     | 25 pages | 373 sections (+ 9 nested sub-sections)  --  PERSONAL INSURANCE (insurance/)
+  business/      | 17 pages | 242 sections (+ 2 nested sub-sections)  --  BUSINESS INSURANCE (business/)
+  claims/        |  7 pages |  63 sections (+ 3 nested sub-sections)  --  CLAIMS (claims/)
+  services/      |  7 pages |  58 sections  --  SERVICES (services/)
+  resources/     |  7 pages |  47 sections (+ 10 nested sub-sections)  --  RESOURCES (resources/)
+  company/       |  6 pages |  46 sections  --  COMPANY (company/)
+  legal/         |  5 pages |  20 sections (+ 54 nested sub-sections)  --  LEGAL (legal/)
+----------------------------------------------------------------------------------------
+  TOTAL          | 77 pages | 871 sections (+ 86 nested sub-sections)
+
+========================================================================================
+PART 1 : COMPLETE NON-HTML PROJECT FILES & ASSETS
+========================================================================================
+
+[Root Configuration, SEO & Documentation Files]
+  - README.md
+  - robots.txt
+  - sitemap.xml
+  - Web-Detailes.txt (this file)
+
+[Stylesheets - assets/css/ (4 files)]
+  - assets/css/pages.css
+  - assets/css/responsive.css
+  - assets/css/style.css
+  - assets/css/themes.css
+
+[Scripts - assets/js/ (2 files)]
+  - assets/js/main.js
+  - assets/js/theme.js
+
+[Brand Logos - assets/images/logo/ (3 files)]
+  - assets/images/logo/favicon.svg
+  - assets/images/logo/logo-light.svg
+  - assets/images/logo/logo.svg
+
+[Insurer Partner Logos - assets/images/insurers/ (12 files)]
+  - assets/images/insurers/bajaj-allianz.webp
+  - assets/images/insurers/care-health.png
+  - assets/images/insurers/hdfc-ergo.svg
+  - assets/images/insurers/hdfc-life.svg
+  - assets/images/insurers/icici-lombard.svg
+  - assets/images/insurers/lic.png
+  - assets/images/insurers/max-life.svg
+  - assets/images/insurers/new-india.svg
+  - assets/images/insurers/niva-bupa.jpg
+  - assets/images/insurers/sbi-life.svg
+  - assets/images/insurers/star-health.svg
+  - assets/images/insurers/tata-aig.png
+
+[Photos - assets/images/photos/ (408 files)]
+  - assets/images/photos/adviser-client-table.jpg
+  - assets/images/photos/adviser-reviewing.jpg
+  - assets/images/photos/advisor-clients-talking.jpg
+  - assets/images/photos/advisor-customer-sitting.jpg
+  - assets/images/photos/advisor-going-car.jpg
+  - assets/images/photos/advisor-standing-desk.jpg
+  - assets/images/photos/advisor-white-blazer.jpg
+  - assets/images/photos/aerial-construction-site.jpg
+  - assets/images/photos/aerial-container-port.jpg
+  - assets/images/photos/aerial-road-network.jpg
+  - assets/images/photos/aerial-traffic-moving.jpg
+  - assets/images/photos/aircraft-flying-clear.jpg
+  - assets/images/photos/aircraft-flying-clouds.jpg
+  - assets/images/photos/aircraft-landing-airport.jpg
+  - assets/images/photos/aircraft-wing-clouds.jpg
+  - assets/images/photos/airport-departure-board.jpg
+  - assets/images/photos/All-Images.png
+  - assets/images/photos/ambulance-driving-down.jpg
+  - assets/images/photos/ambulance-driving-road.jpg
+  - assets/images/photos/assessor-inspecting.jpg
+  - assets/images/photos/battery-parts-orange.jpg
+  - assets/images/photos/black-spiral-notebook.jpg
+  - assets/images/photos/black-suv-parked.jpg
+  - assets/images/photos/boardroom-people-seated.jpg
+  - assets/images/photos/bright-garage-workshop.jpg
+  - assets/images/photos/bright-hospital-corridor.jpg
+  - assets/images/photos/bright-living-room.jpg
+  - assets/images/photos/bright-meeting-room.jpg
+  - assets/images/photos/bright-office-desks.jpg
+  - assets/images/photos/bright-white-treatment.jpg
+  - assets/images/photos/bus-stopped-city.jpg
+  - assets/images/photos/bus-terminal-many.jpg
+  - assets/images/photos/business-owner-advisor.jpg
+  - assets/images/photos/business-owner-working.jpg
+  - assets/images/photos/busy-aisle-store.jpg
+  - assets/images/photos/calculator-pen-resting.jpg
+  - assets/images/photos/calculator-pen-white.jpg
+  - assets/images/photos/calculator-resting-pile.jpg
+  - assets/images/photos/calendar-red-pushpins.jpg
+  - assets/images/photos/camera-laptop-desk.jpg
+  - assets/images/photos/car-carried-flatbed.jpg
+  - assets/images/photos/car-damaged-front.jpg
+  - assets/images/photos/car-dented-front.jpg
+  - assets/images/photos/car-driving-highway.jpg
+  - assets/images/photos/car-driving-road.jpg
+  - assets/images/photos/car-has-crashed.jpg
+  - assets/images/photos/car-has-run.jpg
+  - assets/images/photos/car-inspected-workshop.jpg
+  - assets/images/photos/car-parked-low.jpg
+  - assets/images/photos/car-stopped-long.jpg
+  - assets/images/photos/cargo-ship-loaded.jpg
+  - assets/images/photos/cargo-ship-sea.jpg
+  - assets/images/photos/cars-scooters.jpg
+  - assets/images/photos/charging-plug-inserted.jpg
+  - assets/images/photos/circuit-board.jpg
+  - assets/images/photos/Claim Support.jpg
+  - assets/images/photos/claim-support-advisers.jpg
+  - assets/images/photos/clean-bright-clinic.jpg
+  - assets/images/photos/closed-sign-hanging.jpg
+  - assets/images/photos/colleagues-celebrating.jpg
+  - assets/images/photos/colleagues-going-details.jpg
+  - assets/images/photos/colleagues-laptop.jpg
+  - assets/images/photos/colleagues-working-2.jpg
+  - assets/images/photos/colleagues-working-3.jpg
+  - assets/images/photos/colleagues-working.jpg
+  - assets/images/photos/construction-workers.jpg
+  - assets/images/photos/container-ship-crossing.jpg
+  - assets/images/photos/container-ship-port.jpg
+  - assets/images/photos/container-yard.jpg
+  - assets/images/photos/contract-documents-cup.jpg
+  - assets/images/photos/contractors-workers-site.jpg
+  - assets/images/photos/corridor-servers-data.jpg
+  - assets/images/photos/couple-consulting-with-doctor-medical-office_849898-25040_converted.jpg
+  - assets/images/photos/couple-going-insurance.jpg
+  - assets/images/photos/couple-going-loan.jpg
+  - assets/images/photos/couple-holding-laptop.jpg
+  - assets/images/photos/couple-planning-home.jpg
+  - assets/images/photos/couple-reviewing-papers.jpg
+  - assets/images/photos/couple-sitting-advisor.jpg
+  - assets/images/photos/couple-smartphone.jpg
+  - assets/images/photos/couple-smiling-home.jpg
+  - assets/images/photos/couple-walking-beach.jpg
+  - assets/images/photos/couple-walking-river.jpg
+  - assets/images/photos/Cover can change as the family grows.jpg
+  - assets/images/photos/coworkers-smiling-laptop.jpg
+  - assets/images/photos/crane-lifting-bridge.jpg
+  - assets/images/photos/customer-preparing-claim.jpg
+  - assets/images/photos/cyclist-riding-quiet.jpg
+  - assets/images/photos/damaged-car-carried.jpg
+  - assets/images/photos/delivery-rider.jpg
+  - assets/images/photos/desk-phone-customer.jpg
+  - assets/images/photos/digital-padlock-glowing.jpg
+  - assets/images/photos/distributor-warehouse.jpg
+  - assets/images/photos/doctor-checking-patient.jpg
+  - assets/images/photos/doctor-consulting-mother.jpg
+  - assets/images/photos/doctor-examining-young.jpg
+  - assets/images/photos/doctor-holding-clipboard.jpg
+  - assets/images/photos/doctor-nurses-work.jpg
+  - assets/images/photos/doctor-speaking-patient-2.jpg
+  - assets/images/photos/doctor-speaking-patient.jpg
+  - assets/images/photos/doctor-speaking-senior.jpg
+  - assets/images/photos/doctor-taking-elderly.jpg
+  - assets/images/photos/doctor-talking-patient-2.jpg
+  - assets/images/photos/doctor-talking-patient.jpg
+  - assets/images/photos/doctor-talking-pregnant.jpg
+  - assets/images/photos/doctor-white-coat.jpg
+  - assets/images/photos/double-decker-city.jpg
+  - assets/images/photos/driver-seated-car.jpg
+  - assets/images/photos/driver-sitting-cab.jpg
+  - assets/images/photos/driver-wheel-bus.jpg
+  - assets/images/photos/elderly-man-young.jpg
+  - assets/images/photos/elderly-woman-smiling.jpg
+  - assets/images/photos/electric-car-charged.jpg
+  - assets/images/photos/electric-scooters-parked.jpg
+  - assets/images/photos/employees-chatting.jpg
+  - assets/images/photos/employees-walking-bright.jpg
+  - assets/images/photos/employer-briefing-team.jpg
+  - assets/images/photos/employer-employee.jpg
+  - assets/images/photos/empty-damaged-industrial.jpg
+  - assets/images/photos/engineer-reviewing.jpg
+  - assets/images/photos/excavator-digging-earth.jpg
+  - assets/images/photos/expecting-mother-holding.jpg
+  - assets/images/photos/factory-workers-work.jpg
+  - assets/images/photos/Family Health Protection Under Umbrella.png
+  - assets/images/photos/family-car-driving.jpg
+  - assets/images/photos/family-cooking-home.jpg
+  - assets/images/photos/family-gathered-wooden.jpg
+  - assets/images/photos/family-home-lit.jpg
+  - assets/images/photos/family-posing-outdoors.jpg
+  - assets/images/photos/family-relaxing-bed.jpg
+  - assets/images/photos/family-sitting-couch.jpg
+  - assets/images/photos/family-sitting-home-2.jpg
+  - assets/images/photos/family-sitting-home.jpg
+  - assets/images/photos/family-standing-field.jpg
+  - assets/images/photos/family-travelling-car.jpg
+  - assets/images/photos/family-walking-beach.jpg
+  - assets/images/photos/family-young-children.jpg
+  - assets/images/photos/father-holding-baby-2.jpg
+  - assets/images/photos/father-holding-baby.jpg
+  - assets/images/photos/father-holding-young.jpg
+  - assets/images/photos/father-hugging-laughing.jpg
+  - assets/images/photos/finger-tracing-market.jpg
+  - assets/images/photos/forklift-moving.jpg
+  - assets/images/photos/fountain-pen-fill.jpg
+  - assets/images/photos/frequent-traveller.jpg
+  - assets/images/photos/front-car-checked.jpg
+  - assets/images/photos/generations-indian.jpg
+  - assets/images/photos/glass-jar-coins.jpg
+  - assets/images/photos/glass-office-towers.jpg
+  - assets/images/photos/goods-truck-carrying.jpg
+  - assets/images/photos/goods-truck-road.jpg
+  - assets/images/photos/graduate-cap-gown.jpg
+  - assets/images/photos/graduates-caps-gowns.jpg
+  - assets/images/photos/graduates-gowns-walking.jpg
+  - assets/images/photos/graduates-throwing-caps.jpg
+  - assets/images/photos/green-plant-growing.jpg
+  - assets/images/photos/guests-gathered-kitchen.jpg
+  - assets/images/photos/hand-filling-health.jpg
+  - assets/images/photos/hand-holding-house.jpg
+  - assets/images/photos/hand-holding-tablet.jpg
+  - assets/images/photos/hand-marking-off.jpg
+  - assets/images/photos/hand-sketching-plans.jpg
+  - assets/images/photos/hands-completing-signing.jpg
+  - assets/images/photos/hands-held-gesture.jpg
+  - assets/images/photos/hands-holding-smartphone.jpg
+  - assets/images/photos/hands-holding-tablet.jpg
+  - assets/images/photos/hands-passing-car.jpg
+  - assets/images/photos/hands-typing-laptop.jpg
+  - assets/images/photos/hands-typing-message.jpg
+  - assets/images/photos/hands-working-laptop.jpg
+  - assets/images/photos/happy-family-enjoying.jpg
+  - assets/images/photos/happy-family-sitting.jpg
+  - assets/images/photos/happy-team-employees.jpg
+  - assets/images/photos/hatchback-parked-quiet.jpg
+  - assets/images/photos/health-card-stethoscope.jpg
+  - assets/images/photos/healthcare-worker-gloves.jpg
+  - assets/images/photos/home-kitchen-utensils.jpg
+  - assets/images/photos/hooded-person-forcing.jpg
+  - assets/images/photos/hospital-corridor.jpg
+  - assets/images/photos/hospital-room-bed.jpg
+  - assets/images/photos/hospital-ward-beds.jpg
+  - assets/images/photos/hotel-bedroom-used.jpg
+  - assets/images/photos/house-garden-front.jpg
+  - assets/images/photos/How we help you choose health cover.jpg
+  - assets/images/photos/index.jpg
+  - assets/images/photos/indian-family-sitting.png
+  - assets/images/photos/indian-rupee-banknotes.jpg
+  - assets/images/photos/industrial-factory.jpg
+  - assets/images/photos/industrial-warehouse.jpg
+  - assets/images/photos/inside-retail-shop.jpg
+  - assets/images/photos/instrument-cluster-car.jpg
+  - assets/images/photos/insurance broker-agent.jpg
+  - assets/images/photos/jewellery-box-filled.jpg
+  - assets/images/photos/laptop-keyboard-lit.jpg
+  - assets/images/photos/laptop-screen-tidy.jpg
+  - assets/images/photos/laptop-tidy-work.jpg
+  - assets/images/photos/living-room-beige.jpg
+  - assets/images/photos/logistics-building.jpg
+  - assets/images/photos/luggage-conveyor-belt.jpg
+  - assets/images/photos/man-crutches-walking.jpg
+  - assets/images/photos/man-driving-auto.jpg
+  - assets/images/photos/man-fitting-tyre.jpg
+  - assets/images/photos/man-having-blood.jpg
+  - assets/images/photos/man-holding-glass.jpg
+  - assets/images/photos/man-holding-model.jpg
+  - assets/images/photos/man-resting-sofa.jpg
+  - assets/images/photos/man-reviewing-claim.jpg
+  - assets/images/photos/man-riding-motorcycle.jpg
+  - assets/images/photos/man-running-snack.jpg
+  - assets/images/photos/man-signing-contract.jpg
+  - assets/images/photos/man-signing-form.jpg
+  - assets/images/photos/man-working-desk.jpg
+  - assets/images/photos/many-open-books.jpg
+  - assets/images/photos/market-graph-rising.jpg
+  - assets/images/photos/mechanic-working-car.jpg
+  - assets/images/photos/mechanic-working-engine.jpg
+  - assets/images/photos/mechanic-working.jpg
+  - assets/images/photos/medic-bandaging-injured.jpg
+  - assets/images/photos/Medical costs reach every member.jpg
+  - assets/images/photos/medical-model-human.jpg
+  - assets/images/photos/medicines-stethoscope.jpg
+  - assets/images/photos/members-community.jpg
+  - assets/images/photos/men-safety-vests.jpg
+  - assets/images/photos/model-house-keys.jpg
+  - assets/images/photos/modern-open-office.jpg
+  - assets/images/photos/mother-child-smiling.jpg
+  - assets/images/photos/mother-children-doorway.jpg
+  - assets/images/photos/mother-holding-newborn.jpg
+  - assets/images/photos/mother-hugging-child.jpg
+  - assets/images/photos/mother-lifting-baby.jpg
+  - assets/images/photos/multi-storey-building.jpg
+  - assets/images/photos/neat-stack-books.jpg
+  - assets/images/photos/new-blue-car.jpg
+  - assets/images/photos/new-car-display.jpg
+  - assets/images/photos/new-cars-loaded.jpg
+  - assets/images/photos/new-red-car.jpg
+  - assets/images/photos/newborn-baby-sleeping.jpg
+  - assets/images/photos/No claim bonus.jpg
+  - assets/images/photos/nurse-attending-patient.jpg
+  - assets/images/photos/occupational-disease.jpg
+  - assets/images/photos/older-couple-home.jpg
+  - assets/images/photos/older-man-sitting.jpg
+  - assets/images/photos/open-monthly-planner.jpg
+  - assets/images/photos/open-office-desks.jpg
+  - assets/images/photos/open-passport-colourful.jpg
+  - assets/images/photos/Optional add-ons.jpg
+  - assets/images/photos/Optional add-ons.png
+  - assets/images/photos/orange-motorcycle-parked.jpg
+  - assets/images/photos/overturned-car-road.jpg
+  - assets/images/photos/padlock-keys-resting.jpg
+  - assets/images/photos/papers-pen-laid.jpg
+  - assets/images/photos/parcel-handed-person.jpg
+  - assets/images/photos/parent-child-studying.jpg
+  - assets/images/photos/parents-children.jpg
+  - assets/images/photos/parents-smiling-baby.jpg
+  - assets/images/photos/passengers-seated-inside.jpg
+  - assets/images/photos/pen-marking-last.jpg
+  - assets/images/photos/pen-resting-printed.jpg
+  - assets/images/photos/pen-writing-contract.jpg
+  - assets/images/photos/people-advisory-meeting.jpg
+  - assets/images/photos/people-comparing.jpg
+  - assets/images/photos/people-discussing-papers.jpg
+  - assets/images/photos/people-meeting-table.jpg
+  - assets/images/photos/people-meeting.jpg
+  - assets/images/photos/people-responding.jpg
+  - assets/images/photos/people-riding-scooters.jpg
+  - assets/images/photos/people-seated-listening.jpg
+  - assets/images/photos/people-shaking-hands-2.jpg
+  - assets/images/photos/people-shaking-hands-3.jpg
+  - assets/images/photos/people-shaking-hands.jpg
+  - assets/images/photos/people-signing-agreement.jpg
+  - assets/images/photos/people-signing-papers.jpg
+  - assets/images/photos/people-taking-notes.jpg
+  - assets/images/photos/people-talking-laptop.jpg
+  - assets/images/photos/people-talking-table.jpg
+  - assets/images/photos/people-talking.jpg
+  - assets/images/photos/people-working-busy.jpg
+  - assets/images/photos/people-working-factory.jpg
+  - assets/images/photos/person-driving-car.jpg
+  - assets/images/photos/person-filling-printed.jpg
+  - assets/images/photos/person-filling-proposal.jpg
+  - assets/images/photos/person-holding-bank.jpg
+  - assets/images/photos/person-holding-charging.jpg
+  - assets/images/photos/person-loading-boxes.jpg
+  - assets/images/photos/person-reading-newspaper.jpg
+  - assets/images/photos/person-reading-printed.jpg
+  - assets/images/photos/person-signing-paper.jpg
+  - assets/images/photos/person-signing-printed.jpg
+  - assets/images/photos/person-typing-laptop.jpg
+  - assets/images/photos/person-walking-down.jpg
+  - assets/images/photos/person-withdrawing-money.jpg
+  - assets/images/photos/person-working-laptop.jpg
+  - assets/images/photos/person-writing-laptop.jpg
+  - assets/images/photos/person-writing-notebook.jpg
+  - assets/images/photos/person-writing-notes.jpg
+  - assets/images/photos/piggy-bank-table.jpg
+  - assets/images/photos/Ploicy-renewal.jpg
+  - assets/images/photos/Pocket-Images.jpg
+  - assets/images/photos/Police-Support.jpg
+  - assets/images/photos/pregnant-woman-check.jpg
+  - assets/images/photos/printed-statement.jpg
+  - assets/images/photos/professional-walking.jpg
+  - assets/images/photos/professional-woman.jpg
+  - assets/images/photos/professional-writing.jpg
+  - assets/images/photos/professionals-different.jpg
+  - assets/images/photos/professionals-discussing.jpg
+  - assets/images/photos/professionals-reviewing.jpg
+  - assets/images/photos/quiet-white-clinical.jpg
+  - assets/images/photos/reading-glasses-resting.jpg
+  - assets/images/photos/red-fire-extinguisher.jpg
+  - assets/images/photos/red-mailbox-wooden.jpg
+  - assets/images/photos/red-motorcycle-parked.jpg
+  - assets/images/photos/retired-couple-sitting.jpg
+  - assets/images/photos/rider-helmet-motorcycle.jpg
+  - assets/images/photos/rider-wearing-red.jpg
+  - assets/images/photos/row-old-worn.jpg
+  - assets/images/photos/ruined-buildings-debris.jpg
+  - assets/images/photos/salesperson-talking.jpg
+  - assets/images/photos/school-books-apple.jpg
+  - assets/images/photos/scientist-working.jpg
+  - assets/images/photos/scooter-parked-wall.jpg
+  - assets/images/photos/security-privacy.jpg
+  - assets/images/photos/self-employed.jpg
+  - assets/images/photos/senior-couple-speaking.jpg
+  - assets/images/photos/servers-data-centre.jpg
+  - assets/images/photos/several-plan-papers.jpg
+  - assets/images/photos/shipping-containers.jpg
+  - assets/images/photos/shop-front-metal.jpg
+  - assets/images/photos/shopkeeper-standing.jpg
+  - assets/images/photos/signpost-yellow-arrows.jpg
+  - assets/images/photos/silver-car-parked.jpg
+  - assets/images/photos/silver-suitcase-handle.jpg
+  - assets/images/photos/Six checks before you.jpg
+  - assets/images/photos/six-colleagues-working.jpg
+  - assets/images/photos/smartphone-cracked.jpg
+  - assets/images/photos/smartphone-resting-table.jpg
+  - assets/images/photos/smiling-advisor-black.jpg
+  - assets/images/photos/smiling-driver-wheel.jpg
+  - assets/images/photos/smiling-man-wheelchair.jpg
+  - assets/images/photos/smiling-woman-wearing.jpg
+  - assets/images/photos/someone-ticking-off.jpg
+  - assets/images/photos/stack-policy-papers.jpg
+  - assets/images/photos/stack-thick-document.jpg
+  - assets/images/photos/stacks-documents-file.jpg
+  - assets/images/photos/stacks-gold-coins.jpg
+  - assets/images/photos/stethoscope-resting-2.jpg
+  - assets/images/photos/stethoscope-resting.jpg
+  - assets/images/photos/student-backpack-walking.jpg
+  - assets/images/photos/students-outside.jpg
+  - assets/images/photos/students-sitting.jpg
+  - assets/images/photos/study-desk-globe.jpg
+  - assets/images/photos/support-advisor-wearing-2.jpg
+  - assets/images/photos/support-advisor-wearing.jpg
+  - assets/images/photos/tablets-medicines.jpg
+  - assets/images/photos/tailor-work-workshop.jpg
+  - assets/images/photos/Talk to an advisor.jpg
+  - assets/images/photos/tall-warehouse-shelves-2.jpg
+  - assets/images/photos/tall-warehouse-shelves.jpg
+  - assets/images/photos/team-colleagues-working.jpg
+  - assets/images/photos/team-meeting-conference.jpg
+  - assets/images/photos/team-meeting-table.jpg
+  - assets/images/photos/team-standing-outdoors.jpg
+  - assets/images/photos/team-working-desks.jpg
+  - assets/images/photos/team-working-whiteboard.jpg
+  - assets/images/photos/team-workshop-notes.jpg
+  - assets/images/photos/technician-standing.jpg
+  - assets/images/photos/travel-items-map.jpg
+  - assets/images/photos/traveller-standing.jpg
+  - assets/images/photos/traveller-suitcase.jpg
+  - assets/images/photos/traveller-waiting-window.jpg
+  - assets/images/photos/travellers-luggage.jpg
+  - assets/images/photos/travellers-walking.jpg
+  - assets/images/photos/truck-driving-highway.jpg
+  - assets/images/photos/truck-driving-open.jpg
+  - assets/images/photos/trucks-driving-highway.jpg
+  - assets/images/photos/up-tall-office.jpg
+  - assets/images/photos/visitors-taj-mahal.jpg
+  - assets/images/photos/wage-roll-declaration.jpg
+  - assets/images/photos/warehouse-aisle-tall.jpg
+  - assets/images/photos/warehouse-floor-stacked.jpg
+  - assets/images/photos/What to check before you choose a policy.jpg
+  - assets/images/photos/white-car-parked.jpg
+  - assets/images/photos/white-electric-car-2.jpg
+  - assets/images/photos/white-electric-car.jpg
+  - assets/images/photos/woman-checking-stock.jpg
+  - assets/images/photos/woman-comparing-plans.jpg
+  - assets/images/photos/woman-comparing-policy.jpg
+  - assets/images/photos/woman-desk-reading.jpg
+  - assets/images/photos/woman-hospital-bed.jpg
+  - assets/images/photos/woman-reading-document.jpg
+  - assets/images/photos/woman-reading-paper.jpg
+  - assets/images/photos/woman-resting-hospital.jpg
+  - assets/images/photos/woman-signing-business.jpg
+  - assets/images/photos/woman-working-laptop.jpg
+  - assets/images/photos/woman-working-office.jpg
+  - assets/images/photos/woman-writing-notes.jpg
+  - assets/images/photos/women-sitting-sofa.jpg
+  - assets/images/photos/women-sitting-table.jpg
+  - assets/images/photos/women-working-office.jpg
+  - assets/images/photos/work-desk-documents.jpg
+  - assets/images/photos/worker-wearing-safety.jpg
+  - assets/images/photos/workers-blue-uniforms.jpg
+  - assets/images/photos/workers-walking.jpg
+  - assets/images/photos/yellow-wet-floor.jpg
+  - assets/images/photos/young-child-playing.jpg
+  - assets/images/photos/young-professional.jpg
+  - assets/images/photos/young-woman-sitting.jpg
+  - assets/images/photos/young-woman-smiling.jpg
+
+[Vendor Libraries - assets/vendor/ (18 files)]
+  - assets/vendor/aos/aos.css
+  - assets/vendor/aos/aos.js
+  - assets/vendor/bootstrap-icons/bootstrap-icons.min.css
+  - assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff
+  - assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2
+  - assets/vendor/bootstrap/bootstrap.bundle.min.js
+  - assets/vendor/bootstrap/bootstrap.min.css
+  - assets/vendor/fontawesome/css/all.min.css
+  - assets/vendor/fontawesome/webfonts/fa-brands-400.ttf
+  - assets/vendor/fontawesome/webfonts/fa-brands-400.woff2
+  - assets/vendor/fontawesome/webfonts/fa-regular-400.ttf
+  - assets/vendor/fontawesome/webfonts/fa-regular-400.woff2
+  - assets/vendor/fontawesome/webfonts/fa-solid-900.ttf
+  - assets/vendor/fontawesome/webfonts/fa-solid-900.woff2
+  - assets/vendor/fontawesome/webfonts/fa-v4compatibility.ttf
+  - assets/vendor/fontawesome/webfonts/fa-v4compatibility.woff2
+  - assets/vendor/gsap/gsap.min.js
+  - assets/vendor/gsap/ScrollTrigger.min.js
+
+[Reports, Research Notes & Tooling (6 files)]
+  - .claude/launch.json
+  - reports/Indian health service user flows.md
+  - research_notes/Indian health service user flows/dental.md
+  - research_notes/Indian health service user flows/gym_fitness.md
+  - research_notes/Indian health service user flows/lab_tests.md
+  - research_notes/Indian health service user flows/medicines.md
+
+========================================================================================
+PART 2 : COMPLETE PAGE & SECTION STRUCTURE (ALL 77 PAGES IN SEQUENCE)
+========================================================================================
+Note: Every HTML page also includes shared global UI blocks outside <main>:
+      Top Bar (.topbar), Header & Mega Menu (#siteHeader), Mobile Offcanvas (#mobileMenu),
+      Footer (.site-footer), Floating WhatsApp & Back-to-Top, Mobile Bar (.mobile-bar),
+      Request a Callback Modal (#callbackModal), and Cookie Notice (#cookieNotice).
+
+----------------------------------------------------------------------------------------
+GROUP : ROOT PAGES  [3 pages | 22 sections | 8 sub-sections]
+----------------------------------------------------------------------------------------
+
+[01] index.html
+     Title    : Insurance Broker for Families and Businesses | BeyondSure
+     Sections : 15
+       01. [Hero H4] Insurance explained clearly, with support that stays after you buy  {IRDAI Registered Insurance Broker}
+       02. [Layout C2 | bg-soft] Cover for every part of life and work  {Insurance categories}  (#cover-for-every-part-of-life-and-work)
+       03. [Layout C4 | bg-plain] Why work with an insurance broker?  {Why a broker}  (#why-work-with-an-insurance-broker)
+       04. [Layout SIG | bg-soft] Cover that fits where you are in life  {Life stages}  (#cover-that-fits-where-you-are-in-life)
+       05. [Layout S1 | bg-plain] Four simple steps, from first call to claim  {How we work}  (#four-simple-steps-from-first-call-to-claim)
+       06. [Layout C8 | bg-band] Business insurance, grouped by what you need to protect  {For businesses}  (#business-insurance-grouped-by-what-you-need-to-protect)
+       07. [Layout C3 | bg-soft] Our support does not stop at the policy document  {After you buy}  (#our-support-does-not-stop-at-the-policy-document)
+       08. [Layout O3 | bg-plain] At claim time, we guide. The insurer decides.  {Claim guidance}  (#at-claim-time-we-guide-the-insurer-decides)
+       09. [Layout O2 | bg-soft] A knowledgeable guide, not a sales pitch  {Talk to an advisor}  (#a-knowledgeable-guide-not-a-sales-pitch)
+       10. [Layout C7 | bg-plain] What you can expect from us  {Why people trust us}  (#what-you-can-expect-from-us)
+       11. [Layout FREE | bg-soft] Insurers we work with  {Insurer partners}  (#insurers-we-work-with)
+       12. [Layout C1 | bg-plain] Guides and articles in plain language  {Learn before you buy}  (#guides-and-articles-in-plain-language)
+       13. [Layout F2 | bg-soft] Questions people ask us first  {FAQs}  (#questions-people-ask-us-first)
+       14. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       15. [Layout A1 | bg-plain] Not sure where to start? Talk to an advisor  {Talk to us}  (#a1)
+
+[02] 404.html
+     Title    : Page Not Found | BeyondSure
+     Sections : 4
+       01. [Hero H1] We could not find the page you were looking for  {Error 404}
+       02. [Layout SIG | bg-plain] Three good places to start again  {Find your way}  (#three-good-places-to-start-again)
+       03. [Layout C1 | bg-soft] Pages people often need  {Popular pages}  (#pages-people-visit-most)
+       04. [Layout A3 | bg-plain] Tell us what you were looking for  {Still stuck?}  (#a3)
+
+[03] sitemap.html
+     Title    : Site Map | BeyondSure
+     Sections : 3 + 8 sub-sections
+       01. [Hero H6] Every page on this site, in one place  {Site Map}
+       02. [Layout SIG | bg-soft] All pages, group by group  {The full tree}  (#all-pages-group-by-group)
+           02.01 [Sub-section] Home and Utility 3 pages
+           02.02 [Sub-section] Insurance 25 pages
+           02.03 [Sub-section] Business 19 pages
+           02.04 [Sub-section] Claims 7 pages
+           02.05 [Sub-section] Services 7 pages
+           02.06 [Sub-section] Resources 7 pages
+           02.07 [Sub-section] Company 6 pages
+           02.08 [Sub-section] Legal 5 pages
+       03. [Layout A3 | bg-plain] Ask an advisor to point you to the right page  {Cannot find it?}  (#a3)
+
+----------------------------------------------------------------------------------------
+GROUP : PERSONAL INSURANCE (insurance/)  [25 pages | 373 sections | 9 sub-sections]
+----------------------------------------------------------------------------------------
+
+[04] insurance/index.html
+     Title    : All Insurance | BeyondSure
+     Sections : 10 + 4 sub-sections
+       01. [Hero H3] Every personal insurance cover, explained in one place  {All Insurance}
+       02. [Layout C2 | bg-soft] Insurance for every part of life  {Insurance categories}  (#insurance-for-every-part-of-life)
+       03. [Layout SIG | bg-plain] Where each cover fits  {Cover map}  (#cover-map)
+           03.01 [Sub-section] People
+           03.02 [Sub-section] Vehicles
+           03.03 [Sub-section] Home
+           03.04 [Sub-section] Travel
+       04. [Layout FREE | bg-soft] All personal insurance products  {Product catalogue}  (#catalogue)
+       05. [Layout C8 | bg-band] Why use a broker for personal insurance  {Why a broker}  (#why-use-a-broker-for-personal-insurance)
+       06. [Layout S4 | bg-plain] How to choose your cover in four steps  {How to choose}  (#how-to-choose-your-cover-in-four-steps)
+       07. [Layout NOTICE | bg-soft] Life plans with savings or market-linked parts  (#notice)
+       08. [Layout F1 | bg-plain] Questions about choosing insurance  {FAQs}  (#choosing-faqs)
+       09. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       10. [Layout A3 | bg-plain] Not sure where to begin? We will point you to the right page  {Talk to an advisor}  (#a3)
+
+[05] insurance/bike-insurance.html
+     Title    : Bike Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H1] Ride with the right cover and the right papers  {Bike insurance}
+       02. [Layout C1 | bg-plain] Who needs bike insurance, and what to look at  {Who it is for}  (#who-needs-bike-insurance-and-what-to-look-at)
+       03. [Layout O2 | bg-soft] What bike insurance is and what it pays for  {Bike insurance explained}  (#what-bike-insurance-is-and-what-it-pays-for)
+       04. [Layout T2 | bg-plain] Three ways to insure a bike  {Types of policy}  (#three-ways-to-insure-a-bike)
+       05. [Layout SIG | bg-soft] Five checks to make before you ride  {Before you ride}  (#five-checks-to-make-before-you-ride)
+       06. [Layout V3 | bg-plain] What bike insurance covers, and what it leaves out  (#what-bike-insurance-covers-and-what-it-leaves-out)
+       07. [Layout C3 | bg-soft] Why a bike needs its own careful cover  {Why it matters}  (#why-a-bike-needs-its-own-careful-cover)
+       08. [Layout K2 | bg-plain] Nine checks before you choose a bike policy  {Before you choose}  (#nine-checks-before-you-choose-a-bike-policy)
+       09. [Layout C5 | bg-soft] Add-ons riders commonly consider  {Add-ons and key clauses}  (#add-ons-riders-commonly-consider)
+       10. [Layout S2 | bg-plain] Claims, servicing and renewal  {After you buy}  (#claims-servicing-and-renewal)
+       11. [Layout C8 | bg-band] How we help riders  {How we help}  (#how-we-help-riders)
+       12. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F2 | bg-plain] Questions about bike insurance  {FAQs}  (#questions-about-bike-insurance)
+       14. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       15. [Layout A2 | bg-soft] Ready to talk through your bike policy?  (#a2)
+
+[06] insurance/car-insurance.html
+     Title    : Car Insurance | BeyondSure
+     Sections : 15 + 3 sub-sections
+       01. [Hero H8] Understand your car policy before you need to use it
+       02. [Layout O2 | bg-soft] What car insurance is and what it is built from  {Car insurance explained}  (#what-car-insurance-is-and-what-it-is-built-from)
+       03. [Layout T2 | bg-plain] Three kinds of car policy  {Types of policy}  (#three-kinds-of-car-policy)
+       04. [Layout C4 | bg-band] Why a car policy is worth reading carefully  {Why it matters}  (#why-a-car-policy-is-worth-reading-carefully)
+       05. [Layout SIG | bg-plain] Where each part of the policy sits on your car  {Anatomy of a car policy}  (#where-each-part-of-the-policy-sits-on-your-car)
+           05.01 [Sub-section] Required by law The third-party base
+           05.02 [Sub-section] Your choice Own damage to your car
+           05.03 [Sub-section] Where offered Common add-ons
+       06. [Layout V3 | bg-soft] What a car policy covers, and what it leaves out  (#what-a-car-policy-covers-and-what-it-leaves-out)
+       07. [Layout K2 | bg-plain] Ten checks before you choose a car policy  {Before you choose}  (#ten-checks-before-you-choose-a-car-policy)
+       08. [Layout C2 | bg-soft] Which car owners need which cover  {Who it is for}  (#which-car-owners-need-which-cover)
+       09. [Layout C1 | bg-plain] Add-ons people commonly consider for a car  {Add-ons and key clauses}  (#add-ons-people-commonly-consider-for-a-car)
+       10. [Layout C5 | bg-soft] How we help with your car policy  {How we help}  (#how-we-help-with-your-car-policy)
+       11. [Layout S1 | bg-plain] Claims, servicing and renewal for your car  {After you buy}  (#claims-servicing-and-renewal-for-your-car)
+       12. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F2 | bg-plain] Questions about car insurance  {FAQs}  (#questions-about-car-insurance)
+       14. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       15. [Layout A1 | bg-plain] Choosing a car policy? Talk to an advisor first  {Talk to us}  (#a1)
+
+[07] insurance/child-plans.html
+     Title    : Child Plans | BeyondSure
+     Sections : 16
+       01. [Hero H5] Child plans that look ahead to school, college and beyond
+       02. [Layout C1 | bg-plain] Who usually considers a child plan  {Who it is for}  (#who-usually-considers-a-child-plan)
+       03. [Layout O2 | bg-soft] What a child plan is  {What it is}  (#what-a-child-plan-is)
+       04. [Layout T2 | bg-plain] Three common ways to plan for a child  {Types and options}  (#three-common-ways-to-plan-for-a-child)
+       05. [Layout SIG | bg-soft] From the first premium to the first job  {Milestone line}  (#from-the-first-premium-to-the-first-job)
+       06. [Layout V3 | bg-plain] What child plans generally cover, and what they do not  {Cover and limits}  (#what-child-plans-generally-cover-and-what-they-do-not)
+       07. [Layout C3 | bg-soft] Why planning early helps  {Why it matters}  (#why-planning-early-helps)
+       08. [Layout K2 | bg-plain] What to check before you choose a child plan  {Before you choose}  (#what-to-check-before-you-choose-a-child-plan)
+       09. [Layout C5 | bg-soft] Clauses and riders that shape a child plan  {Key clauses}  (#clauses-and-riders-that-shape-a-child-plan)
+       10. [Layout S2 | bg-plain] Servicing, benefits and claims  {After you buy}  (#servicing-benefits-and-claims)
+       11. [Layout C8 | bg-band] How we help you plan for a child  {How we help}  (#how-we-help-you-plan-for-a-child)
+       12. [Layout NOTICE | bg-soft] Important disclosure  (#notice)
+       13. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       14. [Layout F2 | bg-soft] Child plan questions, answered  {FAQs}  (#child-plan-faqs)
+       15. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       16. [Layout A2 | bg-soft] Planning for your child? Let us explain the options  (#a2)
+
+[08] insurance/critical-illness-insurance.html
+     Title    : Critical Illness Insurance Explained | BeyondSure
+     Sections : 15
+       01. [Hero H6] Critical illness cover: a fixed benefit that works beside your health policy  {Critical Illness Insurance}
+       02. [Layout C8 | bg-band] Who critical illness insurance is for  {Who it is for}  (#who-critical-illness-insurance-is-for)
+       03. [Layout O1 | bg-plain] What is critical illness insurance?  {What it is}  (#what-is-critical-illness-insurance)
+       04. [Layout V2 | bg-soft] What critical illness insurance covers, and what it does not  {Cover and limits}  (#what-critical-illness-insurance-covers-and-what-it-does-not)
+       05. [Layout C7 | bg-plain] Why critical illness cover matters  {Why it matters}  (#why-critical-illness-cover-matters)
+       06. [Layout SIG | bg-soft] What each cover pays for, and how they work together  {Two lanes}  (#what-each-cover-pays-for-and-how-they-work-together)
+       07. [Layout T4 | bg-plain] Types of critical illness cover  {Types and options}  (#types-of-critical-illness-cover)
+       08. [Layout C3 | bg-soft] Key clauses and optional features  {Key clauses}  (#key-clauses-and-optional-features)
+       09. [Layout S2 | bg-plain] If a diagnosis happens: claims and renewal  {After you buy}  (#if-a-diagnosis-happens-claims-and-renewal)
+       10. [Layout C1 | bg-soft] How we help with critical illness cover  {How we help}  (#how-we-help-with-critical-illness-cover)
+       11. [Layout K3 | bg-plain] What to check before you choose a plan  {Before you decide}  (#what-to-check-before-you-choose-a-plan)
+       12. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F1 | bg-plain] Frequently asked questions  {FAQs}  (#f1)
+       14. [Layout P1 | bg-soft] Need help with a claim?  (#p1)
+       15. [Layout A3 | bg-plain] Wondering whether this cover suits you? Ask an advisor  {Have a question?}  (#a3)
+
+[09] insurance/electric-vehicle-insurance.html
+     Title    : Electric Vehicle Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H6] Insure the battery, motor and charger , not only the body  {Electric vehicle insurance}
+       02. [Layout C4 | bg-plain] Why electric vehicles need a closer look  {Why it matters}  (#why-electric-vehicles-need-a-closer-look)
+       03. [Layout O3 | bg-soft] What electric vehicle insurance is  {The basics}  (#what-electric-vehicle-insurance-is)
+       04. [Layout SIG | bg-plain] Four parts that matter most, and the cover that may apply  {Anatomy of an electric vehicle}  (#four-parts-that-matter-most-and-the-cover-that-may-apply)
+       05. [Layout T1 | bg-soft] Types of electric vehicle policy and what they mean  {Types of policy}  (#types-of-electric-vehicle-policy-and-what-they-mean)
+       06. [Layout V1 | bg-plain] What is generally covered, and what is not  {Cover and limits}  (#what-is-generally-covered-and-what-is-not)
+       07. [Layout C9 | bg-soft] Who this page is for  {Who it is for}  (#who-this-page-is-for)
+       08. [Layout C5 | bg-plain] Add-ons that may apply to an electric vehicle  {Add-ons and key clauses}  (#add-ons-that-may-apply-to-an-electric-vehicle)
+       09. [Layout K3 | bg-soft] Six questions to ask before you choose  {Before you choose}  (#ev-checks)
+       10. [Layout C2 | bg-plain] How we help with electric vehicle cover  {How we help}  (#how-we-help-with-electric-vehicle-cover)
+       11. [Layout S2 | bg-band] Claims, servicing and renewal  {After you buy}  (#claims-servicing-and-renewal)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F2 | bg-soft] Questions about electric vehicle insurance  {FAQs}  (#questions-about-electric-vehicle-insurance)
+       14. [Layout P3 | bg-soft] Need help with a claim?  (#p3)
+       15. [Layout A2 | bg-soft] Thinking of insuring an electric vehicle?  (#a2)
+
+[10] insurance/family-health-insurance.html
+     Title    : Family Health Insurance: Floater and Individual | BeyondSure
+     Sections : 15
+       01. [Hero H2] Health cover for the whole family, shared or separate  {Family Health Insurance}
+       02. [Layout C1 | bg-soft] Who family health insurance suits  {Who it is for}  (#who-family-health-insurance-suits)
+       03. [Layout O2 | bg-plain] What is a family health plan?  {The basics}  (#what-is-a-family-health-plan)
+       04. [Layout T2 | bg-band] Three common ways to cover a family  {Types and options}  (#three-common-ways-to-cover-a-family)
+       05. [Layout SIG | bg-plain] Individual covers and a family floater, compared  {Side by side}  (#individual-covers-and-a-family-floater-compared)
+       06. [Layout V3 | bg-soft] What a family health plan usually covers, and what it does not  {Cover and limits}  (#what-a-family-health-plan-usually-covers-and-what-it-does-not)
+       07. [Layout C3 | bg-plain] Why a family needs health cover  {Why it matters}  (#why-a-family-needs-health-cover)
+       08. [Layout K2 | bg-soft] What to check before you choose a family plan  {Before you decide}  (#what-to-check-before-you-choose-a-family-plan)
+       09. [Layout C5 | bg-plain] Clauses and add-ons that matter to a family  {Key clauses and add-ons}  (#clauses-and-add-ons-that-matter-to-a-family)
+       10. [Layout S2 | bg-band] From a hospital admission to renewal  {After you buy}  (#from-a-hospital-admission-to-renewal)
+       11. [Layout C8 | bg-plain] How we help your family choose  {How we help}  (#how-we-help-your-family-choose)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F2 | bg-soft] Frequently asked questions  {FAQs}  (#f2)
+       14. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       15. [Layout A2 | bg-soft] Let us look at your family's cover together  (#a2)
+
+[11] insurance/health-insurance-portability.html
+     Title    : Health Insurance Portability | BeyondSure
+     Sections : 15
+       01. [Hero H4] Health insurance portability: move insurers and ask for credit for time served  {Health Insurance Portability}
+       02. [Layout O3 | bg-plain] What is health insurance portability?  {The basics}  (#what-is-health-insurance-portability)
+       03. [Layout SIG | bg-soft] Your portability path, before renewal  {Portability path}  (#your-portability-path-before-renewal)
+       04. [Layout V2 | bg-plain] What can move with you, and what cannot  {What carries over}  (#what-can-move-with-you-and-what-cannot)
+       05. [Layout C2 | bg-soft] Why people consider portability  {Why it matters}  (#why-people-consider-portability)
+       06. [Layout T4 | bg-plain] Key clauses that decide the outcome  {Key clauses}  (#key-clauses-that-decide-the-outcome)
+       07. [Layout C4 | bg-soft] Who should consider portability  {Who it is for}  (#who-should-consider-portability)
+       08. [Layout C3 | bg-plain] How we help you port your policy  {How we help}  (#how-we-help-you-port-your-policy)
+       09. [Layout C5 | bg-soft] Types of portability  {Types and options}  (#types-of-portability)
+       10. [Layout K3 | bg-plain] What to check before you port  {Before you decide}  (#what-to-check-before-you-port)
+       11. [Layout S4 | bg-soft] Claims, servicing and renewal after you port  {After you port}  (#claims-servicing-and-renewal-after-you-port)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F1 | bg-soft] Frequently asked questions  {FAQs}  (#f1)
+       14. [Layout P1 | bg-soft] Need help with a claim?  (#p1)
+       15. [Layout A3 | bg-plain] Thinking of moving your health policy? Talk to an advisor  {Have a question?}  (#a3)
+
+[12] insurance/health-insurance.html
+     Title    : Health Insurance for Individuals and Families | BeyondSure
+     Sections : 15
+       01. [Hero H1] Health cover explained in plain words , before you choose  {Health Insurance}
+       02. [Layout O1 | bg-plain] What health insurance does for you  {What it is}  (#what-health-insurance-does-for-you)
+       03. [Layout C1 | bg-soft] Why health cover matters, and where to read next  {Why it matters}  (#why-health-cover-matters-and-where-to-read-next)
+       04. [Layout V1 | bg-plain] What health insurance generally covers, and what it does not  {Cover and limits}  (#what-health-insurance-generally-covers-and-what-it-does-not)
+       05. [Layout SIG | bg-soft] Read a policy through five labelled fields  {Anatomy of a health policy}  (#read-a-policy-through-five-labelled-fields)
+       06. [Layout T1 | bg-plain] Types of health insurance plans  {Types and options}  (#types-of-health-insurance-plans)
+       07. [Layout C7 | bg-soft] Who health insurance is for  {Who it is for}  (#who-health-insurance-is-for)
+       08. [Layout C2 | bg-plain] Clauses and add-ons that change what you receive  {Key clauses and add-ons}  (#clauses-and-add-ons-that-change-what-you-receive)
+       09. [Layout K1 | bg-soft] What to check before you choose a policy  {Before you decide}  (#what-to-check-before-you-choose-a-policy)
+       10. [Layout C4 | bg-plain] How we help you choose health cover  {How we help}  (#how-we-help-you-choose-health-cover)
+       11. [Layout S1 | bg-band] Claims, servicing and renewal  {After you buy}  (#claims-servicing-and-renewal)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F1 | bg-soft] Frequently asked questions  {FAQs}  (#f1)
+       14. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       15. [Layout A1 | bg-plain] Not sure which health cover fits? Talk to an advisor  {Talk to us}  (#a1)
+
+[13] insurance/home-insurance.html
+     Title    : Home Insurance | BeyondSure
+     Sections : 15 + 2 sub-sections
+       01. [Hero H4] Cover for your home and everything you keep in it  {Home Insurance}
+       02. [Layout C1 | bg-plain] Who should think about home insurance  {Who it is for}  (#who-should-think-about-home-insurance)
+       03. [Layout O2 | bg-soft] What home insurance is  {Overview}  (#what-home-insurance-is)
+       04. [Layout T2 | bg-plain] Three ways to choose your cover  {Options}  (#three-ways-to-choose-your-cover)
+       05. [Layout SIG | bg-soft] What the policy sees when it looks inside your home  {Inside a home}  (#what-the-policy-sees-when-it-looks-inside-your-home)
+           05.01 [Sub-section] Structure
+           05.02 [Sub-section] Contents
+       06. [Layout V3 | bg-plain] What home insurance generally covers, and what it does not  {Cover and limits}  (#what-home-insurance-generally-covers-and-what-it-does-not)
+       07. [Layout C3 | bg-soft] Why a home deserves its own cover  {Why it matters}  (#why-a-home-deserves-its-own-cover)
+       08. [Layout K2 | bg-plain] What to check before you choose a home policy  {Before you choose}  (#what-to-check-before-you-choose-a-home-policy)
+       09. [Layout C5 | bg-soft] Add-ons that extend a home policy  {Add-ons}  (#add-ons-that-extend-a-home-policy)
+       10. [Layout S2 | bg-plain] Claims, servicing and renewal  {After you buy}  (#claims-servicing-and-renewal)
+       11. [Layout C8 | bg-band] How we help with home insurance  {How we help}  (#how-we-help-with-home-insurance)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F2 | bg-soft] Home insurance questions answered  {FAQs}  (#home-insurance-questions-answered)
+       14. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       15. [Layout A2 | bg-soft] Talk through your home cover with an advisor  (#a2)
+
+[14] insurance/international-travel-insurance.html
+     Title    : International Travel Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H3] Know what your plan covers before you board  {International travel insurance}
+       02. [Layout O3 | bg-soft] What international travel insurance is  {The basics}  (#what-international-travel-insurance-is)
+       03. [Layout SIG | bg-plain] What to check for each part of the world  {Destination notes}  (#what-to-check-for-each-part-of-the-world)
+       04. [Layout V2 | bg-soft] What an international plan generally covers, and what it does not  {Cover and limits}  (#what-an-international-plan-generally-covers-and-what-it-does-not)
+       05. [Layout C2 | bg-plain] Why a trip abroad is worth insuring  {Why it matters}  (#why-a-trip-abroad-is-worth-insuring)
+       06. [Layout T4 | bg-soft] Five clauses that shape an international plan  {Key clauses}  (#five-clauses-that-shape-an-international-plan)
+       07. [Layout C4 | bg-plain] Who should consider an international plan  {Who it is for}  (#who-should-consider-an-international-plan)
+       08. [Layout C3 | bg-soft] Support before you fly and after you return  {How we help}  (#support-before-you-fly-and-after-you-return)
+       09. [Layout T3 | bg-plain] Plans are often grouped by region  {Types of plan}  (#plans-are-often-grouped-by-region)
+       10. [Layout K3 | bg-soft] Six checks before you choose a plan  {Before you choose}  (#intl-checks)
+       11. [Layout S4 | bg-plain] Claims, servicing and renewal for trips abroad  {After you buy}  (#claims-servicing-and-renewal-for-trips-abroad)
+       12. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F1 | bg-plain] Questions about cover abroad  {FAQs}  (#f1)
+       14. [Layout P3 | bg-soft] Need help with a claim?  (#p3)
+       15. [Layout A3 | bg-plain] Heading abroad soon? Talk to an advisor  {Have a question?}  (#a3)
+
+[15] insurance/life-insurance.html
+     Title    : Life Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H3] Life insurance for the people who depend on you  {Life Insurance}
+       02. [Layout C9 | bg-plain] Five kinds of life insurance, five different reasons  {The five life paths}  (#five-kinds-of-life-insurance-five-different-reasons)
+       03. [Layout O4 | bg-soft] What life insurance is, in plain words  {What it is}  (#what-life-insurance-is-in-plain-words)
+       04. [Layout C3 | bg-plain] Who usually looks at life insurance  {Who it is for}  (#who-usually-looks-at-life-insurance)
+       05. [Layout V1 | bg-soft] What life insurance generally covers, and what it does not  {Cover and limits}  (#what-life-insurance-generally-covers-and-what-it-does-not)
+       06. [Layout SIG | bg-plain] Who depends on you ?  {Start here}  (#who-depends-on-you)
+       07. [Layout C6 | bg-soft] Riders and clauses worth knowing  {Riders and clauses}  (#riders-clauses)
+       08. [Layout T1 | bg-plain] The five plan types at a glance  {Types of life plans}  (#the-five-plan-types-at-a-glance)
+       09. [Layout C7 | bg-soft] How we help you sort through life insurance  {How we help}  (#how-we-help-you-sort-through-life-insurance)
+       10. [Layout S3 | bg-plain] After you buy: premiums, changes and claims  {After you buy}  (#after-you-buy-premiums-changes-and-claims)
+       11. [Layout K1 | bg-soft] What to check before you choose a life plan  {Before you choose}  (#what-to-check-before-you-choose-a-life-plan)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F3 | bg-soft] Life insurance questions, answered  {FAQs}  (#life-insurance-questions-answered)
+       14. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       15. [Layout A2 | bg-soft] Not sure which life plan fits your family?  (#a2)
+
+[16] insurance/maternity-health-cover.html
+     Title    : Maternity Health Cover and Newborn Benefits | BeyondSure
+     Sections : 15
+       01. [Hero H7] Maternity and newborn cover: plan before you plan a baby  {Maternity Health Cover}
+       02. [Layout O4 | bg-plain] What is maternity cover?  {The basics}  (#what-is-maternity-cover)
+       03. [Layout C2 | bg-soft] Who maternity cover is for  {Who it is for}  (#who-maternity-cover-is-for)
+       04. [Layout SIG | bg-plain] Maternity cover, from planning to newborn  {Maternity timeline}  (#maternity-cover-from-planning-to-newborn)
+       05. [Layout V2 | bg-soft] What maternity cover generally includes, and what it does not  {Cover and limits}  (#what-maternity-cover-generally-includes-and-what-it-does-not)
+       06. [Layout C6 | bg-plain] Why plan maternity cover early  {Why it matters}  (#why-plan-maternity-cover-early)
+       07. [Layout C5 | bg-soft] Where maternity cover comes from  {Types and options}  (#where-maternity-cover-comes-from)
+       08. [Layout C7 | bg-plain] Key clauses to read in the policy  {Key clauses}  (#key-clauses-to-read-in-the-policy)
+       09. [Layout K2 | bg-soft] What to check before you choose a plan  {Before you decide}  (#what-to-check-before-you-choose-a-plan)
+       10. [Layout C9 | bg-plain] How we help you plan  {How we help}  (#how-we-help-you-plan)
+       11. [Layout S3 | bg-soft] Claims, servicing and renewal  {After you buy}  (#claims-servicing-and-renewal)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F3 | bg-soft] Frequently asked questions  {FAQs}  (#f3)
+       14. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       15. [Layout A1 | bg-plain] Planning a baby? Talk to an advisor about maternity cover  {Talk to us}  (#a1)
+
+[17] insurance/motor-add-on-covers.html
+     Title    : Motor Add-on Covers | BeyondSure
+     Sections : 15
+       01. [Hero H7] Add-ons fill the gaps a standard motor policy leaves open  {Motor add-on covers}
+       02. [Layout C7 | bg-soft] Who should look at add-ons  {Who it is for}  (#who-should-look-at-add-ons)
+       03. [Layout O4 | bg-plain] What a motor add-on is  {The basics}  (#what-a-motor-add-on-is)
+       04. [Layout SIG | bg-soft] Pick your situation, see the add-ons people usually consider  {Add-on match board}  (#pick-your-situation-see-the-add-ons-people-usually-consider)
+       05. [Layout V3 | bg-plain] What add-ons usually add, and what they do not change  (#what-add-ons-usually-add-and-what-they-do-not-change)
+       06. [Layout T4 | bg-soft] Five clauses to read in every add-on  {Key clauses}  (#five-clauses-to-read-in-every-add-on)
+       07. [Layout C8 | bg-band] Why add-ons matter on the day of a claim  {Why it matters}  (#why-add-ons-matter-on-the-day-of-a-claim)
+       08. [Layout K1 | bg-plain] What to check before you pay for an add-on  {Before you choose}  (#what-to-check-before-you-pay-for-an-add-on)
+       09. [Layout C5 | bg-soft] Four groups of add-ons  {Types of add-on}  (#four-groups-of-add-ons)
+       10. [Layout C4 | bg-plain] How we help you choose add-ons  {How we help}  (#how-we-help-you-choose-add-ons)
+       11. [Layout S4 | bg-band] Claims, servicing and renewal with add-ons  {After you buy}  (#claims-servicing-and-renewal-with-add-ons)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F3 | bg-soft] Questions about motor add-ons  {FAQs}  (#questions-about-motor-add-ons)
+       14. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       15. [Layout A3 | bg-plain] Not sure which add-ons you need? Ask an advisor  {Talk to an advisor}  (#a3)
+
+[18] insurance/motor-insurance.html
+     Title    : Motor Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H2] The right motor cover starts with the vehicle you drive  {Motor insurance}
+       02. [Layout O3 | bg-plain] What motor insurance is, and where to read next  {Motor insurance}  (#what-motor-insurance-is-and-where-to-read-next)
+       03. [Layout SIG | bg-soft] Choose your vehicle, see the cover it usually needs  {Which cover for which vehicle}  (#choose-your-vehicle-see-the-cover-it-usually-needs)
+       04. [Layout V2 | bg-plain] What a motor policy generally covers, and what it does not  {Cover and limits}  (#what-a-motor-policy-generally-covers-and-what-it-does-not)
+       05. [Layout C2 | bg-band] Why every vehicle owner needs a motor policy  {Why it matters}  (#why-every-vehicle-owner-needs-a-motor-policy)
+       06. [Layout T4 | bg-plain] Five terms that shape every motor claim  {Key clauses}  (#five-terms-that-shape-every-motor-claim)
+       07. [Layout C4 | bg-soft] Who needs which kind of motor policy  {Who it is for}  (#who-needs-which-kind-of-motor-policy)
+       08. [Layout C3 | bg-plain] Guidance before you buy and after you claim  {How we help}  (#guidance-before-you-buy-and-after-you-claim)
+       09. [Layout C5 | bg-soft] Four ways a motor policy can be set up  {Types of policy}  (#four-ways-a-motor-policy-can-be-set-up)
+       10. [Layout K3 | bg-plain] Six checks before you choose a motor policy  {Before you choose}  (#motor-checks)
+       11. [Layout S4 | bg-band] Claims, servicing and renewal for motor cover  {After you buy}  (#claims-servicing-and-renewal-for-motor-cover)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F1 | bg-soft] Frequently asked questions  {FAQs}  (#f1)
+       14. [Layout P3 | bg-soft] Need help with a claim?  (#p3)
+       15. [Layout A3 | bg-plain] Not sure which motor policy fits? Talk to an advisor  {Talk to an advisor}  (#a3)
+
+[19] insurance/personal-accident-insurance.html
+     Title    : Personal Accident Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H1] A defined benefit when an accident changes what you can earn  {Personal Accident Insurance}
+       02. [Layout O2 | bg-soft] What personal accident insurance is  {Overview}  (#what-personal-accident-insurance-is)
+       03. [Layout T2 | bg-plain] Choose how the benefit is built  {Options}  (#choose-how-the-benefit-is-built)
+       04. [Layout C4 | bg-band] Why an accident cover matters  {Why it matters}  (#why-an-accident-cover-matters)
+       05. [Layout SIG | bg-plain] Four benefits, from the most serious outcome to a temporary one  {The benefit ladder}  (#four-benefits-from-the-most-serious-outcome-to-a-temporary-one)
+       06. [Layout V3 | bg-soft] What personal accident insurance covers, and what it does not  {Cover and limits}  (#what-personal-accident-insurance-covers-and-what-it-does-not)
+       07. [Layout K2 | bg-plain] What to check before you choose  {Before you choose}  (#what-to-check-before-you-choose)
+       08. [Layout C2 | bg-soft] Who should consider personal accident cover  {Who it is for}  (#who-should-consider-personal-accident-cover)
+       09. [Layout C1 | bg-plain] Riders and clauses that change the cover  {Add-ons and clauses}  (#riders-and-clauses-that-change-the-cover)
+       10. [Layout C5 | bg-soft] How we help with personal accident cover  {How we help}  (#how-we-help-with-personal-accident-cover)
+       11. [Layout S1 | bg-plain] Claims, servicing and renewal  {After you buy}  (#claims-servicing-and-renewal)
+       12. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F2 | bg-plain] Personal accident insurance questions answered  {FAQs}  (#personal-accident-insurance-questions-answered)
+       14. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       15. [Layout A1 | bg-plain] Unsure how much accident cover you need? Ask an advisor  {Talk to us}  (#a1)
+
+[20] insurance/pocket-insurance.html
+     Title    : Pocket Insurance: Focused Protection | BeyondSure
+     Sections : 14
+       01. [Hero H7] Small covers for one specific risk at a time  {Pocket Insurance: Focused Protection}
+       02. [Layout C9 | bg-plain] Why small covers exist  {Why it matters}  (#why-small-covers-exist)
+       03. [Layout O4 | bg-soft] What pocket insurance is  {Overview}  (#what-pocket-insurance-is)
+       04. [Layout C3 | bg-plain] Who small covers suit  {Who it is for}  (#who-small-covers-suit)
+       05. [Layout V1 | bg-soft] What small covers usually pay for, and what they leave out  {Cover and limits}  (#what-small-covers-usually-pay-for-and-what-they-leave-out)
+       06. [Layout C6 | bg-soft] Clauses that decide whether a small cover pays  {Key clauses}  (#clauses-that-decide-whether-a-small-cover-pays)
+       07. [Layout PLANS | bg-plain] Pocket insurance plans we can help with  {Plans}  (#pocket-insurance-plans-we-can-help-with)
+       08. [Layout C7 | bg-soft] How we help with small covers  {How we help}  (#how-we-help-with-small-covers)
+       09. [Layout S3 | bg-plain] Claims, servicing and renewal for small covers  {After you buy}  (#claims-servicing-and-renewal-for-small-covers)
+       10. [Layout K1 | bg-soft] What to check before you choose a small cover  {Before you choose}  (#what-to-check-before-you-choose-a-small-cover)
+       11. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       12. [Layout F3 | bg-soft] Questions about small covers  {FAQs}  (#questions-about-small-covers)
+       13. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       14. [Layout A2 | bg-soft] Not sure a small cover is the right fit? Ask us  (#a2)
+
+[21] insurance/retirement-and-pension-plans.html
+     Title    : Retirement and Pension Plans | BeyondSure
+     Sections : 16
+       01. [Hero H8] Plan a steady income for the years after work stops
+       02. [Layout C7 | bg-soft] Who usually looks at a pension plan  {Who it is for}  (#who-usually-looks-at-a-pension-plan)
+       03. [Layout O4 | bg-plain] What retirement and pension plans are  {What they are}  (#what-retirement-and-pension-plans-are)
+       04. [Layout SIG | bg-soft] From build-up years to income years  {The bridge}  (#from-build-up-years-to-income-years)
+       05. [Layout V3 | bg-plain] What these plans generally provide, and what they do not  {Cover and limits}  (#what-these-plans-generally-provide-and-what-they-do-not)
+       06. [Layout T4 | bg-soft] Clauses that shape your retirement income  {Key clauses}  (#clauses-that-shape-your-retirement-income)
+       07. [Layout C8 | bg-band] Why a pension plan deserves attention  {Why it matters}  (#why-a-pension-plan-deserves-attention)
+       08. [Layout K1 | bg-plain] What to check before you choose  {Before you choose}  (#what-to-check-before-you-choose)
+       09. [Layout C5 | bg-soft] Four ways a pension plan can be built  {Types and options}  (#four-ways-a-pension-plan-can-be-built)
+       10. [Layout C4 | bg-plain] How we help with retirement planning  {How we help}  (#how-we-help-with-retirement-planning)
+       11. [Layout S4 | bg-band] Servicing, vesting and claims  {After you buy}  (#servicing-vesting-and-claims)
+       12. [Layout NOTICE | bg-plain] Important disclosure  (#notice)
+       13. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       14. [Layout F3 | bg-plain] Retirement plan questions, answered  {FAQs}  (#retirement-plan-questions-answered)
+       15. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       16. [Layout A3 | bg-plain] Planning for later years? Start the conversation  {Talk to an advisor}  (#a3)
+
+[22] insurance/savings-and-income-plans.html
+     Title    : Savings and Income Plans | BeyondSure
+     Sections : 16
+       01. [Hero H7] Savings and income plans for goals that have a date  {Savings and Income Plans}
+       02. [Layout C3 | bg-plain] Who savings and income plans suit  {Who it is for}  (#who-savings-and-income-plans-suit)
+       03. [Layout O1 | bg-soft] What savings and income plans are  {What they are}  (#what-savings-and-income-plans-are)
+       04. [Layout V2 | bg-plain] What these plans generally cover, and what they do not  {Cover and limits}  (#what-these-plans-generally-cover-and-what-they-do-not)
+       05. [Layout SIG | bg-soft] Inside a savings or income plan, band by band  {Plan anatomy}  (#inside-a-savings-or-income-plan-band-by-band)
+       06. [Layout C9 | bg-plain] Why savings and income plans matter  {Why it matters}  (#why-savings-and-income-plans-matter)
+       07. [Layout T2 | bg-soft] Three common designs  {Types and options}  (#three-common-designs)
+       08. [Layout C6 | bg-plain] Clauses that shape what you receive  {Key clauses}  (#key-clauses)
+       09. [Layout C1 | bg-band] How we help you with these plans  {How we help}  (#how-we-help-you-with-these-plans)
+       10. [Layout K2 | bg-plain] What to check before you choose  {Before you choose}  (#what-to-check-before-you-choose)
+       11. [Layout S1 | bg-soft] Servicing, benefits and claims  {After you buy}  (#servicing-benefits-and-claims)
+       12. [Layout NOTICE | bg-plain] Important disclosure  (#notice)
+       13. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       14. [Layout F1 | bg-plain] Savings and income plan questions, answered  {FAQs}  (#savings-faqs)
+       15. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       16. [Layout A2 | bg-soft] Have a goal and a date? Let us read the plan with you  (#a2)
+
+[23] insurance/senior-citizen-health-insurance.html
+     Title    : Health Insurance for Senior Citizens and Parents | BeyondSure
+     Sections : 15
+       01. [Hero H5] Health insurance for parents and seniors, with the right questions
+       02. [Layout C9 | bg-plain] Why health cover for parents matters  {Why it matters}  (#why-health-cover-for-parents-matters)
+       03. [Layout O4 | bg-soft] What is senior citizen health insurance?  {The basics}  (#what-is-senior-citizen-health-insurance)
+       04. [Layout C3 | bg-plain] Who senior health insurance is for  {Who it is for}  (#who-senior-health-insurance-is-for)
+       05. [Layout V1 | bg-soft] What senior health plans generally cover, and what they do not  {Cover and limits}  (#what-senior-health-plans-generally-cover-and-what-they-do-not)
+       06. [Layout SIG | bg-plain] Questions to ask before buying for your parents  {Questions board}  (#questions-to-ask-before-buying-for-your-parents)
+       07. [Layout C6 | bg-soft] Clauses that matter most for seniors  {Key clauses}  (#clauses-that-matter-most-for-seniors)
+       08. [Layout T1 | bg-plain] Ways to cover your parents  {Types and options}  (#ways-to-cover-your-parents)
+       09. [Layout C7 | bg-soft] How we help you choose for your parents  {How we help}  (#how-we-help-you-choose-for-your-parents)
+       10. [Layout S3 | bg-plain] At claim time and at renewal  {After you buy}  (#at-claim-time-and-at-renewal)
+       11. [Layout K1 | bg-soft] A checklist before you decide  {Before you decide}  (#a-checklist-before-you-decide)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F3 | bg-soft] Frequently asked questions  {FAQs}  (#f3)
+       14. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       15. [Layout A2 | bg-soft] Choosing cover for your parents? Talk it through with us  (#a2)
+
+[24] insurance/student-travel-insurance.html
+     Title    : Student Travel Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H8] Study abroad knowing what your cover pays for
+       02. [Layout O1 | bg-plain] What student travel insurance is  {The basics}  (#what-student-travel-insurance-is)
+       03. [Layout C1 | bg-band] Why students need to look at cover early  {Why it matters}  (#why-students-need-to-look-at-cover-early)
+       04. [Layout V1 | bg-plain] What a student plan may cover, and what it usually does not  {Cover and limits}  (#what-a-student-plan-may-cover-and-what-it-usually-does-not)
+       05. [Layout SIG | bg-soft] Six notes to pin up before you leave  {Student checklist board}  (#six-notes-to-pin-up-before-you-leave)
+       06. [Layout T1 | bg-plain] Four kinds of cover a student may come across  {Types of cover}  (#four-kinds-of-cover-a-student-may-come-across)
+       07. [Layout C7 | bg-soft] Who a student plan is for  {Who it is for}  (#who-a-student-plan-is-for)
+       08. [Layout C2 | bg-plain] Benefits and clauses that matter to students  {Key clauses}  (#benefits-and-clauses-that-matter-to-students)
+       09. [Layout K1 | bg-soft] What to check before you choose a student plan  {Before you choose}  (#what-to-check-before-you-choose-a-student-plan)
+       10. [Layout C4 | bg-plain] How we help students and parents  {How we help}  (#how-we-help-students-and-parents)
+       11. [Layout S1 | bg-soft] Claims, servicing and renewal for students  {After you buy}  (#claims-servicing-and-renewal-for-students)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F1 | bg-soft] Student travel questions  {FAQs}  (#f1)
+       14. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       15. [Layout A1 | bg-plain] Going abroad to study? Talk to an advisor  {Talk to us}  (#a1)
+
+[25] insurance/term-insurance.html
+     Title    : Term Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H4] Term insurance: pure protection for the people who rely on you  {Term Insurance}
+       02. [Layout O1 | bg-soft] What term insurance is, and what it is not  {What it is}  (#what-term-insurance-is-and-what-it-is-not)
+       03. [Layout C1 | bg-plain] Why term insurance matters  {Why it matters}  (#why-term-insurance-matters)
+       04. [Layout V1 | bg-soft] What a term plan generally covers, and what it does not  {Cover and limits}  (#what-a-term-plan-generally-covers-and-what-it-does-not)
+       05. [Layout SIG | bg-plain] The life of a term policy, from start to end  {Policy life line}  (#the-life-of-a-term-policy-from-start-to-end)
+       06. [Layout T1 | bg-soft] Types of term plans  {Types and options}  (#types-of-term-plans)
+       07. [Layout C7 | bg-plain] Who usually considers term insurance  {Who it is for}  (#who-usually-considers-term-insurance)
+       08. [Layout C2 | bg-soft] Riders you can add to a term plan  {Riders and add-ons}  (#riders-you-can-add-to-a-term-plan)
+       09. [Layout K1 | bg-plain] What to check before you apply  {Before you apply}  (#what-to-check-before-you-apply)
+       10. [Layout C4 | bg-band] How we help with term insurance  {How we help}  (#how-we-help-with-term-insurance)
+       11. [Layout S1 | bg-plain] Servicing and claims on a term plan  {After you buy}  (#servicing-and-claims-on-a-term-plan)
+       12. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F1 | bg-plain] Term insurance questions, answered  {FAQs}  (#term-faqs)
+       14. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       15. [Layout A1 | bg-plain] Not sure how much protection your family needs?  {Talk to us}  (#a1)
+
+[26] insurance/top-up-super-top-up.html
+     Title    : Top-Up and Super Top-Up Health Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H3] Add cover above your base policy with a top-up or super top-up  {Top-Up and Super Top-Up}
+       02. [Layout O2 | bg-soft] What are top-up and super top-up plans?  {The basics}  (#what-are-top-up-and-super-top-up-plans)
+       03. [Layout T2 | bg-plain] Top-up and super top-up: the two options  {Types and options}  (#top-up-and-super-top-up-the-two-options)
+       04. [Layout C4 | bg-band] Why a top-up is worth understanding  {Why it matters}  (#why-a-top-up-is-worth-understanding)
+       05. [Layout SIG | bg-plain] Base cover, deductible and top-up, drawn as layers  {Layer diagram}  (#base-cover-deductible-and-top-up-drawn-as-layers)
+       06. [Layout V3 | bg-soft] What a top-up usually covers, and what it does not  {Cover and limits}  (#what-a-top-up-usually-covers-and-what-it-does-not)
+       07. [Layout K2 | bg-plain] What to check before you choose a top-up  {Before you decide}  (#what-to-check-before-you-choose-a-top-up)
+       08. [Layout C2 | bg-soft] Who top-up cover is for  {Who it is for}  (#who-top-up-cover-is-for)
+       09. [Layout C1 | bg-plain] Key clauses to understand  {Key clauses}  (#key-clauses-to-understand)
+       10. [Layout C5 | bg-soft] How we help you choose a top-up  {How we help}  (#how-we-help-you-choose-a-top-up)
+       11. [Layout S1 | bg-plain] Claims, servicing and renewal  {After you buy}  (#claims-servicing-and-renewal)
+       12. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F2 | bg-plain] Frequently asked questions  {FAQs}  (#f2)
+       14. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       15. [Layout A1 | bg-plain] Wondering if a top-up suits you? Talk to an advisor  {Talk to us}  (#a1)
+
+[27] insurance/travel-insurance.html
+     Title    : Travel Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H1] Travel insurance for the moment a trip goes wrong  {Travel insurance}
+       02. [Layout O4 | bg-plain] What travel insurance is, and which page to read  {Start here}  (#what-travel-insurance-is-and-which-page-to-read)
+       03. [Layout C2 | bg-soft] Who should think about travel insurance  {Who it is for}  (#who-should-think-about-travel-insurance)
+       04. [Layout SIG | bg-plain] The cover that matters at each stage of a trip  {Trip journey map}  (#the-cover-that-matters-at-each-stage-of-a-trip)
+       05. [Layout V2 | bg-soft] What a travel plan generally covers, and what it does not  {Cover and limits}  (#what-a-travel-plan-generally-covers-and-what-it-does-not)
+       06. [Layout C6 | bg-plain] Why a trip is worth insuring  {Why it matters}  (#travel-why)
+       07. [Layout C5 | bg-soft] Types of travel plan  {Types of plan}  (#types-of-travel-plan)
+       08. [Layout C7 | bg-plain] Clauses and add-ons that change a travel plan  {Add-ons and key clauses}  (#clauses-and-add-ons-that-change-a-travel-plan)
+       09. [Layout K2 | bg-soft] Ten checks before you choose a travel plan  {Before you choose}  (#ten-checks-before-you-choose-a-travel-plan)
+       10. [Layout C9 | bg-plain] How we help before, during and after a trip  {How we help}  (#how-we-help-before-during-and-after-a-trip)
+       11. [Layout S3 | bg-soft] Claims, servicing and renewal for travel plans  {After you buy}  (#claims-servicing-and-renewal-for-travel-plans)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F3 | bg-soft] Questions about travel insurance  {FAQs}  (#questions-about-travel-insurance)
+       14. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       15. [Layout A1 | bg-plain] Planning a trip? Talk to an advisor first  {Talk to us}  (#a1)
+
+[28] insurance/ulip.html
+     Title    : Unit Linked Insurance Plans (ULIP) | BeyondSure
+     Sections : 16
+       01. [Hero H2] Understand a ULIP before you decide: cover plus market-linked funds  {Unit Linked Insurance Plans}
+       02. [Layout C8 | bg-band] Who may find a ULIP suitable  {Who it is for}  (#who-may-find-a-ulip-suitable)
+       03. [Layout O1 | bg-plain] What a ULIP is, in plain words  {What it is}  (#what-a-ulip-is-in-plain-words)
+       04. [Layout V2 | bg-soft] What a ULIP generally provides, and what it does not  {Cover and limits}  (#what-a-ulip-generally-provides-and-what-it-does-not)
+       05. [Layout C7 | bg-plain] Why it pays to understand a ULIP first  {Why it matters}  (#why-it-pays-to-understand-a-ulip-first)
+       06. [Layout SIG | bg-soft] One premium, two parts  {Two parts of a ULIP}  (#one-premium-two-parts)
+       07. [Layout T4 | bg-plain] Fund types you may be offered  {Types and options}  (#fund-types-you-may-be-offered)
+       08. [Layout C3 | bg-soft] Features you can use, and their conditions  {Key features}  (#features-you-can-use-and-their-conditions)
+       09. [Layout S2 | bg-plain] Servicing, statements and claims  {After you buy}  (#servicing-statements-and-claims)
+       10. [Layout C1 | bg-soft] How we help with a ULIP  {How we help}  (#how-we-help-with-a-ulip)
+       11. [Layout K3 | bg-plain] What to check before you choose a ULIP  {Before you choose}  (#ulip-checks)
+       12. [Layout NOTICE | bg-soft] Important disclosure for ULIPs  (#notice)
+       13. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       14. [Layout F1 | bg-soft] ULIP questions, answered  {FAQs}  (#ulip-faqs)
+       15. [Layout P3 | bg-soft] Need help with a claim?  (#p3)
+       16. [Layout A3 | bg-plain] Read the brochure with someone who explains it  {Talk to an advisor}  (#a3)
+
+----------------------------------------------------------------------------------------
+GROUP : BUSINESS INSURANCE (business/)  [17 pages | 242 sections | 2 sub-sections]
+----------------------------------------------------------------------------------------
+
+[29] business/index.html
+     Title    : Business Insurance for SMEs and Companies | BeyondSure
+     Sections : 11
+       01. [Hero H5] Business insurance that fits the way your business works
+       02. [Layout C5 | bg-plain] Business insurance, grouped by what it protects  {Explore by group}  (#business-insurance-grouped-by-what-it-protects)
+       03. [Layout SIG | bg-soft] Map the risks of your business  {Risk map}  (#map-the-risks-of-your-business)
+       04. [Layout C3 | bg-plain] Protection by need  (#protection-by-need)
+       05. [Layout C9 | bg-band] Start from your industry  {Industries}  (#start-from-your-industry)
+       06. [Layout O4 | bg-plain] Services for businesses beyond the policy  {Business services}  (#services-for-businesses-beyond-the-policy)
+       07. [Layout S2 | bg-soft] How we work with a business  {How we work}  (#how-we-work-with-a-business)
+       08. [Layout FORM | bg-plain] Tell us about your business  {Business enquiry}  (#tell-us-about-your-business)
+       09. [Layout F3 | bg-soft] Business insurance questions  {FAQs}  (#business-insurance-questions)
+       10. [Layout P3 | bg-soft] Need help with a claim?  (#p3)
+       11. [Layout A2 | bg-soft] Let us look at your business risks together  (#a2)
+
+[30] business/commercial-vehicle-insurance.html
+     Title    : Commercial Vehicle Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H7] Insurance for the vehicles that earn for your business  {Commercial Vehicle Insurance}
+       02. [Layout O1 | bg-plain] What commercial vehicle insurance is  {What it is}  (#what-commercial-vehicle-insurance-is)
+       03. [Layout C1 | bg-soft] Two kinds of vehicle, and why cover matters  {Choose your fleet}  (#two-kinds-of-vehicle-and-why-cover-matters)
+       04. [Layout V1 | bg-plain] What a commercial vehicle policy covers and what it does not  {Cover and limits}  (#what-a-commercial-vehicle-policy-covers-and-what-it-does-not)
+       05. [Layout SIG | bg-soft] Pick your fleet type and see its checks  {Fleet type}  (#pick-your-fleet-type-and-see-its-checks)
+       06. [Layout T1 | bg-plain] Policy types for commercial vehicles  {Types of policy}  (#policy-types-for-commercial-vehicles)
+       07. [Layout C7 | bg-soft] Who buys commercial vehicle insurance  {Who it is for}  (#who-buys-commercial-vehicle-insurance)
+       08. [Layout C2 | bg-plain] Add-ons and clauses worth knowing  {Add-ons and key clauses}  (#add-ons-and-clauses-worth-knowing)
+       09. [Layout K1 | bg-soft] What to check before you insure  {Before you choose}  (#what-to-check-before-you-insure)
+       10. [Layout C4 | bg-plain] How we help with commercial vehicle cover  {How we help}  (#how-we-help-with-commercial-vehicle-cover)
+       11. [Layout S1 | bg-band] After an accident, and at renewal  {Claims and renewal}  (#after-an-accident-and-at-renewal)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F1 | bg-soft] Commercial vehicle insurance questions  {FAQs}  (#commercial-vehicle-faqs)
+       14. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       15. [Layout A1 | bg-plain] Running trucks, taxis or buses? Talk to an advisor  {Talk to us}  (#a1)
+
+[31] business/cyber-insurance.html
+     Title    : Cyber Insurance for Businesses | BeyondSure
+     Sections : 15
+       01. [Hero H5] Know which cyber events your policy covers before an incident
+       02. [Layout O2 | bg-plain] What is cyber insurance?  {Overview}  (#what-is-cyber-insurance)
+       03. [Layout T2 | bg-soft] Ways cyber cover is arranged  {Types of cover}  (#ways-cyber-cover-is-arranged)
+       04. [Layout C4 | bg-plain] Why cyber cover matters to a business  {Why it matters}  (#why-cyber-cover-matters-to-a-business)
+       05. [Layout SIG | bg-soft] Five steps in a cyber incident, and what each side pays  {When an incident happens}  (#five-steps-in-a-cyber-incident-and-what-each-side-pays)
+       06. [Layout V3 | bg-plain] What cyber insurance generally covers  {Cover and limits}  (#what-cyber-insurance-generally-covers)
+       07. [Layout K2 | bg-soft] What to check before you choose  {Before you choose}  (#what-to-check-before-you-choose)
+       08. [Layout C2 | bg-plain] Which businesses should look at cyber cover?  {Who it is for}  (#which-businesses-should-look-at-cyber-cover)
+       09. [Layout C1 | bg-soft] Cover extensions worth asking about  {Extensions}  (#cover-extensions-worth-asking-about)
+       10. [Layout C5 | bg-plain] How we help at each stage  {How we help}  (#how-we-help-at-each-stage)
+       11. [Layout S1 | bg-band] Claims, servicing and renewal  {Claims and renewal}  (#claims-servicing-and-renewal)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F2 | bg-soft] Cyber insurance questions answered  {FAQs}  (#cyber-insurance-questions-answered)
+       14. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       15. [Layout A1 | bg-plain] Talk to an advisor before an incident, not after  {Talk to us}  (#a1)
+
+[32] business/employee-benefits.html
+     Title    : Employee Benefits Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H5] Employee benefits that support your team and meet your duties
+       02. [Layout O3 | bg-plain] The four covers behind an employee benefits plan  {Overview}  (#the-four-covers-behind-an-employee-benefits-plan)
+       03. [Layout SIG | bg-soft] Layers that build up into a complete benefit plan  {The benefit stack}  (#layers-that-build-up-into-a-complete-benefit-plan)
+       04. [Layout V2 | bg-plain] What employee benefit covers generally include  {Cover and limits}  (#what-employee-benefit-covers-generally-include)
+       05. [Layout C2 | bg-band] Why employers build a benefits plan  {Why it matters}  (#why-employers-build-a-benefits-plan)
+       06. [Layout T4 | bg-plain] Clauses that shape every group cover  {Key clauses}  (#clauses-that-shape-every-group-cover)
+       07. [Layout C4 | bg-soft] Which employers use employee benefits  {Who it is for}  (#which-employers-use-employee-benefits)
+       08. [Layout C3 | bg-plain] How we help you build and run the plan  {How we help}  (#how-we-help-you-build-and-run-the-plan)
+       09. [Layout C5 | bg-soft] Ways to structure the plan  {Options}  (#ways-to-structure-the-plan)
+       10. [Layout K3 | bg-plain] What to check before you choose  {Before you choose}  (#what-to-check-before-you-choose)
+       11. [Layout S4 | bg-band] Claims, servicing and renewal  {After you buy}  (#claims-servicing-and-renewal)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F1 | bg-soft] Employee benefits questions answered  {FAQs}  (#employee-benefits-questions-answered)
+       14. [Layout P3 | bg-soft] Need help with a claim?  (#p3)
+       15. [Layout A3 | bg-plain] Build a benefits plan that fits your team  {Plan the benefits}  (#a3)
+
+[33] business/employees-compensation-insurance.html
+     Title    : Employees' Compensation Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H3] Be ready for the legal cost of a workplace injury  {Employees' Compensation Insurance}
+       02. [Layout C8 | bg-band] Which employers need to think about this cover  {Who it is for}  (#which-employers-need-to-think-about-this-cover)
+       03. [Layout O1 | bg-soft] What employees' compensation insurance is  {Overview}  (#what-employees-compensation-insurance-is)
+       04. [Layout V2 | bg-plain] What the policy generally covers  {Cover and limits}  (#what-the-policy-generally-covers)
+       05. [Layout C7 | bg-soft] Why this cover matters to an employer  {Why it matters}  (#why-this-cover-matters-to-an-employer)
+       06. [Layout SIG | bg-plain] From a workplace injury to the policy response  {The employer duty flow}  (#from-a-workplace-injury-to-the-policy-response)
+       07. [Layout T4 | bg-soft] Parts of the policy, one by one  {Options}  (#parts-of-the-policy-one-by-one)
+       08. [Layout C3 | bg-plain] Clauses that shape the policy  {Key clauses}  (#clauses-that-shape-the-policy)
+       09. [Layout S2 | bg-soft] Claims, servicing and renewal  {After an incident}  (#claims-servicing-and-renewal)
+       10. [Layout C1 | bg-plain] How we help with this cover  {How we help}  (#how-we-help-with-this-cover)
+       11. [Layout K3 | bg-soft] What to check before you choose  {Before you choose}  (#what-to-check-before-you-choose)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F1 | bg-soft] Employees' compensation questions answered  {FAQs}  (#employees-compensation-questions-answered)
+       14. [Layout P3 | bg-soft] Need help with a claim?  (#p3)
+       15. [Layout A3 | bg-plain] Check how the law and the policy apply to your team  {Have a question?}  (#a3)
+
+[34] business/engineering-insurance.html
+     Title    : Engineering Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H1] Insurance for projects, from the first foundation to handover  {Engineering Insurance}
+       02. [Layout C9 | bg-plain] Why project cover matters  {Why it matters}  (#why-project-cover-matters)
+       03. [Layout O4 | bg-soft] Engineering insurance, explained simply  {What it is}  (#engineering-insurance-explained-simply)
+       04. [Layout C3 | bg-plain] Who needs engineering insurance  {Who it is for}  (#who-needs-engineering-insurance)
+       05. [Layout V1 | bg-soft] What engineering policies cover and what they do not  {Cover and limits}  (#what-engineering-policies-cover-and-what-they-do-not)
+       06. [Layout CARDS | bg-plain] The project life, stage by stage  {Where CAR and EAR apply}  (#the-project-life-bar)
+       07. [Layout C6 | bg-soft] Extensions and clauses worth knowing  {Add-ons and key clauses}  (#engineering-extensions)
+       08. [Layout T1 | bg-plain] CAR and EAR compared  {Types of cover}  (#car-and-ear-compared)
+       09. [Layout C7 | bg-soft] How we help with project cover  {How we help}  (#how-we-help-with-project-cover)
+       10. [Layout S3 | bg-plain] If there is a loss, and if the project runs late  {Claims and extensions}  (#if-there-is-a-loss-and-if-the-project-runs-late)
+       11. [Layout K1 | bg-soft] What to check before you choose  {Before you choose}  (#what-to-check-before-you-choose)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F3 | bg-soft] Engineering insurance questions  {FAQs}  (#engineering-insurance-questions)
+       14. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       15. [Layout A2 | bg-soft] Planning a project? Talk to an advisor early  (#a2)
+
+[35] business/fire-and-property-insurance.html
+     Title    : Fire and Property Insurance | BeyondSure
+     Sections : 14
+       01. [Hero H2] Cover for your building, machinery and stock, set at the right value  {Fire and Property Insurance}
+       02. [Layout O2 | bg-plain] Insurance for the physical assets your business runs on  {What it is}  (#insurance-for-the-physical-assets-your-business-runs-on)
+       03. [Layout T2 | bg-soft] Three ways to cover property risks  {Types of cover}  (#three-ways-to-cover-property-risks)
+       04. [Layout C4 | bg-plain] Why property cover matters to a business  {Why it matters}  (#why-property-cover-matters-to-a-business)
+       05. [Layout V3 | bg-plain] What property cover usually includes and excludes  {Cover and limits}  (#what-property-cover-usually-includes-and-excludes)
+       06. [Layout K2 | bg-soft] What to check before you choose  {Before you choose}  (#what-to-check-before-you-choose)
+       07. [Layout C2 | bg-plain] Who needs property insurance  {Who it is for}  (#who-needs-property-insurance)
+       08. [Layout C1 | bg-soft] Add-ons and clauses worth knowing  {Add-ons and key clauses}  (#add-ons-and-clauses-worth-knowing)
+       09. [Layout C5 | bg-plain] How we help with property cover  {How we help}  (#how-we-help-with-property-cover)
+       10. [Layout S1 | bg-band] If there is a loss, and when the policy renews  {Claims and renewal}  (#if-there-is-a-loss-and-when-the-policy-renews)
+       11. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       12. [Layout F2 | bg-soft] Fire and property insurance questions  {FAQs}  (#fire-and-property-insurance-questions)
+       13. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       14. [Layout A1 | bg-plain] Not sure your sum insured is right? Talk to an advisor  {Talk to us}  (#a1)
+
+[36] business/goods-carrying-vehicle-insurance.html
+     Title    : Goods Carrying Vehicle Insurance | BeyondSure
+     Sections : 15 + 2 sub-sections
+       01. [Hero H2] Insurance for the trucks and tempos that carry goods  {Goods Carrying Vehicle Insurance}
+       02. [Layout C9 | bg-plain] Why goods vehicle cover matters  {Why it matters}  (#why-goods-vehicle-cover-matters)
+       03. [Layout O4 | bg-soft] What goods carrying vehicle insurance is  {What it is}  (#what-goods-carrying-vehicle-insurance-is)
+       04. [Layout C3 | bg-plain] Who needs goods vehicle insurance  {Who it is for}  (#who-needs-goods-vehicle-insurance)
+       05. [Layout V1 | bg-soft] What a goods vehicle policy covers and what it does not  {Cover and limits}  (#what-a-goods-vehicle-policy-covers-and-what-it-does-not)
+       06. [Layout SIG | bg-plain] The vehicle and the goods are insured separately  {Two policies}  (#the-vehicle-and-the-goods-are-insured-separately)
+           06.01 [Sub-section] Protects the vehicle
+           06.02 [Sub-section] Can protect the goods
+       07. [Layout C6 | bg-soft] Add-ons and clauses worth knowing  {Add-ons and key clauses}  (#goods-extensions)
+       08. [Layout T1 | bg-plain] Policies around a goods vehicle  {Types of cover}  (#policies-around-a-goods-vehicle)
+       09. [Layout C7 | bg-soft] How we help with goods vehicle cover  {How we help}  (#how-we-help-with-goods-vehicle-cover)
+       10. [Layout S3 | bg-plain] After an accident, theft or fire  {Claims and renewal}  (#after-an-accident-theft-or-fire)
+       11. [Layout K1 | bg-soft] What to check before you choose  {Before you choose}  (#what-to-check-before-you-choose)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F3 | bg-soft] Goods vehicle insurance questions  {FAQs}  (#goods-vehicle-insurance-questions)
+       14. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       15. [Layout A2 | bg-soft] Talk through vehicle and goods cover together  (#a2)
+
+[37] business/group-health-insurance.html
+     Title    : Group Health Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H1] Health cover for your team and their families  {Group Health Insurance}
+       02. [Layout C3 | bg-soft] Which employers use group health cover  {Who it is for}  (#which-employers-use-group-health-cover)
+       03. [Layout O1 | bg-plain] What group health insurance is  {Overview}  (#what-group-health-insurance-is)
+       04. [Layout V2 | bg-soft] What group health insurance covers  {Cover and limits}  (#what-group-health-insurance-covers)
+       05. [Layout SIG | bg-plain] Group health cover through an employee's time with you  {The employee journey}  (#group-health-cover-through-an-employee-s-time-with-you)
+       06. [Layout C9 | bg-soft] Why employers arrange group health cover  {Why it matters}  (#why-employers-arrange-group-health-cover)
+       07. [Layout T2 | bg-plain] Ways to structure group health cover  {Options}  (#ways-to-structure-group-health-cover)
+       08. [Layout C6 | bg-soft] Clauses to understand in a group health policy  {Key clauses}  (#clauses-to-understand-in-a-group-health-policy)
+       09. [Layout C1 | bg-plain] How we help with group health cover  {How we help}  (#how-we-help-with-group-health-cover)
+       10. [Layout K2 | bg-soft] What to check before you choose a plan  {Before you choose}  (#what-to-check-before-you-choose-a-plan)
+       11. [Layout S1 | bg-plain] Claims, servicing and renewal  {After you buy}  (#claims-servicing-and-renewal)
+       12. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F1 | bg-plain] Group health insurance questions answered  {FAQs}  (#group-health-insurance-questions-answered)
+       14. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       15. [Layout A2 | bg-soft] Plan group health cover for your team  (#a2)
+
+[38] business/group-personal-accident-insurance.html
+     Title    : Group Personal Accident Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H2] Accident cover for your whole team, on duty or round the clock  {Group Personal Accident Insurance}
+       02. [Layout C7 | bg-plain] Which teams use group accident cover  {Who it is for}  (#which-teams-use-group-accident-cover)
+       03. [Layout O4 | bg-soft] What group personal accident insurance is  {Overview}  (#what-group-personal-accident-insurance-is)
+       04. [Layout SIG | bg-plain] When does the cover apply? 24 hour cover or on duty only  {The scope switch}  (#when-does-the-cover-apply-24-hour-cover-or-on-duty-only)
+       05. [Layout V3 | bg-soft] What group personal accident cover includes, and what it does not  {Cover and limits}  (#what-group-personal-accident-cover-includes-and-what-it-does-not)
+       06. [Layout T4 | bg-plain] Clauses that shape a group accident policy  {Key clauses}  (#clauses-that-shape-a-group-accident-policy)
+       07. [Layout C8 | bg-band] Why employers add group accident cover  {Why it matters}  (#why-employers-add-group-accident-cover)
+       08. [Layout K1 | bg-soft] What to check before you choose a plan  {Before you choose}  (#what-to-check-before-you-choose-a-plan)
+       09. [Layout C5 | bg-plain] Ways to build the benefit  {Options}  (#ways-to-build-the-benefit)
+       10. [Layout C4 | bg-band] How we help with group accident cover  {How we help}  (#how-we-help-with-group-accident-cover)
+       11. [Layout S4 | bg-plain] Claims, servicing and renewal  {After you buy}  (#claims-servicing-and-renewal)
+       12. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F3 | bg-plain] Group personal accident questions answered  {FAQs}  (#group-personal-accident-questions-answered)
+       14. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       15. [Layout A3 | bg-plain] Choose the right scope for your team  {Have a question?}  (#a3)
+
+[39] business/group-term-life-insurance.html
+     Title    : Group Term Life Insurance | BeyondSure
+     Sections : 14
+       01. [Hero H8] A sum assured for employees' families, arranged by the employer
+       02. [Layout O4 | bg-plain] What group term life insurance is  {Overview}  (#what-group-term-life-insurance-is)
+       03. [Layout C2 | bg-soft] Which groups use term life cover  {Who it is for}  (#which-groups-use-term-life-cover)
+       04. [Layout V2 | bg-soft] What group term life insurance covers  {Cover and limits}  (#what-group-term-life-insurance-covers)
+       05. [Layout C6 | bg-plain] Why employers arrange group term life  {Why it matters}  (#why-employers-arrange-group-term-life)
+       06. [Layout C5 | bg-soft] Types of group term life  {Options}  (#types-of-group-term-life)
+       07. [Layout C7 | bg-plain] Riders that can sit on a group term policy  {Add-ons}  (#riders-that-can-sit-on-a-group-term-policy)
+       08. [Layout K2 | bg-soft] What to check before you choose a plan  {Before you choose}  (#what-to-check-before-you-choose-a-plan)
+       09. [Layout C9 | bg-plain] How we help with group term life  {How we help}  (#how-we-help-with-group-term-life)
+       10. [Layout S3 | bg-soft] Claims, servicing and renewal  {After you buy}  (#claims-servicing-and-renewal)
+       11. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       12. [Layout F3 | bg-soft] Group term life questions answered  {FAQs}  (#group-term-life-questions-answered)
+       13. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       14. [Layout A1 | bg-plain] Set the right cover basis for your team  {Talk to us}  (#a1)
+
+[40] business/industries.html
+     Title    : Industries We Serve | BeyondSure
+     Sections : 8
+       01. [Hero H2] Business insurance that starts with your industry  {Industries We Serve}
+       02. [Layout O1 | bg-soft] Industries differ, and so do their risks  {Our approach}  (#industries-differ-and-so-do-their-risks)
+       03. [Layout SIG | bg-plain] Explore risks and covers by industry  {Industry explorer}  (#explore-risks-and-covers-by-industry)
+       04. [Layout S1 | bg-band] How we approach a new industry  {How we approach it}  (#how-we-approach-a-new-industry)
+       05. [Layout C7 | bg-plain] Related business services  {Related services}  (#related-business-services)
+       06. [Layout F1 | bg-soft] Industry insurance questions  {FAQs}  (#industries-faqs)
+       07. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       08. [Layout A1 | bg-plain] Tell us about your industry and your risks  {Talk to us}  (#a1)
+
+[41] business/marine-cargo-insurance.html
+     Title    : Marine Cargo Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H4] Cover for goods on the move, by road, rail, sea or air  {Marine Cargo Insurance}
+       02. [Layout C7 | bg-plain] Who needs marine cargo insurance  {Who it is for}  (#who-needs-marine-cargo-insurance)
+       03. [Layout O4 | bg-soft] Marine cargo insurance, in plain words  {What it is}  (#marine-cargo-insurance-in-plain-words)
+       04. [Layout SIG | bg-plain] Where the risks sit on the way  {Journey of a shipment}  (#where-the-risks-sit-on-the-way)
+       05. [Layout V3 | bg-soft] What cargo cover usually includes and excludes  {Cover and limits}  (#what-cargo-cover-usually-includes-and-excludes)
+       06. [Layout T4 | bg-plain] Clauses and extensions to know  {Clauses and add-ons}  (#clauses-and-extensions-to-know)
+       07. [Layout C8 | bg-band] Why cargo cover matters  {Why it matters}  (#why-cargo-cover-matters)
+       08. [Layout K1 | bg-soft] What to check before you choose  {Before you choose}  (#what-to-check-before-you-choose)
+       09. [Layout C5 | bg-plain] Ways to buy marine cargo cover  {Types of policy}  (#ways-to-buy-marine-cargo-cover)
+       10. [Layout C4 | bg-soft] How we help with cargo cover  {How we help}  (#how-we-help-with-cargo-cover)
+       11. [Layout S4 | bg-plain] If goods arrive damaged or do not arrive  {Claims and renewal}  (#if-goods-arrive-damaged-or-do-not-arrive)
+       12. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F3 | bg-plain] Marine cargo insurance questions  {FAQs}  (#marine-cargo-insurance-questions)
+       14. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       15. [Layout A3 | bg-plain] Talk to an advisor before the goods move  {Have a shipment to cover?}  (#a3)
+
+[42] business/passenger-carrying-vehicle-insurance.html
+     Title    : Passenger Carrying Vehicle Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H5] Insurance for taxis, auto-rickshaws and buses that carry passengers
+       02. [Layout C4 | bg-soft] Why passenger vehicle cover matters  {Why it matters}  (#why-passenger-vehicle-cover-matters)
+       03. [Layout O3 | bg-plain] What a passenger vehicle policy protects  {What it is}  (#what-a-passenger-vehicle-policy-protects)
+       04. [Layout SIG | bg-soft] Four kinds of passenger vehicle, four sets of checks  {Vehicle classes}  (#four-kinds-of-passenger-vehicle-four-sets-of-checks)
+       05. [Layout T1 | bg-plain] Policy options for passenger vehicles  {Types of policy}  (#policy-options-for-passenger-vehicles)
+       06. [Layout V1 | bg-soft] What a passenger vehicle policy covers and what it does not  {Cover and limits}  (#what-a-passenger-vehicle-policy-covers-and-what-it-does-not)
+       07. [Layout C9 | bg-plain] Who needs passenger vehicle cover  {Who it is for}  (#who-needs-passenger-vehicle-cover)
+       08. [Layout C5 | bg-soft] Add-ons and clauses worth knowing  {Add-ons and key clauses}  (#add-ons-and-clauses-worth-knowing)
+       09. [Layout K3 | bg-plain] What to check before you choose  {Before you choose}  (#passenger-checks)
+       10. [Layout C2 | bg-band] How we help with passenger vehicle cover  {How we help}  (#how-we-help-with-passenger-vehicle-cover)
+       11. [Layout S2 | bg-plain] After an accident, and at renewal  {Claims and renewal}  (#after-an-accident-and-at-renewal)
+       12. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F2 | bg-plain] Passenger vehicle insurance questions  {FAQs}  (#passenger-vehicle-insurance-questions)
+       14. [Layout P1 | bg-soft] Need help with a claim?  (#p1)
+       15. [Layout A2 | bg-soft] Carrying people for a living? Let us talk it through  (#a2)
+
+[43] business/professional-indemnity-insurance.html
+     Title    : Professional Indemnity Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H8] When advice goes wrong, professional indemnity helps you answer the claim
+       02. [Layout C1 | bg-soft] Who should consider professional indemnity?  {Who it is for}  (#who-should-consider-professional-indemnity)
+       03. [Layout O2 | bg-plain] What is professional indemnity insurance?  {Overview}  (#what-is-professional-indemnity-insurance)
+       04. [Layout T2 | bg-band] Ways professional indemnity is arranged  {Types of cover}  (#ways-professional-indemnity-is-arranged)
+       05. [Layout CARDS | bg-plain] How a professional claim moves from advice to policy  {From advice to claim}  (#how-a-professional-claim-moves-from-advice-to-policy)
+       06. [Layout V3 | bg-soft] What professional indemnity generally covers  {Cover and limits}  (#what-professional-indemnity-generally-covers)
+       07. [Layout C3 | bg-plain] Why professionals look at this cover  {Why it matters}  (#why-professionals-look-at-this-cover)
+       08. [Layout K2 | bg-soft] What to check before you choose  {Before you choose}  (#what-to-check-before-you-choose)
+       09. [Layout C5 | bg-plain] Four clauses worth understanding  {Key clauses}  (#four-clauses-worth-understanding)
+       10. [Layout S2 | bg-band] If a client makes a claim  {Claims and renewal}  (#if-a-client-makes-a-claim)
+       11. [Layout C8 | bg-plain] How we help with professional indemnity  {How we help}  (#how-we-help-with-professional-indemnity)
+       12. [Layout REL | bg-plain] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F2 | bg-soft] Professional indemnity questions answered  {FAQs}  (#professional-indemnity-questions-answered)
+       14. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       15. [Layout A2 | bg-soft] Talk through your professional risks with an advisor  (#a2)
+
+[44] business/sme-package-insurance.html
+     Title    : SME Package Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H7] One package policy for your shop, office or clinic  {SME Package Insurance}
+       02. [Layout C4 | bg-soft] Why small businesses choose a package  {Why it matters}  (#why-small-businesses-choose-a-package)
+       03. [Layout O3 | bg-plain] A package policy, explained in a minute  {What it is}  (#a-package-policy-explained-in-a-minute)
+       04. [Layout CARDS | bg-soft] Walk around a shop and see which section covers what  {Shop front}  (#walk-around-a-shop-and-see-which-section-covers-what)
+       05. [Layout T1 | bg-plain] Package sections at a glance  {Types of section}  (#package-sections)
+       06. [Layout V1 | bg-soft] What a package covers and what it does not  {Cover and limits}  (#what-a-package-covers-and-what-it-does-not)
+       07. [Layout C9 | bg-plain] Small businesses that often use a package  {Who it is for}  (#small-businesses-that-often-use-a-package)
+       08. [Layout C5 | bg-soft] Clauses and extensions to understand  {Clauses and extensions}  (#clauses-and-extensions-to-understand)
+       09. [Layout K3 | bg-plain] What to check before you choose a package  {Before you choose}  (#package-checks)
+       10. [Layout C2 | bg-band] How we help you choose and keep a package  {How we help}  (#how-we-help-you-choose-and-keep-a-package)
+       11. [Layout S2 | bg-plain] When something goes wrong, and at renewal  {Claims and renewal}  (#when-something-goes-wrong-and-at-renewal)
+       12. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F2 | bg-plain] SME package insurance questions  {FAQs}  (#sme-package-insurance-questions)
+       14. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       15. [Layout A2 | bg-soft] Talk through the sections your business needs  (#a2)
+
+[45] business/trade-credit-insurance.html
+     Title    : Trade Credit Insurance | BeyondSure
+     Sections : 15
+       01. [Hero H4] When a buyer does not pay, trade credit insurance responds  {Receivables Cover}
+       02. [Layout C3 | bg-soft] Who sells on credit and should look at this cover?  {Who it is for}  (#who-sells-on-credit-and-should-look-at-this-cover)
+       03. [Layout O1 | bg-plain] What is trade credit insurance?  {Overview}  (#what-is-trade-credit-insurance)
+       04. [Layout V2 | bg-soft] What trade credit insurance generally covers  {Cover and limits}  (#what-trade-credit-insurance-generally-covers)
+       05. [Layout SIG | bg-plain] From shipment to claim: an invoice ledger  {Follow one sale}  (#from-shipment-to-claim-an-invoice-ledger)
+       06. [Layout C9 | bg-soft] Why sellers on credit look at this cover  {Why it matters}  (#why-sellers-on-credit-look-at-this-cover)
+       07. [Layout T2 | bg-plain] Types of trade credit policy  {Types of cover}  (#types-of-trade-credit-policy)
+       08. [Layout C6 | bg-soft] Key clauses to understand  {Key clauses}  (#key-clauses)
+       09. [Layout C1 | bg-plain] How we help with trade credit cover  {How we help}  (#how-we-help-with-trade-credit-cover)
+       10. [Layout K2 | bg-soft] What to check before you choose  {Before you choose}  (#what-to-check-before-you-choose)
+       11. [Layout S1 | bg-plain] If a buyer does not pay  {Claims and renewal}  (#if-a-buyer-does-not-pay)
+       12. [Layout REL | bg-soft] Related insurance  {Keep exploring}  (#related-insurance)
+       13. [Layout F1 | bg-plain] Trade credit insurance questions answered  {FAQs}  (#faqs)
+       14. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       15. [Layout A2 | bg-soft] Talk to an advisor about your credit sales  (#a2)
+
+----------------------------------------------------------------------------------------
+GROUP : CLAIMS (claims/)  [7 pages | 63 sections | 3 sub-sections]
+----------------------------------------------------------------------------------------
+
+[46] claims/index.html
+     Title    : Claims Guidance and Support | BeyondSure
+     Sections : 11
+       01. [Hero H1] Know what happens at every step of a claim  {Claims}
+       02. [Layout SIG | bg-plain] The seven step claim path  {The claim path}  (#the-seven-step-claim-path)
+       03. [Layout T2 | bg-soft] What we do and what the insurer does  {Who does what}  (#what-we-do-and-what-the-insurer-does)
+       04. [Layout C1 | bg-plain] Claim guides by type of claim  {Claim guides}  (#claim-guides-by-type-of-claim)
+       05. [Layout C5 | bg-soft] Documents commonly needed, by type of claim  {Documents}  (#documents-commonly-needed-by-type-of-claim)
+       06. [Layout NOTICE | bg-plain] The insurer decides the claim  (#notice)
+       07. [Layout C8 | bg-band] If you disagree with a claim decision  {If you disagree}  (#if-you-disagree-with-a-claim-decision)
+       08. [Layout FORM | bg-soft] Ask us for claim guidance  {Claim guidance}  (#ask-us-for-claim-guidance)
+       09. [Layout F2 | bg-plain] Questions about claims  {FAQs}  (#questions-about-claims)
+       10. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       11. [Layout A2 | bg-soft] Unsure what to do next? Talk to an advisor  (#a2)
+
+[47] claims/business-claims.html
+     Title    : Business Claims Guide | BeyondSure
+     Sections : 9
+       01. [Hero H7] After a business loss, take the right first steps  {Business claims}
+       02. [Layout SIG | bg-plain] First steps after a loss  {First steps}  (#first-steps-after-a-loss)
+       03. [Layout O4 | bg-soft] The surveyor and loss assessor, and what they do  {Surveyor and loss assessor}  (#the-surveyor-and-loss-assessor-and-what-they-do)
+       04. [Layout T1 | bg-plain] Documents commonly asked for, by line of business  {Documents}  (#documents-commonly-asked-for-by-line-of-business)
+       05. [Layout C8 | bg-band] How we support a business claim  {Our support}  (#how-we-support-a-business-claim)
+       06. [Layout O2 | bg-plain] Need more than guidance? Claims consultancy for businesses  {Commercial clients}  (#need-more-than-guidance-claims-consultancy-for-businesses)
+       07. [Layout F1 | bg-soft] Business claim questions  {FAQs}  (#business-claims-faqs)
+       08. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       09. [Layout A2 | bg-soft] Had a loss at work? Talk to an advisor  (#a2)
+
+[48] claims/claim-support.html
+     Title    : Claim Support | BeyondSure
+     Sections : 9
+       01. [Hero H1] Guidance at claim time, from someone who knows your policy  {Claim Support}
+       02. [Layout S4 | bg-soft] What our claim support team does  {Our role}  (#what-our-claim-support-team-does)
+       03. [Layout SIG | bg-plain] Who does what, lane by lane  {Who does what}  (#who-does-what-lane-by-lane)
+       04. [Layout S1 | bg-band] If a claim is not moving, the path is clear  {Escalation path}  (#if-a-claim-is-not-moving-the-path-is-clear)
+       05. [Layout O2 | bg-plain] Claim Support is for personal policies  {Who we can help}  (#claim-support-is-for-personal-policies)
+       06. [Layout K1 | bg-soft] Keep a claim folder at home  {Be prepared}  (#keep-a-claim-folder-at-home)
+       07. [Layout F1 | bg-plain] Questions about claim support  {FAQs}  (#claim-support-faqs)
+       08. [Layout P1 | bg-soft] Read the guide for your claim  (#p1)
+       09. [Layout A1 | bg-plain] Tell us about your claim. We will guide you  {Talk to us}  (#a1)
+
+[49] claims/health-claims.html
+     Title    : Health Claims Guide | BeyondSure
+     Sections : 9
+       01. [Hero H2] Cashless or reimbursement, know your health claim route  {Health claims}
+       02. [Layout SIG | bg-plain] Cashless and reimbursement, side by side  {Two routes}  (#cashless-and-reimbursement-side-by-side)
+       03. [Layout O3 | bg-band] Cashless timelines, as per current IRDAI guidelines  {Cashless timelines}  (#cashless-timelines-as-per-current-irdai-guidelines)
+       04. [Layout C5 | bg-plain] What to do for planned, emergency and day-care treatment  {Types of admission}  (#what-to-do-for-planned-emergency-and-day-care-treatment)
+       05. [Layout K1 | bg-soft] Documents to keep ready for a health claim  {Documents}  (#documents-to-keep-ready-for-a-health-claim)
+       06. [Layout T4 | bg-plain] Why a payment may be lower than the hospital bill  {Before you are surprised}  (#why-a-payment-may-be-lower-than-the-hospital-bill)
+       07. [Layout F3 | bg-soft] Health claim questions  {FAQs}  (#health-claim-questions)
+       08. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       09. [Layout A1 | bg-plain] Admission planned? Talk to an advisor first  {Talk to us}  (#a1)
+
+[50] claims/life-claims.html
+     Title    : Life Claims Guide | BeyondSure
+     Sections : 8
+       01. [Hero H5] Life insurance claims, explained for nominees and families
+       02. [Layout SIG | bg-soft] The nominee's document folder  {Document folder}  (#the-nominee-s-document-folder)
+       03. [Layout O2 | bg-plain] The role of the nominee and legal heirs, in plain words  {Nominee and legal heirs}  (#the-role-of-the-nominee-and-legal-heirs-in-plain-words)
+       04. [Layout S4 | bg-band] How a life claim moves forward  {The steps}  (#how-a-life-claim-moves-forward)
+       05. [Layout C7 | bg-plain] Small steps that make a claim easier later  {Plan ahead}  (#small-steps-that-make-a-claim-easier-later)
+       06. [Layout F1 | bg-soft] Life claim questions  {FAQs}  (#life-claims-faqs)
+       07. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       08. [Layout A2 | bg-soft] Speak with someone who will listen and explain  (#a2)
+
+[51] claims/motor-claims.html
+     Title    : Motor Claims Guide | BeyondSure
+     Sections : 9
+       01. [Hero H4] After an accident, know what to do first  {Motor claims}
+       02. [Layout SIG | bg-plain] At the accident spot: do and do not  {At the accident spot}  (#at-the-accident-spot-do-and-do-not)
+       03. [Layout C5 | bg-soft] Own damage, theft and third-party claims  {Types of motor claim}  (#own-damage-theft-and-third-party-claims)
+       04. [Layout S2 | bg-plain] From survey to repair, step by step  {Survey and repair}  (#from-survey-to-repair-step-by-step)
+       05. [Layout T2 | bg-band] Two ways to pay for repairs  {Repair routes}  (#two-ways-to-pay-for-repairs)
+       06. [Layout K2 | bg-plain] Keep these papers ready  {Documents}  (#keep-these-papers-ready)
+       07. [Layout F2 | bg-soft] Motor claim questions  {FAQs}  (#motor-claim-questions)
+       08. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       09. [Layout A2 | bg-soft] Had an accident? Talk to an advisor  (#a2)
+
+[52] claims/travel-claims.html
+     Title    : Travel Claims Guide | BeyondSure
+     Sections : 8 + 3 sub-sections
+       01. [Hero H8] Something went wrong abroad? Here is what to do first
+       02. [Layout SIG | bg-plain] Your travel emergency card  {Emergency card}  (#your-abroad-emergency-card)
+           02.01 [Sub-section] 1 Call first
+           02.02 [Sub-section] 2 Keep with you
+           02.03 [Sub-section] 3 Send after you return
+       03. [Layout T2 | bg-band] Cashless abroad or reimbursement after you return  {Two routes}  (#cashless-abroad-or-reimbursement-after-you-return)
+       04. [Layout C6 | bg-plain] Four common travel claims, one by one  {Types of claim}  (#four-common-travel-claims-one-by-one)
+       05. [Layout V3 | bg-soft] What travel claims often include, and what they often leave out  {Before you claim}  (#what-travel-claims-often-include-and-what-they-often-leave-out)
+       06. [Layout F2 | bg-plain] Travel claim questions  {FAQs}  (#travel-claim-questions)
+       07. [Layout P1 | bg-soft] Need help with a claim?  (#p1)
+       08. [Layout A1 | bg-plain] Going abroad soon? Talk to an advisor  {Before you travel}  (#a1)
+
+----------------------------------------------------------------------------------------
+GROUP : SERVICES (services/)  [7 pages | 58 sections]
+----------------------------------------------------------------------------------------
+
+[53] services/index.html
+     Title    : Customer Services | BeyondSure
+     Sections : 8
+       01. [Hero H6] Help that continues after the policy is issued  {Customer services}
+       02. [Layout SIG | bg-soft] Find the right counter for where you are  {Service desk}  (#service-desk)
+       03. [Layout C2 | bg-plain] Every service, personal and business  {All services}  (#every-service-personal-and-business)
+       04. [Layout T1 | bg-soft] Which service for which need  {Which service}  (#which-service-for-which-need)
+       05. [Layout S1 | bg-plain] Four ways to start  {How to reach us}  (#four-ways-to-start)
+       06. [Layout F2 | bg-soft] Questions about our services  {FAQs}  (#questions-about-our-services)
+       07. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       08. [Layout A3 | bg-plain] Tell us where you are and we will point you  {Not sure which counter?}  (#a3)
+
+[54] services/advisor-support.html
+     Title    : Advisor Support | BeyondSure
+     Sections : 7
+       01. [Hero H1] Talk to an advisor who explains before you decide  {Advisor Support}
+       02. [Layout C5 | bg-plain] How an advisor can help you  {How we help}  (#how-an-advisor-can-help-you)
+       03. [Layout SIG | bg-soft] What a first conversation covers  {Your first conversation}  (#conversation-agenda)
+       04. [Layout K2 | bg-plain] What to keep ready  {Before you call}  (#what-to-keep-ready)
+       05. [Layout F2 | bg-soft] Questions about talking to an advisor  {FAQs}  (#advisor-faqs)
+       06. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       07. [Layout A1 | bg-plain] Ready to talk it through?  {Talk to us}  (#a1)
+
+[55] services/claims-consultancy.html
+     Title    : Claims Consultancy | BeyondSure
+     Sections : 9
+       01. [Hero H5] Claims consultancy for commercial general insurance claims
+       02. [Layout O4 | bg-plain] Businesses with commercial general insurance claims  {Who it is for}  (#businesses-with-commercial-general-insurance-claims)
+       03. [Layout SIG | bg-soft] From written mandate to the insurer's decision  {How an engagement runs}  (#engagement-strip)
+       04. [Layout C7 | bg-plain] What the consultancy includes  {What is included}  (#what-the-consultancy-includes)
+       05. [Layout V1 | bg-soft] What we do and what we do not do  {Clear roles}  (#what-we-do-and-what-we-do-not-do)
+       06. [Layout NOTICE | bg-plain] Written mandate and fee disclosure  (#notice)
+       07. [Layout F1 | bg-soft] Questions about claims consultancy  {FAQs}  (#consultancy-faqs)
+       08. [Layout P2 | bg-plain] Personal claim? Start with Claim Support  (#p2)
+       09. [Layout A3 | bg-plain] Talk to us about a commercial claim  {Business clients}  (#a3)
+
+[56] services/insurance-review.html
+     Title    : Insurance Review | BeyondSure
+     Sections : 8
+       01. [Hero H4] Bring your policies. We help you see gaps, overlaps and dates  {Insurance Review}
+       02. [Layout C1 | bg-plain] What we look at in a review  {What we review}  (#what-we-review)
+       03. [Layout SIG | bg-soft] What an advisor looks at, and why it matters  {The review worksheet}  (#review-worksheet)
+       04. [Layout K2 | bg-plain] What to keep ready  {Before the review}  (#what-to-keep-ready)
+       05. [Layout S2 | bg-soft] What happens after the review  {After the review}  (#what-happens-after-the-review)
+       06. [Layout F1 | bg-plain] Questions about the review  {FAQs}  (#review-faqs)
+       07. [Layout P1 | bg-soft] Need help with a claim?  (#p1)
+       08. [Layout A1 | bg-plain] Bring your policies and your questions  {Talk to us}  (#a1)
+
+[57] services/policy-support.html
+     Title    : Policy Support | BeyondSure
+     Sections : 8
+       01. [Hero H3] Corrections and changes to your policy, explained step by step  {Policy Support}
+       02. [Layout SIG | bg-plain] What do you need to change ?  {Request finder}  (#request-finder)
+       03. [Layout C2 | bg-soft] The changes we help with most often  {Servicing requests}  (#the-changes-we-help-with-most-often)
+       04. [Layout S1 | bg-plain] How a change is processed  {How it works}  (#how-a-change-is-processed)
+       05. [Layout T1 | bg-soft] Papers commonly asked for  {Documents}  (#papers-commonly-asked-for)
+       06. [Layout F3 | bg-plain] Questions about policy changes  {FAQs}  (#questions-about-policy-changes)
+       07. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       08. [Layout A2 | bg-soft] Tell us what needs to change  (#a2)
+
+[58] services/renewals.html
+     Title    : Renewals | BeyondSure
+     Sections : 9
+       01. [Hero H2] Renew on time and keep your cover continuous  {Renewals}
+       02. [Layout SIG | bg-soft] Before, on and after the due date  {The renewal line}  (#renewal-line)
+       03. [Layout C3 | bg-plain] Why renew on time  {Why it matters}  (#why-renew-on-time)
+       04. [Layout K1 | bg-soft] What to review at renewal  {Before you renew}  (#what-to-review-at-renewal)
+       05. [Layout T1 | bg-plain] What a gap can mean, product by product  {If a policy lapses}  (#what-a-gap-can-mean-product-by-product)
+       06. [Layout NOTICE | bg-soft] Thinking of changing insurer at renewal?  (#notice)
+       07. [Layout F1 | bg-plain] Questions about renewals  {FAQs}  (#renewal-faqs)
+       08. [Layout P3 | bg-soft] Need help with a claim?  (#p3)
+       09. [Layout A3 | bg-plain] Let us help you renew with time to spare  {Renewal due soon?}  (#a3)
+
+[59] services/risk-management-services.html
+     Title    : Risk Management Services | BeyondSure
+     Sections : 9
+       01. [Hero H7] Practical risk management for businesses that carry commercial risks  {Risk Management Services}
+       02. [Layout O2 | bg-soft] Insurance pays after a loss. Risk management works before one.  {Overview}  (#insurance-pays-after-a-loss-risk-management-works-before-one)
+       03. [Layout SIG | bg-plain] Five steps that repeat  {The risk cycle}  (#risk-cycle)
+       04. [Layout C2 | bg-band] Services for commercial risks  {What we offer}  (#services-for-commercial-risks)
+       05. [Layout NOTICE | bg-plain] Fees and your written confirmation  (#notice)
+       06. [Layout S4 | bg-soft] How an engagement works  {How it works}  (#how-an-engagement-works)
+       07. [Layout F2 | bg-plain] Questions about risk management  {FAQs}  (#risk-faqs)
+       08. [Layout P1 | bg-plain] Need help with a commercial claim?  (#p1)
+       09. [Layout A2 | bg-soft] Talk to us about the risks in your business  (#a2)
+
+----------------------------------------------------------------------------------------
+GROUP : RESOURCES (resources/)  [7 pages | 47 sections | 10 sub-sections]
+----------------------------------------------------------------------------------------
+
+[60] resources/index.html
+     Title    : Knowledge Centre | BeyondSure
+     Sections : 8
+       01. [Hero H3] Learn how insurance works, in plain words  {Knowledge Centre}
+       02. [Layout SIG | bg-plain] Follow a route, one step at a time  {Learning paths}  (#follow-a-route-one-step-at-a-time)
+       03. [Layout C1 | bg-soft] Three ways to learn, whichever you prefer  {Browse by type}  (#three-ways-to-learn-whichever-you-prefer)
+       04. [Layout T2 | bg-plain] Know your rights and stay alert  {Stay informed}  (#know-your-rights-and-stay-alert)
+       05. [Layout C2 | bg-band] Recent reads for policyholders  {Latest articles}  (#recent-reads-for-policyholders)
+       06. [Layout F2 | bg-soft] Questions about the Knowledge Centre  {FAQs}  (#questions-about-the-knowledge-centre)
+       07. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       08. [Layout A2 | bg-soft] Not sure where to start? Talk to an advisor  (#a2)
+
+[61] resources/article-details.html
+     Title    : How to Read Your Policy Schedule | BeyondSure
+     Sections : 5 + 10 sub-sections
+       01. [Hero H2] How to read your health insurance policy schedule  {Article: Health insurance}
+       02. [Layout SIG | bg-plain] What the policy schedule is  (#article-with-key-takeaways-and-reading-progress)
+           02.01 [Sub-section] What the policy schedule is  (#what-the-policy-schedule-is)
+           02.02 [Sub-section] Who is covered  (#who-is-covered)
+           02.03 [Sub-section] Sum insured and how it is shared  (#sum-insured-and-how-it-is-shared)
+           02.04 [Sub-section] Policy period and premium  (#policy-period-and-premium)
+           02.05 [Sub-section] Limits that change what you pay  (#limits-that-change-what-you-pay)
+           02.06 [Sub-section] Waiting periods and the moratorium  (#waiting-periods-and-the-moratorium)
+           02.07 [Sub-section] Hospitals, cashless treatment and add-ons  (#hospitals-cashless-treatment-and-add-ons)
+           02.08 [Sub-section] Special conditions and exclusions  (#special-conditions-and-exclusions)
+           02.09 [Sub-section] If something looks wrong  (#if-something-looks-wrong)
+           02.10 [Sub-section] A checklist for the day your policy arrives  (#a-checklist-for-the-day-your-policy-arrives)
+       03. [Layout REL | bg-soft] Related reading  {Keep reading}  (#related-reading)
+       04. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       05. [Layout A2 | bg-soft] Got your policy? Let an advisor read it with you  (#a2)
+
+[62] resources/articles.html
+     Title    : Insurance Articles | BeyondSure
+     Sections : 7
+       01. [Hero H6] Articles that explain policies, claims and rules  {Articles}
+       02. [Layout SIG | bg-plain] Start with the policy schedule  {Featured article}  (#start-with-the-policy-schedule)
+       03. [Layout FREE | bg-soft] Browse articles by topic  {All articles}  (#all-articles)
+       04. [Layout O2 | bg-plain] How our articles are written  {How we write}  (#how-our-articles-are-written)
+       05. [Layout F2 | bg-soft] Questions about the articles  {FAQs}  (#questions-about-the-articles)
+       06. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       07. [Layout A2 | bg-soft] Prefer to talk it through? Speak with an advisor  (#a2)
+
+[63] resources/faq.html
+     Title    : Insurance FAQs | BeyondSure
+     Sections : 5
+       01. [Hero H5] Answers to the questions people ask us most
+       02. [Layout SIG | bg-plain] Pick a topic or search by word  {Topic picker}  (#pick-a-topic-or-search-by-word)
+       03. [Layout F3 | bg-soft] Answers by topic  {FAQs}  (#answers-by-topic)
+       04. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       05. [Layout A2 | bg-soft] Cannot find your answer? Ask an advisor  (#a2)
+
+[64] resources/fraud-awareness.html
+     Title    : Insurance Fraud Awareness | BeyondSure
+     Sections : 8
+       01. [Hero H8] Spot the red flags before you reply, click or pay
+       02. [Layout SIG | bg-soft] Three example messages, with the warning signs marked  {Spot the red flag}  (#red-flags)
+       03. [Layout C1 | bg-plain] Four tricks to watch for  {Common frauds}  (#four-tricks-to-watch-for)
+       04. [Layout S2 | bg-band] What to do if you are targeted  {If you are targeted}  (#if-you-are-targeted)
+       05. [Layout O2 | bg-soft] How to check that a broker is registered  {Check before you trust}  (#how-to-check-that-a-broker-is-registered)
+       06. [Layout F1 | bg-plain] Questions about insurance fraud  {FAQs}  (#fraud-faqs)
+       07. [Layout P3 | bg-soft] Need help with a claim?  (#p3)
+       08. [Layout A1 | bg-plain] Unsure about a call or message? Tell us  {Talk to us}  (#a1)
+
+[65] resources/insurance-guides.html
+     Title    : Insurance Guides | BeyondSure
+     Sections : 7
+       01. [Hero H1] Pick the guide that matches what you want to protect  {Insurance Guides}
+       02. [Layout O2 | bg-soft] Read to understand, then decide  {How to use these guides}  (#read-to-understand-then-decide)
+       03. [Layout SIG | bg-plain] Start here, then pick your guide  {The guide shelf}  (#guide-shelf)
+       04. [Layout K1 | bg-soft] A simple checklist before you buy any policy  {Buyer checklist}  (#a-simple-checklist-before-you-buy-any-policy)
+       05. [Layout F1 | bg-plain] Questions about the guides  {FAQs}  (#guides-faqs)
+       06. [Layout P1 | bg-soft] Need help with a claim?  (#p1)
+       07. [Layout A3 | bg-plain] Want a guide explained in person?  {Have a question?}  (#a3)
+
+[66] resources/policyholder-rights.html
+     Title    : Policyholder Rights | BeyondSure
+     Sections : 7
+       01. [Hero H7] Your rights as a policyholder, from purchase to claim  {Policyholder Rights}
+       02. [Layout SIG | bg-plain] Your rights through the policy life  {Rights timeline}  (#your-rights-through-the-policy-life)
+       03. [Layout C2 | bg-soft] Five rights that matter most  {Each right, explained}  (#five-rights-that-matter-most)
+       04. [Layout T1 | bg-plain] Complaint routes, in the order to try them  {Where to complain}  (#complaint-routes)
+       05. [Layout F2 | bg-soft] Questions about your rights  {FAQs}  (#questions-about-your-rights)
+       06. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       07. [Layout A3 | bg-soft] Unsure about a right? Ask before you decide  {Have a question?}  (#a3)
+
+----------------------------------------------------------------------------------------
+GROUP : COMPANY (company/)  [6 pages | 46 sections]
+----------------------------------------------------------------------------------------
+
+[67] company/about.html
+     Title    : About Us | BeyondSure
+     Sections : 9
+       01. [Hero H2] An insurance broker that explains first and stays after you buy  {About BeyondSure}
+       02. [Layout SIG | bg-plain] Our story in three chapters  {How we work}  (#how-we-work)
+       03. [Layout C2 | bg-band] Six ways we help, from first call to claim  {What we do}  (#six-ways-we-help-from-first-call-to-claim)
+       04. [Layout C4 | bg-soft] The habits we ask of every colleague  {Our values}  (#the-habits-we-ask-of-every-colleague)
+       05. [Layout O4 | bg-plain] Our IRDAI registration details  {Registration}  (#our-irdai-registration-details)
+       06. [Layout FREE | bg-soft] The people you will speak with  {Our team}  (#the-people-you-will-speak-with)
+       07. [Layout O2 | bg-plain] Visit us in Mumbai  {Our office}  (#visit-us-in-office-city)
+       08. [Layout P1 | bg-soft] Need help with a claim?  (#p1)
+       09. [Layout A1 | bg-plain] Want to know more about how we work? Talk to an advisor  {Talk to us}  (#a1)
+
+[68] company/careers.html
+     Title    : Careers | BeyondSure
+     Sections : 7
+       01. [Hero H8] Build a career in honest insurance advice
+       02. [Layout C1 | bg-soft] What working with us can look like  {Why work with us}  (#what-working-with-us-can-look-like)
+       03. [Layout O2 | bg-plain] How we work together  {Culture}  (#how-we-work-together)
+       04. [Layout T2 | bg-plain] Example roles  (#example-roles)
+       05. [Layout S1 | bg-band] How to apply, in four steps  {How to apply}  (#how-to-apply)
+       06. [Layout P2 | bg-plain] Need help with a claim?  (#p2)
+       07. [Layout A2 | bg-soft] Interested in working with us?  {Join us}  (#a2)
+
+[69] company/contact.html
+     Title    : Contact Us | BeyondSure
+     Sections : 7
+       01. [Hero H4] Choose how you would like to reach us  {Contact us}
+       02. [Layout SIG | bg-plain] Choose how to reach us  {Get in touch}  (#reach-us)
+       03. [Layout FORM | bg-soft] Tell us what you need  {Send an enquiry}  (#tell-us-what-you-need)
+       04. [Layout FREE | bg-plain] Our office and working hours  {Visit us}  (#visit-us)
+       05. [Layout F1 | bg-soft] Questions before you get in touch  {FAQs}  (#faqs)
+       06. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       07. [Layout A3 | bg-soft] An advisor can explain your options  {Have a question?}  (#a3)
+
+[70] company/how-we-are-paid.html
+     Title    : How We Are Paid | BeyondSure
+     Sections : 8
+       01. [Hero H6] How a broker is paid, in plain words  {How we are paid}
+       02. [Layout O1 | bg-plain] Who pays whom, and why  {The plain explanation}  (#who-pays-whom-and-why)
+       03. [Layout SIG | bg-soft] Follow the money, step by step  {Money flow}  (#money-flow)
+       04. [Layout C4 | bg-band] What this arrangement means for you  {What this means for you}  (#what-this-arrangement-means-for-you)
+       05. [Layout NOTICE | bg-plain] Our fee policy for customers  (#notice)
+       06. [Layout F2 | bg-soft] Questions about how we are paid  {FAQs}  (#questions-about-how-we-are-paid)
+       07. [Layout P1 | bg-plain] Need help with a claim?  (#p1)
+       08. [Layout A3 | bg-soft] Ask us how we are paid on your policy  {Have a question?}  (#a3)
+
+[71] company/partners.html
+     Title    : Insurer Partners | BeyondSure
+     Sections : 8
+       01. [Hero H3] Insurers we work with, and who does what  {Insurer partners}
+       02. [Layout SIG | bg-plain] Three roles, one policy  {Who does what}  (#three-roles)
+       03. [Layout FREE | bg-soft] Insurers by category  {Insurer list}  (#insurer-list)
+       04. [Layout O2 | bg-plain] One conversation, several insurers  {Why more than one insurer}  (#one-conversation-several-insurers)
+       05. [Layout C4 | bg-band] Four things to check about any insurer  {Before you buy}  (#four-things-to-check-about-any-insurer)
+       06. [Layout F1 | bg-plain] Questions about our insurer partners  {FAQs}  (#faqs)
+       07. [Layout P1 | bg-soft] Need help with a claim?  (#p1)
+       08. [Layout A1 | bg-plain] Want to know which insurers suit your cover?  {Talk to us}  (#a1)
+
+[72] company/why-us.html
+     Title    : Why Choose Us | BeyondSure
+     Sections : 7
+       01. [Hero H1] Honest reasons to work with an insurance broker  {Why choose us}
+       02. [Layout C3 | bg-soft] Four reasons, each with its limit stated  {Our reasons}  (#four-reasons-each-with-its-limit-stated)
+       03. [Layout SIG | bg-plain] Broker, agent and web aggregator, side by side  {A fair comparison}  (#three-routes)
+       04. [Layout K1 | bg-soft] Questions worth asking any intermediary, including us  {Before you decide}  (#questions-worth-asking-any-intermediary-including-us)
+       05. [Layout F1 | bg-plain] Questions about choosing a route  {FAQs}  (#faqs)
+       06. [Layout P2 | bg-soft] Need help with a claim?  (#p2)
+       07. [Layout A1 | bg-plain] See how a broker can help with your cover  {Talk to us}  (#a1)
+
+----------------------------------------------------------------------------------------
+GROUP : LEGAL (legal/)  [5 pages | 20 sections | 54 sub-sections]
+----------------------------------------------------------------------------------------
+
+[73] legal/cookie-policy.html
+     Title    : Cookie Policy | BeyondSure
+     Sections : 3 + 8 sub-sections
+       01. [Hero H6] What this website stores in your browser , and why  {Cookies and browser storage}
+       02. [Layout LEGAL | bg-plain] Legal Document Clauses  (#legal)
+           02.01 [Sub-section] 01 Cookies and local storage in plain words  (#cp-plain-words)
+           02.02 [Sub-section] 02 What this website stores  (#cp-what-we-store)
+           02.03 [Sub-section] 03 Essential only by default  (#cp-essential-by-default)
+           02.04 [Sub-section] 04 How to change your choice  (#cp-change-your-choice)
+           02.05 [Sub-section] 05 Google Fonts  (#cp-google-fonts)
+           02.06 [Sub-section] 06 Pictures and links to other sites  (#cp-other-requests)
+           02.07 [Sub-section] 07 If we add analytics later  (#cp-analytics-later)
+           02.08 [Sub-section] 08 Questions and changes  (#cp-questions-changes)
+       03. [Layout A3 | bg-plain] Prefer to talk about privacy? We will explain  {Your choice}  (#a3)
+
+[74] legal/disclaimer.html
+     Title    : Disclaimer | BeyondSure
+     Sections : 3 + 11 sub-sections
+       01. [Hero H6] What this website can tell you, and what only your policy can  {Please read this first}
+       02. [Layout LEGAL | bg-plain] Legal Document Clauses  (#legal)
+           02.01 [Sub-section] 01 Insurance is the subject matter of solicitation  (#dc-solicitation)
+           02.02 [Sub-section] 02 General and educational information  (#dc-general-information)
+           02.03 [Sub-section] 03 The insurer decides cover and claims  (#dc-insurer-decides)
+           02.04 [Sub-section] 04 Your policy document prevails  (#dc-policy-document)
+           02.05 [Sub-section] 05 No advice until we have talked about your needs  (#dc-no-advice)
+           02.06 [Sub-section] 06 Features, premiums and eligibility  (#dc-features-premiums)
+           02.07 [Sub-section] 07 Insurers named on this website  (#dc-insurers)
+           02.08 [Sub-section] 08 Tax information  (#dc-tax)
+           02.09 [Sub-section] 09 Market-linked and savings plans  (#dc-market-linked)
+           02.10 [Sub-section] 10 Links, pictures and outside content  (#dc-third-party)
+           02.11 [Sub-section] 11 Accuracy and reliance  (#dc-accuracy)
+       03. [Layout A3 | bg-plain] Want advice for your own situation? Start a conversation  {Talk it through}  (#a3)
+
+[75] legal/privacy-policy.html
+     Title    : Privacy Policy | BeyondSure
+     Sections : 4 + 14 sub-sections
+       01. [Hero H6] How we handle the details you share with us  {Privacy and data protection}
+       02. [Layout NOTICE | bg-plain] Draft for confirmation by our legal team  (#notice)
+       03. [Layout LEGAL | bg-soft] Legal Document Clauses  (#legal)
+           03.01 [Sub-section] 01 Who is responsible for your data  (#pp-who-is-responsible)
+           03.02 [Sub-section] 02 What data we collect  (#pp-data-we-collect)
+           03.03 [Sub-section] 03 What we never ask for on this website  (#pp-data-we-never-ask)
+           03.04 [Sub-section] 04 Why we use your data  (#pp-purpose)
+           03.05 [Sub-section] 05 Consent is our basis for using your data  (#pp-legal-basis)
+           03.06 [Sub-section] 06 Who we share your data with  (#pp-sharing)
+           03.07 [Sub-section] 07 How long we keep your data  (#pp-retention)
+           03.08 [Sub-section] 08 How we protect your data  (#pp-security)
+           03.09 [Sub-section] 09 Withdrawing your consent  (#pp-withdraw-consent)
+           03.10 [Sub-section] 10 Your rights as a Data Principal  (#pp-your-rights)
+           03.11 [Sub-section] 11 Questions, requests and complaints  (#pp-grievance)
+           03.12 [Sub-section] 12 Cookies and browser storage  (#pp-cookies)
+           03.13 [Sub-section] 13 Children's data  (#pp-children)
+           03.14 [Sub-section] 14 Changes to this policy  (#pp-changes)
+       04. [Layout A3 | bg-plain] Questions about your data? Write to us  {Data requests}  (#a3)
+
+[76] legal/regulatory-disclosures.html
+     Title    : Regulatory Disclosures | BeyondSure
+     Sections : 7 + 9 sub-sections
+       01. [Hero H6] Who we are, how we are registered and what we disclose  {Registration and disclosures}
+       02. [Layout SIG | bg-plain] Our registration at a glance  {Licence card}  (#our-registration-at-a-glance)
+       03. [Layout NOTICE | bg-soft] Two notices to read first  (#notice)
+       04. [Layout FREE | bg-plain] Check our registration on the IRDAI website  {Verify us}  (#check-our-registration-on-the-irdai-website)
+       05. [Layout FREE | bg-soft] Insurers we work with  {Insurers}  (#insurers-we-work-with)
+       06. [Layout LEGAL | bg-plain] Legal Document Clauses  (#legal)
+           06.01 [Sub-section] 01 Who we are  (#rd-who-we-are)
+           06.02 [Sub-section] 02 Licence and registration  (#rd-licence)
+           06.03 [Sub-section] 03 Insurers we work with  (#rd-insurers)
+           06.04 [Sub-section] 04 How we are paid  (#rd-remuneration)
+           06.05 [Sub-section] 05 Premium and payments  (#rd-premium)
+           06.06 [Sub-section] 06 Principal Officer and Grievance Officer  (#rd-officers)
+           06.07 [Sub-section] 07 Information on this website  (#rd-information)
+           06.08 [Sub-section] 08 Your personal data  (#rd-your-data)
+           06.09 [Sub-section] 09 If someone uses our name  (#rd-misuse-of-name)
+       07. [Layout A3 | bg-plain] Not sure a call or message came from us? Ask  {Verify before you trust}  (#a3)
+
+[77] legal/terms.html
+     Title    : Terms and Conditions | BeyondSure
+     Sections : 3 + 12 sub-sections
+       01. [Hero H6] Plain terms for using this information website  {Terms of use}
+       02. [Layout LEGAL | bg-plain] Legal Document Clauses  (#legal)
+           02.01 [Sub-section] 01 What this website is  (#tc-what-this-site-is)
+           02.02 [Sub-section] 02 General information and the policy document  (#tc-policy-document)
+           02.03 [Sub-section] 03 Our role and the insurer's role  (#tc-roles)
+           02.04 [Sub-section] 04 Enquiries you send us  (#tc-enquiries)
+           02.05 [Sub-section] 05 Links to insurer and official websites  (#tc-links)
+           02.06 [Sub-section] 06 Intellectual property  (#tc-intellectual-property)
+           02.07 [Sub-section] 07 Acceptable use  (#tc-acceptable-use)
+           02.08 [Sub-section] 08 Availability and changes  (#tc-availability)
+           02.09 [Sub-section] 09 Limits on our liability, in plain words  (#tc-liability)
+           02.10 [Sub-section] 10 Privacy, cookies and complaints  (#tc-privacy-complaints)
+           02.11 [Sub-section] 11 Governing law and courts  (#tc-governing-law)
+           02.12 [Sub-section] 12 Contact us about these terms  (#tc-contact)
+       03. [Layout A3 | bg-plain] Questions about these terms? Ask before you decide  {Before you go ahead}  (#a3)
+

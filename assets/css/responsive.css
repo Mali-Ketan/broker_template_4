@@ -1,0 +1,4217 @@
+/* ==========================================================================
+   responsive.css: every media query of the site (mobile first)
+   ========================================================================== */
+
+@media (max-width: 1199.98px) {
+  /* body {
+    padding-bottom: 60px;
+  } */
+
+  .header-cta {
+    display: none;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .topbar {
+    display: none;
+  }
+
+  .hot-card {
+    position: relative;
+    inset: auto;
+    max-width: none;
+    margin-top: 0.75rem;
+  }
+
+  .hot-line,
+  .hot-dot {
+    display: none;
+  }
+
+  .hero-media--hotspot {
+    padding: 0;
+  }
+
+  .hero-media--frame .spin-badge {
+    left: auto;
+    right: 12px;
+    bottom: -30px;
+  }
+
+  .sticky-pic,
+  .help-card,
+  .toc,
+  .s2-side {
+    position: static;
+  }
+
+  .frame-arch,
+  .hero-media--arch .hero-pic {
+    border-radius: 180px 180px var(--radius-lg) var(--radius-lg);
+  }
+
+  .hero-photo {
+    min-height: 0;
+  }
+
+  .c5-head {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .row.g-5 {
+    --bs-gutter-x: 1.5rem;
+  }
+
+  .spin-badge {
+    width: 96px;
+    height: 96px;
+  }
+
+  .spin-badge text {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .btn-row .btn-ui {
+    flex: 1 1 100%;
+  }
+
+  .btn-ui {
+    padding-left: 1.1rem;
+    padding-right: 1.1rem;
+    font-size: 1rem;
+  }
+
+  .hero-points {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tab-bar {
+    width: 100%;
+  }
+
+  .steps-zz li,
+  .strip-card {
+    flex-direction: column;
+  }
+
+  .cookie-actions .btn-ui {
+    flex: 1;
+  }
+
+  .table-ui thead {
+    display: none;
+  }
+
+  .table-ui tbody tr {
+    display: block;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .table-ui tbody th,
+  .table-ui tbody td {
+    display: block;
+    border: 0;
+    padding: 0.35rem 1rem;
+  }
+
+  .table-ui tbody td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: var(--fs-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+  }
+
+  .bar-fill {
+    width: 100% !important;
+    /* full width bars on phones */
+  }
+}
+
+@media (max-width: 399.98px) {
+  .btn-ui {
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+/* Small tablets */
+@media (min-width: 576px) {
+  .strip-row {
+    grid-auto-columns: minmax(280px, 46%);
+  }
+
+  .cookie-notice {
+    flex-direction: row;
+    align-items: center;
+    left: 24px;
+    right: auto;
+  }
+
+  .ibox-grid,
+  .num-cards,
+  .help-grid,
+  .glass-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablets */
+@media (min-width: 768px) {
+  .footer-cols {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem 2rem;
+  }
+
+  .footer-toggle {
+    pointer-events: none;
+    border-bottom: 0;
+    padding: 0 0 0.5rem;
+  }
+
+  .footer-toggle i {
+    display: none;
+  }
+
+  .footer-links.collapse {
+    display: block;
+    height: auto !important;
+    /* lists stay open from tablets up */
+  }
+
+  .tick-list--2col,
+  .tick-list--pills {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .circle-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bento {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bento-card--lead {
+    grid-column: 1 / -1;
+  }
+
+  .stack-row {
+    grid-template-columns: 170px 1fr auto;
+  }
+
+  .stack-row>i {
+    display: block;
+  }
+
+  .big-num--grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .fact-strip {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .fact-strip li+li {
+    border-left: 1px solid var(--border);
+    padding-left: 1rem;
+  }
+
+  /* .join-tiles {
+    grid-template-columns: repeat(3, 1fr);
+  } */
+
+  .rel-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .pair-box,
+  .plan-box--2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .word-row {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .word-tile+.word-tile {
+    border-top: 0;
+    border-left: 1px solid var(--border);
+  }
+
+  .stack-help-card {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .stack-help-card .btn-row {
+    margin-left: auto;
+    flex-wrap: nowrap;
+  }
+
+  .split-panel {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Tablet only (768px to 991.98px): keep stacked full-width images compact without affecting mobile or desktop */
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+  .hero-media--frame,
+  .hero-media--hotspot {
+    max-width: 460px;
+    margin-inline: auto;
+  }
+
+  .hero-media--hotspot .hero-pic {
+    max-width: 400px;
+  }
+
+  .hero-media--arch {
+    max-width: 400px;
+    margin-inline: auto;
+  }
+
+  .hero-media--glass {
+    max-width: 380px;
+    margin-inline: auto;
+  }
+
+  .hero-media--wide {
+    max-width: 540px;
+    margin-inline: auto;
+  }
+
+  .hero-split-pic {
+    width: 100%;
+    max-width: 500px;
+    min-height: 260px;
+    max-height: 360px;
+    margin-inline: auto;
+  }
+
+  .o2-media,
+  .zz-pic,
+  .s2-side .pic,
+  .sticky-pic,
+  .section [class*="col-lg-"]>.pic {
+    width: 100%;
+    max-width: 450px;
+    margin-inline: auto;
+  }
+
+  .c4-media,
+  .o2-media:has(.frame-arch),
+  .section [class*="col-lg-"]>.pic.frame-arch,
+  .section [class*="col-lg-"]>.pic.frame-showcase,
+  .sticky-pic>.pic.frame-showcase {
+    width: 100%;
+    max-width: 380px;
+    margin-inline: auto;
+  }
+
+  .bento-card--lead:not(.bento-card--horizontal) {
+    display: grid;
+    grid-template-columns: clamp(240px, 36%, 320px) 1fr;
+    align-items: stretch;
+  }
+
+  .bento-card--lead:not(.bento-card--horizontal) .bento-pic {
+    padding: 10px;
+    height: 100%;
+  }
+
+  .bento-card--lead:not(.bento-card--horizontal) .bento-pic img {
+    height: 100%;
+    min-height: 200px;
+    aspect-ratio: auto;
+  }
+
+  .bento-card--lead:not(.bento-card--horizontal) .bento-body {
+    justify-content: center;
+  }
+
+  .cta-split-pic {
+    width: 100%;
+    max-width: 460px;
+    margin: 0 auto 0.5rem;
+  }
+
+  .cta-split-pic img {
+    max-height: 280px;
+  }
+
+  .page-company-careers .join-pic {
+    width: 100%;
+    max-width: 460px;
+    margin-inline: auto;
+  }
+}
+
+/* Laptops */
+@media (min-width: 992px) {
+  .hero-grid-2 {
+    grid-template-columns: 1.05fr 1fr;
+    gap: var(--space-8);
+  }
+
+  .hero-grid-2--flip>.hero-copy {
+    order: 2;
+  }
+
+  .hero-grid-2--wide {
+    grid-template-columns: 1.35fr 1fr;
+  }
+
+  .hero-split {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-8);
+  }
+
+  .hero-split-pic {
+    min-height: 520px;
+  }
+
+  .hero-photo-inner {
+    grid-template-columns: 1.4fr 1fr;
+  }
+
+  .strip-row {
+    grid-auto-flow: row;
+    grid-auto-columns: auto;
+    grid-template-columns: repeat(3, 1fr);
+    overflow: visible;
+    padding: 0;
+  }
+
+  .strip-row--4,
+  .strip-row--8 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .zz-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 4.5rem;
+  }
+
+  .zz-row--flip .zz-pic {
+    order: 2;
+  }
+
+  .bento {
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: minmax(200px, auto);
+  }
+
+  .bento-card--lead {
+    grid-column: span 1;
+    grid-row: span 2;
+  }
+
+  .bento-card--span-2 {
+    grid-column: span 2;
+  }
+
+  .bento-card--span-3 {
+    grid-column: span 3;
+  }
+
+  .ibox-grid--3,
+  .ibox-grid--6,
+  .ibox-grid--5,
+  .ibox-grid--9 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .ibox-grid--4,
+  .ibox-grid--8 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .glass-grid--3,
+  .glass-grid--6,
+  .glass-grid--5 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .glass-grid--4,
+  .glass-grid--8 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .num-cards--3,
+  .num-cards--6,
+  .num-cards--5 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .num-cards--4,
+  .num-cards--8 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .plan-box--3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .steps-h {
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .steps-h li {
+    padding-left: 0;
+    padding-top: 5rem;
+  }
+
+  .step-node {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .step-card {
+    text-align: center;
+  }
+
+  .steps-h::before {
+    left: 6%;
+    right: 6%;
+    top: 27px;
+    bottom: auto;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.35);
+  }
+
+  .steps-h::after {
+    left: 6%;
+    top: 26px;
+    height: 4px;
+    width: calc(var(--line-progress, 1) * 88%);
+  }
+
+  .steps-zz li {
+    width: 78%;
+  }
+
+  .steps-zz li.is-right {
+    margin-left: auto;
+  }
+
+  .join-box {
+    grid-template-columns: 1.1fr 1fr;
+  }
+
+  .join-tiles {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-split {
+    grid-template-columns: 1.15fr 1fr;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .field--full {
+    grid-column: 1 / -1;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr 2.2fr;
+    gap: 3rem;
+  }
+
+  .footer-cols {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .footer-bottom {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Desktop menu from 1200px */
+@media (min-width: 1200px) {
+  .main-nav {
+    display: block;
+  }
+
+  .menu-btn {
+    display: none;
+  }
+
+  .mobile-bar {
+    display: none !important;
+  }
+
+  .float-whatsapp {
+    bottom: 90px;
+  }
+
+  .float-top {
+    bottom: 24px;
+  }
+
+  .cookie-notice {
+    bottom: 24px;
+  }
+
+  /* .site-footer {
+    padding-bottom: var(--space-6);
+  } */
+
+  .theme-switcher {
+    bottom: 20px;
+  }
+}
+
+/* Large desktop: the "Ask an Advisor" phone block in the header */
+@media (min-width: 1400px) {
+  .ask-expert {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 1399.98px) {
+  .topbar-contact li:nth-child(n+2) {
+    display: none;
+  }
+}
+
+@media (min-width: 1400px) {
+  .topbar-contact li:first-child {
+    display: none;
+  }
+}
+
+/* Reduced motion: no transitions, no marquee, no spinning badge */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+    /* honour the visitor's setting */
+  }
+}
+
+/* ==== Signature sections (one block per page, added from the page list) ==== */
+
+/* ---------- index.html ---------- */
+/* Visitors who ask for less motion get a still row they can swipe or scroll, with the logos listed once. */
+@media (prefers-reduced-motion: reduce) {
+  .page-index .insurer-marquee {
+    overflow-x: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .page-index .insurer-track {
+    animation: none;
+  }
+
+  .page-index .insurer-track .insurer-strip[aria-hidden="true"] {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .page-index .life-covers {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .page-index .life-cover {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-index .life-track {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(6, 1fr);
+    overflow: visible;
+    margin: 0;
+    padding: 0.5rem 0 0;
+  }
+
+  .page-index .life-line {
+    display: block;
+    position: absolute;
+    left: 8.33%;
+    right: 8.33%;
+    top: calc(0.5rem + 0.5rem + 33px);
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.35);
+  }
+
+  .page-index .life-panel {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.55fr);
+    align-items: stretch;
+    margin-top: 2.25rem;
+  }
+
+  .page-index .life-covers {
+    grid-template-columns: 1fr;
+  }
+
+  .page-index .life-cover {
+    flex-direction: row;
+    align-items: center;
+    padding: 1.25rem 1.4rem;
+  }
+
+  .page-index .life-go {
+    position: static;
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* ---------- 404.html ---------- */
+@media (min-width: 992px) {
+  .page-404 .sig-lost-path {
+    --gap: 2.25rem;
+  }
+
+  .page-404 .sig-lost-path .routes {
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 1.5rem;
+  }
+
+  .page-404 .sig-lost-path .routes>li::before {
+    left: 50%;
+  }
+
+  .page-404 .sig-lost-path .routes>li::after {
+    left: calc(50% - 8px);
+  }
+
+  .page-404 .sig-lost-path .route {
+    grid-template-columns: 1fr;
+    justify-items: start;
+    align-content: start;
+    gap: 0.9rem;
+    padding: 1.75rem 1.5rem 3.5rem;
+  }
+
+  .page-404 .sig-lost-path .route-arrow {
+    position: absolute;
+    right: 1.35rem;
+    bottom: 1.25rem;
+  }
+}
+
+/* ---------- sitemap.html ---------- */
+@media (min-width: 768px) {
+
+  .page-sitemap .sig-site-tree .trunk::after,
+  .page-sitemap .sig-site-tree .branch::before,
+  .page-sitemap .sig-site-tree .branch::after {
+    content: none;
+  }
+
+  .page-sitemap .sig-site-tree .branches {
+    display: block;
+    column-count: 2;
+    column-gap: 1.5rem;
+  }
+
+  .page-sitemap .sig-site-tree .branch {
+    break-inside: avoid;
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-sitemap .sig-site-tree {
+    --gap: 1.5rem;
+  }
+
+  .page-sitemap .sig-site-tree .stage {
+    gap: calc(var(--gap) * 2);
+  }
+
+  .page-sitemap .sig-site-tree .trunk::after {
+    content: "";
+    height: var(--gap);
+  }
+
+  .page-sitemap .sig-site-tree .branches {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--gap);
+    align-items: start;
+    column-count: auto;
+  }
+
+  .page-sitemap .sig-site-tree .branches::before {
+    content: "";
+    position: absolute;
+    top: calc(var(--gap) * -1);
+    left: calc(16.666% - var(--gap) / 3);
+    right: calc(16.666% - var(--gap) / 3);
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-sitemap .sig-site-tree .bcol {
+    position: relative;
+    display: grid;
+    gap: var(--gap);
+    align-content: start;
+  }
+
+  .page-sitemap .sig-site-tree .bcol::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: calc(var(--gap) * -1);
+    height: var(--gap);
+    border-left: 2px dashed rgba(var(--primary-rgb), 0.38);
+    pointer-events: none;
+  }
+
+  .page-sitemap .sig-site-tree .bcol::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    left: calc(50% - 8px);
+    top: -8px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 4px solid var(--primary);
+    box-shadow: 0 0 0 5px rgba(var(--primary-rgb), 0.14);
+    pointer-events: none;
+  }
+
+  .page-sitemap .sig-site-tree .branch {
+    margin-bottom: 0;
+  }
+
+  .page-sitemap .sig-site-tree .branch+.branch::before {
+    content: "";
+  }
+
+  .page-sitemap .sig-site-tree .branch+.branch::after {
+    content: "";
+  }
+}
+
+/* ---------- insurance/index.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-index .sig-cover-map {
+    --cvm-gap: 2.5rem;
+  }
+
+  .page-insurance-index .cvm-zones {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page-insurance-index .cvm-zone--people {
+    grid-column: 1 / -1;
+  }
+
+  .page-insurance-index .cvm-zone--people .cvm-groups {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .page-insurance-index .pcat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 992px) {
+  .page-insurance-index .cvm-zones {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .page-insurance-index .pcat-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* ---------- insurance/health-insurance.html ---------- */
+@media (min-width: 992px) {
+  .page-insurance-health-insurance .sig-policy-anatomy {
+    --hpa-gap: 2.5rem;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    align-items: start;
+  }
+
+  .page-insurance-health-insurance .sig-policy-anatomy .hpa-card {
+    position: sticky;
+    top: 110px;
+  }
+
+  .page-insurance-health-insurance .sig-policy-anatomy .hpa-notes {
+    align-self: center;
+  }
+}
+
+/* ---------- insurance/family-health-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-family-health-insurance .sig-cover-compare .fcc-avatar {
+    width: 56px;
+    height: 56px;
+    font-size: 1.4rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-insurance-family-health-insurance .sig-cover-compare {
+    --fcc-gap: 2.5rem;
+  }
+
+  .page-insurance-family-health-insurance .sig-cover-compare .fcc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page-insurance-family-health-insurance .sig-cover-compare .fcc-side--shared::before {
+    left: 0;
+    top: calc(2.25rem - 11px);
+  }
+
+  .page-insurance-family-health-insurance .sig-cover-compare .fcc-side--shared::after {
+    left: auto;
+    right: 100%;
+    bottom: auto;
+    top: 2.25rem;
+    width: var(--fcc-gap);
+    height: 0;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  /* Clauses and add-ons (C5): heading and tab bar centred on desktop */
+  .page-insurance-family-health-insurance #clauses-and-add-ons-that-matter-to-a-family .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-insurance-family-health-insurance #clauses-and-add-ons-that-matter-to-a-family .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- insurance/senior-citizen-health-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-senior-citizen-health-insurance .sig-parent-board .spb-board {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page-insurance-senior-citizen-health-insurance .sig-parent-board .spb-board::before {
+    display: block;
+    left: calc((100% - var(--spb-gap)) / 4);
+    right: calc((100% - var(--spb-gap)) / 4);
+  }
+
+  .page-insurance-senior-citizen-health-insurance .sig-parent-board .spb-card:first-child::before {
+    display: block;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-insurance-senior-citizen-health-insurance .sig-parent-board .spb-board {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .page-insurance-senior-citizen-health-insurance .sig-parent-board .spb-board::before {
+    left: calc((100% - 2 * var(--spb-gap)) / 6);
+    right: calc((100% - 2 * var(--spb-gap)) / 6);
+  }
+}
+
+/* ---------- insurance/critical-illness-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-critical-illness-insurance .sig-two-lanes .cil-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem;
+  }
+
+  /* Types of cover (T4): a wider label column so "Named illnesses" keeps its padding, and tiles that fill it so all four line up */
+  .page-insurance-critical-illness-insurance #types-of-critical-illness-cover .stack-row {
+    grid-template-columns: 195px 1fr auto;
+  }
+
+  .page-insurance-critical-illness-insurance #types-of-critical-illness-cover .stack-row .plan-badge {
+    justify-self: stretch;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-insurance-critical-illness-insurance .sig-two-lanes {
+    --cil-gap: 2.5rem;
+  }
+
+  .page-insurance-critical-illness-insurance .sig-two-lanes .cil-lanes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---------- insurance/top-up-super-top-up.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-top-up-super-top-up .sig-layers .tul-compare {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-insurance-top-up-super-top-up .sig-layers {
+    --tul-gap: 2.5rem;
+  }
+
+  .page-insurance-top-up-super-top-up .sig-layers .tul-grid {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+    align-items: start;
+  }
+
+  .page-insurance-top-up-super-top-up .sig-layers .tul-example::before {
+    left: 0;
+    top: calc(3.25rem - 11px);
+  }
+
+  .page-insurance-top-up-super-top-up .sig-layers .tul-example::after {
+    left: auto;
+    right: 100%;
+    bottom: auto;
+    top: 3.25rem;
+    width: var(--tul-gap);
+    height: 0;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* How we help (C5): heading and tab bar centred on desktop, the tab bar under the heading (same as the motor cover tabs) */
+  .page-insurance-top-up-super-top-up #how-we-help-you-choose-a-top-up .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-insurance-top-up-super-top-up #how-we-help-you-choose-a-top-up .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- insurance/health-insurance-portability.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-health-insurance-portability .sig-port-path .hpp-outcome-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  /* Key clauses (T4): a wider label column so "Waiting periods" keeps its padding, and tiles that fill it so all five line up */
+  .page-insurance-health-insurance-portability #key-clauses-that-decide-the-outcome .stack-row {
+    grid-template-columns: 195px 1fr auto;
+  }
+
+  .page-insurance-health-insurance-portability #key-clauses-that-decide-the-outcome .stack-row .plan-badge {
+    justify-self: stretch;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* Types of portability (C5): heading and tab bar centred on desktop, the tab bar under the heading (same as the motor cover tabs) */
+  .page-insurance-health-insurance-portability #types-of-portability .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-insurance-health-insurance-portability #types-of-portability .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* What to check (K3): the heading on the left stays in view while the questions scroll past */
+  .page-insurance-health-insurance-portability #what-to-check-before-you-port .col-lg-5>.sec-head {
+    position: sticky;
+    top: 110px;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-insurance-health-insurance-portability .sig-port-path .hpp-path {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding: 2rem 0 0;
+  }
+
+  .page-insurance-health-insurance-portability .sig-port-path .hpp-stop {
+    padding-top: 2.5rem;
+  }
+
+  .page-insurance-health-insurance-portability .sig-port-path .hpp-stop::before {
+    display: none;
+  }
+
+  .page-insurance-health-insurance-portability .sig-port-path .hpp-badge {
+    left: 1.25rem;
+    top: -22px;
+  }
+}
+
+/* ---------- insurance/maternity-health-cover.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-maternity-health-cover .sig-mat-timeline {
+    --mmt-col: 1.5rem;
+  }
+
+  .page-insurance-maternity-health-cover .sig-mat-timeline .mmt-track {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page-insurance-maternity-health-cover .sig-mat-timeline .mmt-stop+.mmt-stop::before {
+    display: none;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-insurance-maternity-health-cover #where-maternity-cover-comes-from .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-insurance-maternity-health-cover #where-maternity-cover-comes-from .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-insurance-maternity-health-cover .sig-mat-timeline {
+    --mmt-col: 1rem;
+    padding-inline: 1.5rem;
+  }
+
+  .page-insurance-maternity-health-cover .sig-mat-timeline .mmt-stop {
+    padding-inline: 1.1rem;
+  }
+
+  .page-insurance-maternity-health-cover .sig-mat-timeline .mmt-check {
+    padding: 0.9rem;
+  }
+
+  .page-insurance-maternity-health-cover .sig-mat-timeline .mmt-track {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+/* ---------- insurance/motor-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-motor-insurance .vp-chips {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+  }
+
+  .page-insurance-motor-insurance .vp-cols {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  /* Key terms (T4): the term tiles fill the label column so all five line up */
+  .page-insurance-motor-insurance #five-terms-that-shape-every-motor-claim .stack-row .plan-badge {
+    justify-self: stretch;
+  }
+
+  /* Help panels (P3): two upright cards side by side, buttons pinned to the bottom so they line up */
+  .page-insurance-motor-insurance #p3 .stack-help {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .page-insurance-motor-insurance #p3 .stack-help-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .page-insurance-motor-insurance #p3 .stack-help-card .btn-row {
+    margin-left: 0;
+    margin-top: auto;
+    flex-wrap: wrap;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* What motor insurance covers (V2) and Types of motor policy (C5): heading and tab bar centred on desktop */
+  .page-insurance-motor-insurance #what-a-motor-policy-generally-covers-and-what-it-does-not .c5-head,
+  .page-insurance-motor-insurance #four-ways-a-motor-policy-can-be-set-up .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-insurance-motor-insurance #what-a-motor-policy-generally-covers-and-what-it-does-not .c5-head .sec-head,
+  .page-insurance-motor-insurance #four-ways-a-motor-policy-can-be-set-up .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Help panels (P3): the pair is centred and each card is square (it still grows if its text needs more room) */
+  .page-insurance-motor-insurance #p3 .stack-help {
+    max-width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .page-insurance-motor-insurance #p3 .stack-help-card {
+    aspect-ratio: 1 / 1;
+  }
+}
+
+/* ---------- insurance/car-insurance.html ---------- */
+@media (min-width: 992px) {
+  .page-insurance-car-insurance .sig-car-anatomy {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: 2rem;
+    align-items: start;
+  }
+
+  .page-insurance-car-insurance .ca-figure {
+    position: sticky;
+    top: 110px;
+  }
+
+  /* How we help (C5): heading and tab bar centred on desktop */
+  .page-insurance-car-insurance #how-we-help-with-your-car-policy .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-insurance-car-insurance #how-we-help-with-your-car-policy .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- insurance/bike-insurance.html ---------- */
+@media (min-width: 1200px) {
+  .page-insurance-bike-insurance .rs-list {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .page-insurance-bike-insurance .rs-item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .page-insurance-bike-insurance .rs-item::before {
+    left: 66px;
+    right: -1.25rem;
+    top: 27px;
+    bottom: auto;
+    height: 0;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+}
+
+/* ---------- insurance/electric-vehicle-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-electric-vehicle-insurance .ev-parts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* Add-ons (C5): heading and tab bar centred on desktop (same as family health) */
+  .page-insurance-electric-vehicle-insurance #add-ons-that-may-apply-to-an-electric-vehicle .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-insurance-electric-vehicle-insurance #add-ons-that-may-apply-to-an-electric-vehicle .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-insurance-electric-vehicle-insurance .ev-parts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+/* ---------- insurance/motor-add-on-covers.html ---------- */
+@media (min-width: 768px) {
+
+  /* Clauses to read (T4): the clause tiles fill the label column so all five line up */
+  .page-insurance-motor-add-on-covers #five-clauses-to-read-in-every-add-on .stack-row .plan-badge {
+    justify-self: stretch;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-insurance-motor-add-on-covers .am-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .page-insurance-motor-add-on-covers .sig-addon-board .am-card {
+    flex-direction: column;
+    gap: 1.1rem;
+  }
+
+  /* Types of add-on (C5): heading and tab bar centred on desktop (same as family health) */
+  .page-insurance-motor-add-on-covers #four-groups-of-add-ons .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-insurance-motor-add-on-covers #four-groups-of-add-ons .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- insurance/life-insurance.html ---------- */
+@media (min-width: 640px) {
+  .page-insurance-life-insurance .dep-nodes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .page-insurance-life-insurance .dep-node::before,
+  .page-insurance-life-insurance .dep-node::after {
+    display: none;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-insurance-life-insurance .dep-map {
+    display: block;
+    width: min(100%, 800px);
+    aspect-ratio: 1;
+    margin: 0 auto;
+  }
+
+  .page-insurance-life-insurance .dep-map::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 62%;
+    aspect-ratio: 1;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, rgba(var(--primary-rgb), 0.3), transparent 65%);
+    pointer-events: none;
+  }
+
+  .page-insurance-life-insurance .dep-ring {
+    display: block;
+    position: absolute;
+    inset: 12%;
+    border: 2px dashed rgba(var(--primary-rgb), 0.38);
+    border-radius: 50%;
+  }
+
+  .page-insurance-life-insurance .dep-spokes {
+    display: block;
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .page-insurance-life-insurance .dep-spokes i {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 0;
+    height: 38%;
+    border-left: 2px dashed rgba(var(--primary-rgb), 0.38);
+    transform-origin: 0 0;
+    transform: rotate(calc(var(--a) + 180deg));
+  }
+
+  .page-insurance-life-insurance .dep-spokes i::after {
+    content: "";
+    position: absolute;
+    left: -6px;
+    top: 55%;
+    width: 11px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 3px solid var(--primary);
+    box-shadow: 0 0 0 4px rgba(var(--primary-rgb), 0.14);
+  }
+
+  .page-insurance-life-insurance .sig-dependants .dep-core {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    z-index: 2;
+    width: 27%;
+    aspect-ratio: 1;
+    transform: translate(-50%, -50%);
+    align-content: center;
+    gap: 0.3rem;
+    padding: 0.75rem;
+    border-radius: 50%;
+    box-shadow: 0 0 0 12px rgba(var(--primary-rgb), 0.1), 0 0 0 26px rgba(var(--primary-rgb), 0.06), var(--shadow-lg);
+  }
+
+  .page-insurance-life-insurance .dep-core .sig-ico {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  .page-insurance-life-insurance .dep-core-note {
+    font-size: var(--fs-xs);
+  }
+
+  .page-insurance-life-insurance .dep-nodes {
+    position: absolute;
+    inset: 0;
+    display: block;
+    margin: 0;
+  }
+
+  .page-insurance-life-insurance .sig-dependants .dep-node {
+    position: absolute;
+    left: var(--x);
+    top: var(--y);
+    z-index: 1;
+    width: 24%;
+    transform: translate(-50%, -50%);
+    gap: 0.4rem;
+    padding: 0.8rem 0.9rem 0.9rem;
+  }
+
+  .page-insurance-life-insurance .sig-dependants .dep-node:hover {
+    transform: translate(-50%, calc(-50% - 6px));
+  }
+
+  .page-insurance-life-insurance .dep-head {
+    gap: 0.5rem;
+  }
+
+  .page-insurance-life-insurance .dep-head .sig-ico {
+    width: 34px;
+    height: 34px;
+    font-size: 0.9rem;
+  }
+
+  .page-insurance-life-insurance .dep-kind {
+    padding: 0.25rem 0.55rem;
+    font-size: 0.68rem;
+  }
+
+  .page-insurance-life-insurance .dep-node strong {
+    font-size: var(--fs-sm);
+  }
+
+  .page-insurance-life-insurance .dep-note {
+    font-size: var(--fs-xs);
+  }
+}
+
+/* ---------- insurance/term-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-term-insurance .ll-bar--pay {
+    --ll-fill: 0.72;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-insurance-term-insurance .ll-bars {
+    --ll-track: 16px;
+  }
+
+  .page-insurance-term-insurance .ll-stages {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.25rem;
+  }
+
+  .page-insurance-term-insurance .ll-stages::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 46%;
+    aspect-ratio: 1;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, rgba(var(--primary-rgb), 0.3), transparent 65%);
+    pointer-events: none;
+  }
+
+  .page-insurance-term-insurance .ll-stage+.ll-stage::before {
+    left: -2.25rem;
+    bottom: auto;
+    top: calc(1.25rem + 22px);
+    width: 2.25rem;
+    height: 0;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-insurance-term-insurance .ll-stage+.ll-stage::after {
+    left: calc(-1.125rem - 8px);
+    top: calc(1.25rem + 14px);
+  }
+}
+
+/* ---------- insurance/savings-and-income-plans.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-savings-and-income-plans .sig-plan-anatomy .pa-card {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 2rem;
+    padding: 1.25rem 1.5rem;
+  }
+
+  .page-insurance-savings-and-income-plans .pa-band+.pa-band::before {
+    left: calc(1.5rem + 1.1rem - 1px);
+  }
+
+  .page-insurance-savings-and-income-plans .pa-band+.pa-band::after {
+    left: calc(1.5rem + 1.1rem - 8px);
+  }
+
+  .page-insurance-savings-and-income-plans .pa-track {
+    margin-right: 15px;
+  }
+}
+
+/* ---------- insurance/ulip.html ---------- */
+@media (min-width: 576px) {
+  .page-insurance-ulip .us-charge-list li {
+    grid-template-columns: auto 1fr;
+    column-gap: 0.9rem;
+    row-gap: 0.35rem;
+  }
+
+  .page-insurance-ulip .us-charge-list .sig-ico {
+    grid-row: 1 / span 3;
+    margin-bottom: 0;
+  }
+
+  .page-insurance-ulip .us-charge-list strong,
+  .page-insurance-ulip .us-desc,
+  .page-insurance-ulip .us-charge-list em {
+    grid-column: 2;
+  }
+
+  .page-insurance-ulip .sig-ulip-split .us-risk {
+    flex-direction: row;
+    gap: 1rem;
+  }
+
+  /* Lock-in timeline: the two phases side by side, five years against the rest of the term */
+  .page-insurance-ulip .us-lock-bar {
+    grid-template-columns: 5fr 8fr;
+    border-radius: var(--radius-pill);
+  }
+}
+
+@media (min-width: 768px) {
+  .page-insurance-ulip .sig-ulip-split .us-premium {
+    width: fit-content;
+    margin: 0 auto 1.5rem;
+  }
+
+  .page-insurance-ulip .us-premium::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    height: 1.5rem;
+    border-left: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-insurance-ulip .us-split {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .page-insurance-ulip .us-split::before {
+    content: "";
+    position: absolute;
+    left: calc((100% - 1.5rem) / 4);
+    right: calc((100% - 1.5rem) / 4);
+    top: -1.5rem;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-insurance-ulip .us-split::after {
+    content: "";
+    position: absolute;
+    left: calc(50% - 8px);
+    top: calc(-1.5rem - 8px);
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 4px solid var(--primary);
+    box-shadow: 0 0 0 5px rgba(var(--primary-rgb), 0.14);
+  }
+
+  .page-insurance-ulip .us-charge-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Fund options (T4): the fund tiles fill the label column so all five line up */
+  .page-insurance-ulip #fund-types-you-may-be-offered .stack-row .plan-badge {
+    justify-self: stretch;
+  }
+}
+
+/* ---------- insurance/retirement-and-pension-plans.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-retirement-and-pension-plans .br-visual {
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  /* Key clauses (T4): the clause tiles fill the label column so all five line up */
+  .page-insurance-retirement-and-pension-plans #clauses-that-shape-your-retirement-income .stack-row .plan-badge {
+    justify-self: stretch;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-insurance-retirement-and-pension-plans .br-stages {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.25rem;
+  }
+
+  .page-insurance-retirement-and-pension-plans .br-stage+.br-stage::before {
+    left: -2.25rem;
+    bottom: auto;
+    top: calc(1.30rem + 22px);
+    width: 2.25rem;
+    height: 0;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-insurance-retirement-and-pension-plans .br-stage+.br-stage::after {
+    left: calc(-1.125rem - 8px);
+    top: calc(1.30rem + 14px);
+  }
+
+  /* Types of plans (C5): heading and tab bar centred on desktop (same as employee benefits) */
+  .page-insurance-retirement-and-pension-plans #four-ways-a-pension-plan-can-be-built .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-insurance-retirement-and-pension-plans #four-ways-a-pension-plan-can-be-built .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- insurance/child-plans.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-child-plans .sig-milestones .ms-waiver {
+    grid-template-columns: auto 1fr;
+    align-items: start;
+    column-gap: 2rem;
+    row-gap: 0.5rem;
+  }
+
+  .page-insurance-child-plans .ms-waiver .ms-flag {
+    grid-row: 1 / span 2;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-insurance-child-plans .ms-line {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.25rem;
+    padding-left: 0;
+  }
+
+  .page-insurance-child-plans .ms-line::before {
+    left: calc((100% - 5rem) / 10);
+    right: calc((100% - 5rem) / 10);
+    top: 26px;
+    bottom: auto;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-insurance-child-plans .ms-stop {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  .page-insurance-child-plans .sig-milestones .ms-body {
+    flex: 1;
+    width: 100%;
+  }
+
+  /* Key clauses and riders (C5): heading and tab bar centred on desktop (same as employee benefits) */
+  .page-insurance-child-plans #clauses-and-riders-that-shape-a-child-plan .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-insurance-child-plans #clauses-and-riders-that-shape-a-child-plan .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- insurance/travel-insurance.html ---------- */
+@media (min-width: 992px) {
+  .page-insurance-travel-insurance .tj-stages {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .page-insurance-travel-insurance .tj-stage {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .page-insurance-travel-insurance .tj-stage:not(:last-child)::before {
+    left: 66px;
+    right: -1.5rem;
+    top: 27px;
+    bottom: auto;
+    height: 0;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  /* Types of travel plan (C5): heading and tab bar centred on desktop */
+  .page-insurance-travel-insurance #types-of-travel-plan .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-insurance-travel-insurance #types-of-travel-plan .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- insurance/international-travel-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-international-travel-insurance .dn-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Key clauses (T4): the clause tiles fill the label column so all five line up */
+  .page-insurance-international-travel-insurance #five-clauses-that-shape-an-international-plan .stack-row .plan-badge {
+    justify-self: stretch;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-insurance-international-travel-insurance .dn-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+/* ---------- insurance/student-travel-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-student-travel-insurance .sb-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3.25rem 2rem;
+  }
+
+  .page-insurance-student-travel-insurance .sb-note::after {
+    display: block;
+    top: -1.625rem;
+    height: 0;
+    width: calc(100% + 2rem);
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-insurance-student-travel-insurance .sb-note:first-child::after {
+    display: block;
+  }
+
+  .page-insurance-student-travel-insurance .sb-note:nth-child(2n)::after {
+    display: none;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-insurance-student-travel-insurance .sb-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .page-insurance-student-travel-insurance .sb-note:nth-child(2n)::after {
+    display: block;
+  }
+
+  .page-insurance-student-travel-insurance .sb-note:nth-child(3n)::after {
+    display: none;
+  }
+}
+
+/* ---------- insurance/home-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-insurance-home-insurance .house-rooms {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .page-insurance-home-insurance .answer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* Add-ons and extensions (C5): heading and tab bar centred on desktop */
+  .page-insurance-home-insurance #add-ons-that-extend-a-home-policy .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-insurance-home-insurance #add-ons-that-extend-a-home-policy .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- insurance/personal-accident-insurance.html ---------- */
+@media (min-width: 576px) {
+  .page-insurance-personal-accident-insurance .sig-benefit-ladder .bl-warn {
+    flex-direction: row;
+    gap: 1rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .page-insurance-personal-accident-insurance .bl-ladder {
+    --pad: 2.25rem;
+    padding-inline: var(--pad);
+  }
+
+  .page-insurance-personal-accident-insurance .bl-ladder::after {
+    content: "";
+    position: absolute;
+    right: var(--rail);
+    top: 0.5rem;
+    bottom: 0.5rem;
+    border-left: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-insurance-personal-accident-insurance .bl-rung-card::before {
+    content: "";
+    position: absolute;
+    left: 100%;
+    top: calc(1.25rem + 26px);
+    width: calc(var(--pad) - var(--rail) - 2px);
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-insurance-personal-accident-insurance .bl-rung-card::after {
+    content: "";
+    position: absolute;
+    left: calc(100% + var(--pad) - var(--rail) - 1px - 8px);
+    top: calc(1.25rem + 26px - 8px);
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 4px solid rgb(var(--primary-rgb));
+    box-shadow: 0 0 0 5px rgba(var(--primary-rgb), 0.14);
+  }
+}
+
+@media (min-width: 992px) {
+  .page-insurance-personal-accident-insurance .sig-benefit-ladder .bl-rung-card {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    align-items: start;
+    column-gap: 1.75rem;
+  }
+
+  /* How we help (C5): heading and tab bar centred on desktop (same as family health) */
+  .page-insurance-personal-accident-insurance #how-we-help-with-personal-accident-cover .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-insurance-personal-accident-insurance #how-we-help-with-personal-accident-cover .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- insurance/pocket-insurance.html ---------- */
+/* Pocket plans: one card per row on phones, two on tablets, three on desktop */
+@media (min-width: 768px) {
+  .page-insurance-pocket-insurance .pp-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-insurance-pocket-insurance .pp-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+/* ---------- business/index.html ---------- */
+@media (min-width: 768px) {
+  .page-business-index .rm-building {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-areas: "people property operations" "digital court liability" "projects transport transport";
+    gap: 1.5rem;
+  }
+
+  .page-business-index .rm-zone {
+    min-height: 136px;
+    padding: 1.15rem 1.25rem;
+  }
+
+  .page-business-index .rm-zone--people {
+    grid-area: people;
+  }
+
+  .page-business-index .rm-zone--property {
+    grid-area: property;
+  }
+
+  .page-business-index .rm-zone--operations {
+    grid-area: operations;
+  }
+
+  .page-business-index .rm-zone--digital {
+    grid-area: digital;
+  }
+
+  .page-business-index .rm-zone--liability {
+    grid-area: liability;
+  }
+
+  .page-business-index .rm-zone--projects {
+    grid-area: projects;
+  }
+
+  .page-business-index .rm-zone--transport {
+    grid-area: transport;
+  }
+
+  .page-business-index .rm-court {
+    grid-area: court;
+    position: relative;
+    display: grid;
+    place-items: center;
+    align-content: center;
+    gap: 0.6rem;
+    padding: 1rem;
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    box-shadow: var(--badge-shadow);
+    color: var(--heading);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    text-align: center;
+  }
+
+  .page-business-index .rm-court .sig-ico {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+    box-shadow: 0 0 0 8px rgba(var(--primary-rgb), 0.14), 0 14px 26px -12px rgba(var(--primary-rgb), 0.8);
+  }
+
+  .page-business-index .rm-court::before,
+  .page-business-index .rm-court::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+  }
+
+  .page-business-index .rm-court::before {
+    top: 50%;
+    left: calc(-50% - 1.5rem);
+    right: calc(-50% - 1.5rem);
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-business-index .rm-court::after {
+    left: 50%;
+    top: calc(-50% - 1.5rem);
+    bottom: calc(-50% - 1.5rem);
+    border-left: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-business-index .rm-zone--property::after,
+  .page-business-index .rm-zone--digital::after,
+  .page-business-index .rm-zone--liability::after,
+  .page-business-index .rm-zone--transport::after {
+    content: "";
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 4px solid var(--primary);
+    box-shadow: 0 0 0 4px rgba(var(--primary-rgb), 0.14);
+  }
+
+  .page-business-index .rm-zone--property::after {
+    left: 50%;
+    bottom: -7px;
+    translate: -50% 0;
+  }
+
+  .page-business-index .rm-zone--transport::after {
+    left: calc((100% - 1.5rem) / 4);
+    top: -7px;
+    translate: -50% 0;
+  }
+
+  .page-business-index .rm-zone--digital::after {
+    right: -7px;
+    top: 50%;
+    translate: 0 -50%;
+  }
+
+  .page-business-index .rm-zone--liability::after {
+    left: -7px;
+    top: 50%;
+    translate: 0 -50%;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-business-index .sig-riskmap.sig-stage {
+    grid-template-columns: 1.4fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+    padding: 2.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+
+  /* Help panels (P3): two upright cards side by side, buttons pinned to the bottom so they line up */
+  .page-business-index #p3 .stack-help {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .page-business-index #p3 .stack-help-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .page-business-index #p3 .stack-help-card .btn-row {
+    margin-left: 0;
+    margin-top: auto;
+    flex-wrap: wrap;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* Solutions by group (C5): heading and tab bar centred on desktop */
+  .page-business-index #business-insurance-grouped-by-what-it-protects .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-business-index #business-insurance-grouped-by-what-it-protects .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Help panels (P3): the pair is centred and each card is square (it still grows if its text needs more room) */
+  .page-business-index #p3 .stack-help {
+    max-width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .page-business-index #p3 .stack-help-card {
+    aspect-ratio: 1 / 1;
+  }
+}
+
+/* ---------- business/industries.html ---------- */
+@media (min-width: 768px) {
+  .page-business-industries .ind-cols {
+    grid-template-columns: 1fr 1.4fr;
+    gap: 2.25rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .js .page-business-industries .sig-industries {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .js .page-business-industries .ind-tab {
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 0;
+    min-height: 124px;
+    text-align: center;
+    gap: 0.7rem;
+  }
+
+  .js .page-business-industries .ind-ico {
+    width: 52px;
+    height: 52px;
+    font-size: 1.3rem;
+  }
+
+  .js .page-business-industries .ind-chev {
+    display: none;
+  }
+
+  .js .page-business-industries .ind-tab[aria-pressed="true"]::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -7px;
+    width: 14px;
+    height: 14px;
+    translate: -50% 0;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 4px solid var(--primary);
+    box-shadow: 0 0 0 4px rgba(var(--primary-rgb), 0.14);
+  }
+
+  .js .page-business-industries .ind-panel {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    margin-top: 0.75rem;
+  }
+
+  .js .page-business-industries .ind-panel::before,
+  .js .page-business-industries .ind-panel::after {
+    display: none;
+  }
+
+  .js .page-business-industries .ind-foot {
+    grid-column: 1 / -1;
+    grid-row: 4;
+    margin-top: 0.5rem;
+  }
+}
+
+/* ---------- business/employee-benefits.html ---------- */
+@media (min-width: 768px) {
+  .page-business-employee-benefits .layer-facts {
+    grid-template-columns: 1.4fr 1fr;
+  }
+
+  .page-business-employee-benefits .stack-layer {
+    margin-inline: auto;
+  }
+
+  .page-business-employee-benefits .stack-layer--well {
+    width: 74%;
+  }
+
+  .page-business-employee-benefits .stack-layer--life {
+    width: 82%;
+  }
+
+  .page-business-employee-benefits .stack-layer--pa {
+    width: 90%;
+  }
+
+  .page-business-employee-benefits .stack-layer--health {
+    width: 96%;
+  }
+
+  .page-business-employee-benefits .stack-layer--ec {
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+
+  /* Key clauses (T4): a wider label column so the longest clause names stay on one line, and tiles that fill it so all six line up */
+  .page-business-employee-benefits #clauses-that-shape-every-group-cover .stack-row {
+    grid-template-columns: 215px 1fr auto;
+  }
+
+  .page-business-employee-benefits #clauses-that-shape-every-group-cover .stack-row .plan-badge {
+    justify-self: stretch;
+  }
+
+  /* Help panels (P3): two upright cards side by side, buttons pinned to the bottom so they line up */
+  .page-business-employee-benefits #p3 .stack-help {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .page-business-employee-benefits #p3 .stack-help-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .page-business-employee-benefits #p3 .stack-help-card .btn-row {
+    margin-left: 0;
+    margin-top: auto;
+    flex-wrap: wrap;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* Ways to structure the plan (C5): heading and tab bar centred on desktop */
+  .page-business-employee-benefits #ways-to-structure-the-plan .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-business-employee-benefits #ways-to-structure-the-plan .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* What to check before you choose (K3): the heading column stays in view while the list scrolls past it */
+  .page-business-employee-benefits #what-to-check-before-you-choose .col-lg-5>.sec-head {
+    position: sticky;
+    top: 110px;
+  }
+
+  /* Help panels (P3): the pair is centred and each card is square (it still grows if its text needs more room) */
+  .page-business-employee-benefits #p3 .stack-help {
+    max-width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .page-business-employee-benefits #p3 .stack-help-card {
+    aspect-ratio: 1 / 1;
+  }
+}
+
+/* ---------- business/group-health-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-business-group-health-insurance .sig-journey.sig-stage {
+    padding: 2rem 1.5rem;
+  }
+
+  .page-business-group-health-insurance .journey-track {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .page-business-group-health-insurance .journey-stop::before {
+    display: none;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-business-group-health-insurance .journey-track {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding-top: 3.5rem;
+    gap: 1.25rem;
+  }
+
+  .page-business-group-health-insurance .journey-track::before {
+    content: "";
+    position: absolute;
+    left: 12.5%;
+    right: 12.5%;
+    top: 28px;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-business-group-health-insurance .journey-stop {
+    padding-left: 0;
+  }
+
+  .page-business-group-health-insurance .journey-node {
+    left: 50%;
+    top: -3.5rem;
+    width: 56px;
+    height: 56px;
+    font-size: 1.4rem;
+    translate: -50% 0;
+  }
+}
+
+/* ---------- business/group-personal-accident-insurance.html ---------- */
+@media (min-width: 768px) {
+
+  /* Key clauses (T4): a wider label column so the longest names keep their padding, and tiles that fill it so all six line up */
+  .page-business-group-personal-accident-insurance #clauses-that-shape-a-group-accident-policy .stack-row {
+    grid-template-columns: 195px 1fr auto;
+  }
+
+  .page-business-group-personal-accident-insurance #clauses-that-shape-a-group-accident-policy .stack-row .plan-badge {
+    justify-self: stretch;
+  }
+
+  .page-business-group-personal-accident-insurance .scope-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem;
+  }
+
+  .page-business-group-personal-accident-insurance .scope-cols::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 2.5rem;
+    bottom: 2.5rem;
+    border-left: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-business-group-personal-accident-insurance .scope-cols::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 14px;
+    height: 14px;
+    translate: -50% -50%;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 4px solid var(--primary);
+    box-shadow: 0 0 0 4px rgba(var(--primary-rgb), 0.14);
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* Options for the benefit (C5): heading and tab bar centred on desktop, the tab bar under the heading (same as the motor cover tabs) */
+  .page-business-group-personal-accident-insurance #ways-to-build-the-benefit .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-business-group-personal-accident-insurance #ways-to-build-the-benefit .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- business/group-term-life-insurance.html ---------- */
+@media (min-width: 992px) {
+
+  /* Types of groups (C5): heading and tab bar centred on desktop, the tab bar under the heading (same as the motor cover tabs) */
+  .page-business-group-term-life-insurance #types-of-group-term-life .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-business-group-term-life-insurance #types-of-group-term-life .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- business/employees-compensation-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-business-employees-compensation-insurance .sig-duty.sig-stage {
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-business-employees-compensation-insurance .duty-flow {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3rem;
+  }
+
+  .page-business-employees-compensation-insurance .duty-stage:not(:last-child)::before {
+    left: 100%;
+    top: 48px;
+    width: 3rem;
+    height: 0;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-business-employees-compensation-insurance .duty-stage:not(:last-child)::after {
+    left: calc(100% + 1.5rem);
+    top: 48px;
+  }
+}
+
+@media (min-width: 768px) {
+
+  /* Options and extensions (T4): a wider label column so the longest labels keep their padding, and tiles that fill it so all six line up */
+  .page-business-employees-compensation-insurance #parts-of-the-policy-one-by-one .stack-row {
+    grid-template-columns: 195px 1fr auto;
+  }
+
+  .page-business-employees-compensation-insurance #parts-of-the-policy-one-by-one .stack-row .plan-badge {
+    justify-self: stretch;
+  }
+
+  /* Help panels (P3): two upright cards side by side, buttons pinned to the bottom so they line up */
+  .page-business-employees-compensation-insurance #p3 .stack-help {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .page-business-employees-compensation-insurance #p3 .stack-help-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .page-business-employees-compensation-insurance #p3 .stack-help-card .btn-row {
+    margin-left: 0;
+    margin-top: auto;
+    flex-wrap: wrap;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* Help panels (P3): the pair is centred and each card is square (it still grows if its text needs more room) */
+  .page-business-employees-compensation-insurance #p3 .stack-help {
+    max-width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .page-business-employees-compensation-insurance #p3 .stack-help-card {
+    aspect-ratio: 1 / 1;
+  }
+}
+
+/* ---------- business/fire-and-property-insurance.html ---------- */
+@media (min-width: 992px) {
+
+  /* How we help (C5): heading and tab bar centred on desktop */
+  .page-business-fire-and-property-insurance #how-we-help-with-property-cover .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-business-fire-and-property-insurance #how-we-help-with-property-cover .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- business/sme-package-insurance.html ---------- */
+@media (min-width: 768px) {
+
+  /* Shop cards: two per row */
+  .page-business-sme-package-insurance .shop-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Help panels (P3): two upright cards side by side, buttons pinned to the bottom so they line up */
+  .page-business-sme-package-insurance #p3 .stack-help {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .page-business-sme-package-insurance #p3 .stack-help-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .page-business-sme-package-insurance #p3 .stack-help-card .btn-row {
+    margin-left: 0;
+    margin-top: auto;
+    flex-wrap: wrap;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* Key sections and clauses (C5): heading and tab bar centred on desktop, the tab bar under the heading (same as the motor cover tabs) */
+  .page-business-sme-package-insurance #clauses-and-extensions-to-understand .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-business-sme-package-insurance #clauses-and-extensions-to-understand .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* What to check (K3): the heading column stays in view while the list scrolls past it (same as Claims and renewal) */
+  .page-business-sme-package-insurance #package-checks .col-lg-5>.sec-head {
+    position: sticky;
+    top: 110px;
+  }
+
+  /* Help panels (P3): the pair is centred and each card is square (it still grows if its text needs more room) */
+  .page-business-sme-package-insurance #p3 .stack-help {
+    max-width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .page-business-sme-package-insurance #p3 .stack-help-card {
+    aspect-ratio: 1 / 1;
+  }
+}
+
+@media (min-width: 1200px) {
+
+  /* Shop cards: three per row; the seventh card sits centred on its own row */
+  .page-business-sme-package-insurance .shop-cards {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .page-business-sme-package-insurance .shop-card {
+    grid-column: span 2;
+  }
+
+  .page-business-sme-package-insurance .shop-card:last-child:nth-child(3n + 1) {
+    grid-column: 3 / span 2;
+  }
+}
+
+/* ---------- business/engineering-insurance.html ---------- */
+@media (min-width: 768px) {
+
+  /* Project cards: two phases per row; policies and project types three per row */
+  .page-business-engineering-insurance .eng-phases {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page-business-engineering-insurance .eng-policies,
+  .page-business-engineering-insurance .eng-types {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px) {
+
+  /* All five phases in one row, read left to right like the project itself */
+  .page-business-engineering-insurance .eng-phases {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+/* ---------- business/marine-cargo-insurance.html ---------- */
+@media (min-width: 1200px) {
+  .page-business-marine-cargo-insurance .sig-shipment {
+    padding-inline: 1.5rem;
+  }
+
+  .page-business-marine-cargo-insurance .sj-route {
+    max-width: none;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .page-business-marine-cargo-insurance .sj-leg {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    justify-items: center;
+    text-align: center;
+    gap: 1.25rem;
+  }
+
+  .page-business-marine-cargo-insurance .sj-leg:not(:last-child)::before {
+    left: calc(50% + 36px);
+    top: 27px;
+    bottom: auto;
+    width: calc(100% + 1rem - 72px);
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-business-marine-cargo-insurance .sj-body {
+    width: 100%;
+    align-self: stretch;
+    padding: 1.25rem 1.1rem;
+    text-align: left;
+  }
+}
+
+@media (min-width: 768px) {
+
+  /* Clauses and add-ons (T4): a label column wide enough for "Named events" with its icon, and tiles that fill it so all five line up */
+  .page-business-marine-cargo-insurance #clauses-and-extensions-to-know .stack-row {
+    grid-template-columns: 190px 1fr auto;
+  }
+
+  .page-business-marine-cargo-insurance #clauses-and-extensions-to-know .stack-row .plan-badge {
+    justify-self: stretch;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* Ways to buy cover (C5): heading and tab bar centred on desktop */
+  .page-business-marine-cargo-insurance #ways-to-buy-marine-cargo-cover .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-business-marine-cargo-insurance #ways-to-buy-marine-cargo-cover .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- business/liability-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-business-liability-insurance .sig-claim-sources .board {
+    position: relative;
+    display: block;
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .board::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .board::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    border-left: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .board>.node {
+    display: block;
+    position: absolute;
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .node--n {
+    top: -11px;
+    left: calc(50% - 11px);
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .node--s {
+    bottom: -11px;
+    left: calc(50% - 11px);
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .node--w {
+    left: -11px;
+    top: calc(50% - 11px);
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .node--e {
+    right: -11px;
+    top: calc(50% - 11px);
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .quads {
+    position: relative;
+    z-index: 1;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 1fr;
+    gap: 2.25rem;
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .quad::before,
+  .page-business-liability-insurance .sig-claim-sources .quad::after {
+    content: none;
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .quad:nth-child(odd) {
+    padding-right: 4.75rem;
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .quad:nth-child(even) {
+    padding-left: 4.75rem;
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .hub {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    z-index: 2;
+    width: 136px;
+    height: 136px;
+    padding: 0.75rem;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.35rem;
+    text-align: center;
+    border-radius: 50%;
+    box-shadow: 0 0 0 10px rgba(var(--primary-rgb), 0.14), 0 26px 50px -14px rgba(var(--primary-rgb), 0.7);
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .hub-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .hub-text strong {
+    font-size: var(--fs-sm);
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .hub-text span {
+    display: none;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-business-liability-insurance .sig-claim-sources .hub {
+    width: 152px;
+    height: 152px;
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .hub-text strong {
+    font-size: var(--fs-base);
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .quad {
+    padding-top: 1.75rem;
+    padding-bottom: 1.75rem;
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .quad:nth-child(odd) {
+    padding-right: 5.25rem;
+  }
+
+  .page-business-liability-insurance .sig-claim-sources .quad:nth-child(even) {
+    padding-left: 5.25rem;
+  }
+}
+
+/* ---------- business/professional-indemnity-insurance.html ---------- */
+@media (min-width: 768px) {
+
+  /* Advice to claim cards: steps two per row; dates three per row; the two terms side by side */
+  .page-business-professional-indemnity-insurance .pi-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page-business-professional-indemnity-insurance .pi-dates {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .page-business-professional-indemnity-insurance .pi-terms {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px) {
+
+  /* All five steps in one row, read left to right like the claim itself */
+  .page-business-professional-indemnity-insurance .pi-steps {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* Key clauses (C5): heading and tab bar centred on desktop, the tab bar under the heading (same as the motor cover tabs) */
+  .page-business-professional-indemnity-insurance #four-clauses-worth-understanding .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-business-professional-indemnity-insurance #four-clauses-worth-understanding .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- business/cyber-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-business-cyber-insurance .sig-incident-seq .board {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas: "seq seq" "first third";
+    align-items: start;
+  }
+
+  .page-business-cyber-insurance .sig-incident-seq .seq {
+    grid-area: seq;
+    padding: 2rem 2.25rem;
+  }
+
+  .page-business-cyber-insurance .sig-incident-seq .costs--first {
+    grid-area: first;
+  }
+
+  .page-business-cyber-insurance .sig-incident-seq .costs--third {
+    grid-area: third;
+  }
+
+  .page-business-cyber-insurance .sig-incident-seq .costs::before {
+    left: 50%;
+  }
+
+  .page-business-cyber-insurance .sig-incident-seq .costs::after {
+    left: calc(50% - 8px);
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-business-cyber-insurance .sig-incident-seq .board {
+    grid-template-columns: 1fr 1.25fr 1fr;
+    grid-template-areas: "first seq third";
+    gap: 0 3rem;
+  }
+
+  .page-business-cyber-insurance .sig-incident-seq .seq {
+    padding: 2rem 1.75rem;
+  }
+
+  .page-business-cyber-insurance .sig-incident-seq .costs::before {
+    top: calc(1.4rem + 21px);
+    bottom: auto;
+    width: 3rem;
+    height: 0;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-business-cyber-insurance .sig-incident-seq .costs::after {
+    top: calc(1.4rem + 11px);
+    width: 14px;
+    height: 14px;
+  }
+
+  .page-business-cyber-insurance .sig-incident-seq .costs--first::before {
+    left: 100%;
+    right: auto;
+  }
+
+  .page-business-cyber-insurance .sig-incident-seq .costs--first::after {
+    left: auto;
+    right: -11px;
+  }
+
+  .page-business-cyber-insurance .sig-incident-seq .costs--third::before {
+    left: auto;
+    right: 100%;
+  }
+
+  .page-business-cyber-insurance .sig-incident-seq .costs--third::after {
+    left: -11px;
+    right: auto;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* How we help (C5): heading and tab bar centred on desktop */
+  .page-business-cyber-insurance #how-we-help-at-each-stage .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-business-cyber-insurance #how-we-help-at-each-stage .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- business/trade-credit-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-business-trade-credit-insurance .sig-invoice-ledger .ledger-rows {
+    padding-left: 2.6rem;
+    gap: 1.25rem;
+  }
+
+  .page-business-trade-credit-insurance .sig-invoice-ledger .ledger-row {
+    grid-template-columns: 2.4rem 48px 1fr 210px;
+    gap: 0.5rem 1.1rem;
+    align-items: center;
+    padding: 1.25rem 1.6rem 1.25rem 1.4rem;
+  }
+
+  .page-business-trade-credit-insurance .sig-invoice-ledger .ledger-row::before {
+    left: calc(-2.6rem + 5px);
+    top: calc(50% - 8px);
+  }
+
+  .page-business-trade-credit-insurance .sig-invoice-ledger .ledger-row:not(:last-child)::after {
+    left: calc(-2.6rem + 12px);
+    top: calc(50% + 8px);
+    bottom: auto;
+    height: calc(100% + 1.25rem);
+  }
+
+  .page-business-trade-credit-insurance .sig-invoice-ledger .ledger-no {
+    grid-row: auto;
+    padding-top: 0;
+  }
+
+  .page-business-trade-credit-insurance .sig-invoice-ledger .ledger-icon {
+    display: grid;
+    width: 48px;
+    height: 48px;
+  }
+
+  .page-business-trade-credit-insurance .sig-invoice-ledger .ledger-chip {
+    grid-column: auto;
+    justify-self: end;
+  }
+}
+
+/* ---------- business/surety-bond-insurance.html ---------- */
+@media (min-width: 992px) {
+  .page-business-surety-bond-insurance .sig-three-party .strip {
+    grid-template-columns: 1fr auto 1fr auto 1fr;
+    align-items: stretch;
+  }
+
+  .page-business-surety-bond-insurance .sig-three-party .link {
+    justify-content: center;
+    gap: 0;
+    min-width: 132px;
+    min-height: 0;
+    padding: 0 0.4rem;
+    text-align: center;
+  }
+
+  .page-business-surety-bond-insurance .sig-three-party .link::before {
+    left: -1px;
+    right: -1px;
+    top: 50%;
+    bottom: auto;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-business-surety-bond-insurance .sig-three-party .link i {
+    transform: none;
+    width: 44px;
+    height: 44px;
+    font-size: 1.2rem;
+  }
+
+  .page-business-surety-bond-insurance .sig-three-party .link .sig-badge {
+    position: absolute;
+    left: 50%;
+    top: calc(50% + 36px);
+    transform: translateX(-50%);
+    white-space: nowrap;
+  }
+
+  .page-business-surety-bond-insurance .sig-three-party .indemnity {
+    grid-column: 1 / -1;
+    justify-content: center;
+  }
+}
+
+@media (min-width: 768px) {
+
+  /* Types of cover (T4): the bond tiles fill the label column so all five line up */
+  .page-business-surety-bond-insurance #types-of-surety-bond .stack-row .plan-badge {
+    justify-self: stretch;
+  }
+}
+
+/* ---------- business/commercial-vehicle-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-business-commercial-vehicle-insurance .fleet-cols {
+    grid-template-columns: 1.2fr 1fr;
+    gap: 2rem;
+  }
+}
+
+/* ---------- business/passenger-carrying-vehicle-insurance.html ---------- */
+@media (min-width: 768px) {
+  .page-business-passenger-carrying-vehicle-insurance .cls-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-business-passenger-carrying-vehicle-insurance .cls-strip {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+
+  /* How we help (C2): five matching cards; on two columns the last card spans the row so no slot is left empty */
+  .page-business-passenger-carrying-vehicle-insurance #how-we-help-with-passenger-vehicle-cover .bento-card:last-child {
+    grid-column: span 2;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* Add-ons and key clauses (C5): heading and tab bar centred on desktop, the tab bar under the heading (same as the motor cover tabs) */
+  .page-business-passenger-carrying-vehicle-insurance #add-ons-and-clauses-worth-knowing .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-business-passenger-carrying-vehicle-insurance #add-ons-and-clauses-worth-knowing .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* What to check (K3): the heading column stays in view while the list scrolls past it (same as Claims and renewal) */
+  .page-business-passenger-carrying-vehicle-insurance #passenger-checks .col-lg-5>.sec-head {
+    position: sticky;
+    top: 110px;
+  }
+
+  /* How we help (C2): three cards on the first row and two wider ones on the second, so both rows are full */
+  .page-business-passenger-carrying-vehicle-insurance #how-we-help-with-passenger-vehicle-cover .bento {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .page-business-passenger-carrying-vehicle-insurance #how-we-help-with-passenger-vehicle-cover .bento-card {
+    grid-column: span 2;
+  }
+
+  .page-business-passenger-carrying-vehicle-insurance #how-we-help-with-passenger-vehicle-cover .bento-card:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+}
+
+/* ---------- business/goods-carrying-vehicle-insurance.html ---------- */
+@media (min-width: 992px) {
+  .page-business-goods-carrying-vehicle-insurance .sp-sides {
+    grid-template-columns: 1fr 104px 1fr;
+    align-items: stretch;
+  }
+
+  .page-business-goods-carrying-vehicle-insurance .sp-join {
+    height: auto;
+  }
+
+  .page-business-goods-carrying-vehicle-insurance .sp-join::before {
+    left: 0;
+    right: 0;
+    top: 50%;
+    bottom: auto;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-business-goods-carrying-vehicle-insurance .sp-ex-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- claims/index.html ---------- */
+@media (min-width: 992px) {
+
+  /* Documents by claim type (C5): heading and tab bar centred on desktop, the tab bar under the heading (same as the motor cover tabs) */
+  .page-claims-index #documents-commonly-needed-by-type-of-claim .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-claims-index #documents-commonly-needed-by-type-of-claim .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-claims-index .sig-claim-path {
+    padding: 2.75rem 1.75rem;
+  }
+
+  .page-claims-index .cpath-track {
+    max-width: none;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 0.7rem;
+  }
+
+  .page-claims-index .cpath-track::before {
+    left: 7%;
+    right: 7%;
+    top: 23px;
+    bottom: auto;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-claims-index .cpath-step {
+    padding: 4.25rem 0 0;
+  }
+
+  .page-claims-index .cpath-marker {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .page-claims-index .cpath-card {
+    padding: 1rem 0.85rem;
+  }
+
+  .page-claims-index .cpath-card::before {
+    left: 50%;
+    top: -20px;
+    width: 0;
+    height: 20px;
+    border-top: 0;
+    border-left: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-claims-index .cpath-card h3 {
+    font-size: 1rem;
+  }
+
+  .page-claims-index .cpath-card p {
+    font-size: var(--fs-xs);
+  }
+
+  .page-claims-index .cpath-who {
+    padding: 0.25rem 0.6rem;
+    font-size: 0.75rem;
+  }
+}
+
+/* ---------- claims/claim-support.html ---------- */
+@media (min-width: 1200px) {
+  .page-claims-claim-support .sig-who-does-what {
+    padding: 2.75rem 2rem;
+  }
+
+  .page-claims-claim-support .wdw-head {
+    display: grid;
+    grid-template-columns: 190px repeat(4, minmax(0, 1fr));
+    column-gap: 1.75rem;
+    padding: 0 1.25rem;
+    margin-bottom: -0.25rem;
+  }
+
+  .page-claims-claim-support .wdw-head .sig-badge {
+    justify-self: center;
+    font-size: var(--fs-sm);
+  }
+
+  .page-claims-claim-support .wdw-lane {
+    grid-template-columns: 190px minmax(0, 1fr);
+    column-gap: 1.75rem;
+    align-items: stretch;
+    padding: 1.25rem;
+  }
+
+  .page-claims-claim-support .wdw-actor {
+    align-self: center;
+  }
+
+  .page-claims-claim-support .wdw-cells {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.75rem;
+    padding-left: 0;
+  }
+
+  .page-claims-claim-support .wdw-cells::before {
+    display: none;
+  }
+
+  .page-claims-claim-support .wdw-phase {
+    display: none;
+  }
+
+  .page-claims-claim-support .wdw-cell {
+    padding: 1rem;
+  }
+
+  .page-claims-claim-support .wdw-cell.sig-card--blue {
+    padding: 1rem;
+  }
+
+  .page-claims-claim-support .wdw-cell::before {
+    left: calc(100% - 7px);
+    top: calc(1.45rem - 7px);
+    width: 14px;
+    height: 14px;
+    border-width: 3px;
+    box-shadow: 0 0 0 4px rgba(var(--primary-rgb), 0.14);
+  }
+
+  .page-claims-claim-support .wdw-cell::after {
+    content: "";
+    position: absolute;
+    left: 100%;
+    top: 1.45rem;
+    width: 1.75rem;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-claims-claim-support .wdw-cell:last-child::before,
+  .page-claims-claim-support .wdw-cell:last-child::after {
+    display: none;
+  }
+}
+
+/* ---------- claims/health-claims.html ---------- */
+@media (min-width: 768px) {
+
+  /* Why a payment may be lower (T4): a wider label column so the longest names keep their padding, and tiles that fill it so all five line up */
+  .page-claims-health-claims #why-a-payment-may-be-lower-than-the-hospital-bill .stack-row {
+    grid-template-columns: 195px 1fr auto;
+  }
+
+  .page-claims-health-claims #why-a-payment-may-be-lower-than-the-hospital-bill .stack-row .plan-badge {
+    justify-self: stretch;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* Admission types (C5): heading and tab bar centred on desktop, the tab bar under the heading (same as the motor cover tabs) */
+  .page-claims-health-claims #what-to-do-for-planned-emergency-and-day-care-treatment .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-claims-health-claims #what-to-do-for-planned-emergency-and-day-care-treatment .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-claims-health-claims .sig-claim-lanes {
+    padding: 2.75rem 2rem;
+  }
+
+  .page-claims-health-claims .hcl-lane-head {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+
+  .page-claims-health-claims .hcl-steps {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1.1rem;
+  }
+
+  .page-claims-health-claims .hcl-steps::before {
+    left: 10%;
+    right: 10%;
+    top: 19px;
+    bottom: auto;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-claims-health-claims .hcl-step {
+    padding: 3.6rem 0 0;
+  }
+
+  .page-claims-health-claims .hcl-node {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .page-claims-health-claims .hcl-step-card {
+    padding: 1rem;
+  }
+
+  .page-claims-health-claims .hcl-step-card::before {
+    left: 50%;
+    top: -17px;
+    width: 0;
+    height: 17px;
+    border-top: 0;
+    border-left: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+}
+
+/* ---------- claims/motor-claims.html ---------- */
+@media (min-width: 768px) {
+
+  .page-claims-motor-claims .aspot-strip,
+  .page-claims-motor-claims .aspot-cols {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .page-claims-motor-claims .aspot-col,
+  .page-claims-motor-claims .aspot-col.sig-card {
+    padding: 1.6rem 1.75rem;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* Types of motor claim (C5): heading and tab bar centred on desktop (same as employee benefits) */
+  .page-claims-motor-claims #own-damage-theft-and-third-party-claims .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-claims-motor-claims #own-damage-theft-and-third-party-claims .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- claims/life-claims.html ---------- */
+@media (min-width: 768px) {
+  .page-claims-life-claims .nfold-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+  }
+
+  .page-claims-life-claims .nfold-tab {
+    min-height: 52px;
+    padding: 0.6rem 1rem;
+  }
+
+  .page-claims-life-claims .nfold-head {
+    padding: 1.35rem 1.6rem;
+  }
+
+  .page-claims-life-claims .nfold-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+}
+
+/* ---------- claims/travel-claims.html ---------- */
+@media (min-width: 768px) {
+  .page-claims-travel-claims .ecard-body {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+  }
+
+  .page-claims-travel-claims .ecard-block {
+    padding: 1.5rem 1.35rem;
+  }
+
+  .page-claims-travel-claims .ecard-block:not(:last-child)::before {
+    left: 100%;
+    top: 2.35rem;
+    width: 2rem;
+    height: 0;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-claims-travel-claims .ecard-block:not(:last-child)::after {
+    left: 100%;
+    top: 2.35rem;
+    margin: -8px 0 0 -8px;
+  }
+
+  .page-claims-travel-claims .ecard-top {
+    padding: 1.6rem 1.75rem 1.4rem;
+  }
+}
+
+/* ---------- claims/business-claims.html ---------- */
+@media (min-width: 992px) {
+  .page-claims-business-claims .loss-cols {
+    grid-template-columns: 1.5fr 1.1fr 0.9fr;
+    gap: 1.25rem;
+  }
+
+  .page-claims-business-claims .loss-col,
+  .page-claims-business-claims .loss-col.sig-card--blue {
+    padding: 1.5rem;
+  }
+}
+
+/* ---------- services/index.html ---------- */
+@media (min-width: 768px) {
+
+  /* Service desk: services sit two per row inside each column; an odd last one fills the row */
+  .page-services-index .desk-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page-services-index .desk-links>li:last-child:nth-child(odd) {
+    grid-column: span 2;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* Service desk: the three moments side by side, each with its services in one list */
+  .page-services-index .desk-cols {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .page-services-index .desk-links {
+    grid-template-columns: 1fr;
+  }
+
+  .page-services-index .desk-links>li:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+}
+
+/* ---------- services/policy-support.html ---------- */
+@media (min-width: 768px) {
+  .page-services-policy-support .rqf-cols {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .page-services-policy-support .rqf-col--know {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-services-policy-support .rqf-cols {
+    grid-template-columns: 1.15fr 1fr 0.95fr;
+    gap: 1.5rem;
+  }
+
+  .page-services-policy-support .rqf-col--know {
+    grid-column: auto;
+  }
+}
+
+/* ---------- services/renewals.html ---------- */
+@media (min-width: 992px) {
+  .page-services-renewals .sig-renewal-line {
+    --rnw-gap: 2.5rem;
+  }
+
+  .page-services-renewals .rnw-track {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------- services/insurance-review.html ---------- */
+@media (min-width: 768px) {
+  .page-services-insurance-review .rws-table {
+    display: table;
+    table-layout: fixed;
+    width: calc(100% - 2rem);
+    margin: 0.5rem 1rem 1rem;
+    border-spacing: 0 0.7rem;
+  }
+
+  .page-services-insurance-review .rws-table thead {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip: auto;
+    display: table-header-group;
+  }
+
+  .page-services-insurance-review .rws-table tbody {
+    display: table-row-group;
+    padding: 0;
+  }
+
+  .page-services-insurance-review .rws-table tr {
+    display: table-row;
+    margin: 0;
+    padding: 0;
+    background: none;
+  }
+
+  .page-services-insurance-review .rws-table thead th {
+    padding: 0.5rem 1.4rem 0;
+    font-family: var(--font-heading);
+    font-size: var(--fs-xs);
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--primary);
+    text-align: left;
+  }
+
+  .page-services-insurance-review .rws-table tbody th,
+  .page-services-insurance-review .rws-table td {
+    display: table-cell;
+    padding: 1.25rem 1.4rem;
+    vertical-align: top;
+    background: var(--bg-soft);
+  }
+
+  .page-services-insurance-review .rws-table tbody th {
+    width: 27%;
+    margin: 0;
+    border-radius: calc(var(--radius-lg) - 6px) 0 0 calc(var(--radius-lg) - 6px);
+  }
+
+  .page-services-insurance-review .rws-table tbody th>*,
+  .page-services-insurance-review .rws-table tbody th::before {
+    vertical-align: middle;
+  }
+
+  .page-services-insurance-review .rws-table tbody th::before {
+    display: inline-block;
+    margin-right: 0.7rem;
+  }
+
+  .page-services-insurance-review .rws-table td:last-child {
+    border-radius: 0 calc(var(--radius-lg) - 6px) calc(var(--radius-lg) - 6px) 0;
+  }
+
+  .page-services-insurance-review .rws-table td::before {
+    display: none;
+  }
+}
+
+/* ---------- services/advisor-support.html ---------- */
+@media (min-width: 992px) {
+  .page-services-advisor-support .agd-list {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .page-services-advisor-support .agd-list::before {
+    display: none;
+  }
+
+  .page-services-advisor-support .agd-card:nth-child(-n+3) {
+    grid-column: span 2;
+  }
+
+  .page-services-advisor-support .agd-card:nth-child(n+4) {
+    grid-column: span 3;
+  }
+}
+
+@media (min-width: 992px) {
+
+  /* How an advisor helps (C5): heading and tab bar centred on desktop */
+  .page-services-advisor-support #how-an-advisor-can-help-you .c5-head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .page-services-advisor-support #how-an-advisor-can-help-you .c5-head .sec-head {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ---------- services/risk-management-services.html ---------- */
+@media (min-width: 992px) {
+  .page-services-risk-management-services .rcy-wheel {
+    width: 740px;
+    max-width: 100%;
+    height: 720px;
+    margin: 0 auto;
+  }
+
+  .page-services-risk-management-services .rcy-wheel::before {
+    top: var(--cy);
+    translate: -50% -50%;
+  }
+
+  .page-services-risk-management-services .rcy-ring {
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: var(--cy);
+    width: calc(var(--r) * 2);
+    height: calc(var(--r) * 2);
+    transform: translate(-50%, -50%);
+    border: 2px dashed rgba(var(--primary-rgb), 0.38);
+    border-radius: 50%;
+  }
+
+  .page-services-risk-management-services .rcy-hub {
+    position: absolute;
+    left: 50%;
+    top: var(--cy);
+    transform: translate(-50%, -50%);
+    width: 190px;
+    height: 190px;
+    margin: 0;
+    padding: 1rem;
+    align-content: center;
+    border-radius: 50%;
+    box-shadow: 0 0 0 14px rgba(var(--primary-rgb), 0.12), var(--shadow-lg);
+  }
+
+  .page-services-risk-management-services .rcy-nodes {
+    display: block;
+    position: static;
+  }
+
+  .page-services-risk-management-services .rcy-nodes::before,
+  .page-services-risk-management-services .rcy-node:not(:last-child)::after {
+    display: none;
+  }
+
+  .page-services-risk-management-services .rcy-node {
+    position: absolute;
+    left: 50%;
+    top: var(--cy);
+    width: 224px;
+    transform: translate(-50%, -50%) rotate(var(--a)) translate(var(--r)) rotate(calc(var(--a) * -1));
+  }
+
+  .page-services-risk-management-services .rcy-node:nth-child(1) {
+    --a: -90deg;
+  }
+
+  .page-services-risk-management-services .rcy-node:nth-child(2) {
+    --a: -18deg;
+  }
+
+  .page-services-risk-management-services .rcy-node:nth-child(3) {
+    --a: 54deg;
+  }
+
+  .page-services-risk-management-services .rcy-node:nth-child(4) {
+    --a: 126deg;
+  }
+
+  .page-services-risk-management-services .rcy-node:nth-child(5) {
+    --a: 198deg;
+  }
+
+  .page-services-risk-management-services .rcy-card {
+    grid-template-columns: 1fr;
+    gap: 0.45rem;
+    padding: 1.1rem;
+    box-shadow: var(--shadow-md);
+  }
+
+  .page-services-risk-management-services .rcy-icon {
+    grid-row: auto;
+    width: 44px;
+    height: 44px;
+    font-size: 1.1rem;
+  }
+
+  .page-services-risk-management-services .rcy-no {
+    right: 1.1rem;
+    top: 1rem;
+  }
+
+  .page-services-risk-management-services .rcy-card h3 {
+    align-self: start;
+    padding-right: 0;
+    font-size: 1.15rem;
+  }
+
+  .page-services-risk-management-services .rcy-card p {
+    grid-column: 1;
+  }
+
+  .page-services-risk-management-services .rcy-arrow {
+    position: absolute;
+    left: 50%;
+    top: var(--cy);
+    z-index: 1;
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 3px solid rgba(var(--primary-rgb), 1);
+    box-shadow: 0 0 0 6px rgba(var(--primary-rgb), 0.14);
+    color: rgba(var(--primary-rgb), 1);
+    font-size: 0.65rem;
+    transform: translate(-50%, -50%) rotate(var(--a)) translate(var(--r)) rotate(90deg);
+  }
+
+  .page-services-risk-management-services .rcy-arrow:nth-of-type(1) {
+    --a: -58deg;
+  }
+
+  .page-services-risk-management-services .rcy-arrow:nth-of-type(2) {
+    --a: 12deg;
+  }
+
+  .page-services-risk-management-services .rcy-arrow:nth-of-type(3) {
+    --a: 90deg;
+  }
+
+  .page-services-risk-management-services .rcy-arrow:nth-of-type(4) {
+    --a: 168deg;
+  }
+
+  .page-services-risk-management-services .rcy-arrow:nth-of-type(5) {
+    --a: 238deg;
+  }
+}
+
+/* ---------- services/claims-consultancy.html ---------- */
+@media (min-width: 768px) {
+  .page-services-claims-consultancy .ens-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .page-services-claims-consultancy .ens-strip::before {
+    display: none;
+  }
+
+  .page-services-claims-consultancy .ens-seg:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-services-claims-consultancy .sig-engagement-strip {
+    --ens-cgap: 1.25rem;
+  }
+
+  .page-services-claims-consultancy .ens-strip {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .page-services-claims-consultancy .ens-seg:last-child {
+    grid-column: auto;
+  }
+}
+
+/* ---------- resources/index.html ---------- */
+@media (min-width: 768px) {
+  .page-resources-index .lp-tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .page-resources-index .lp-route {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    padding-top: 2.5rem;
+  }
+
+  .page-resources-index .lp-route::before {
+    left: 0;
+    right: 0;
+    top: 10px;
+    bottom: auto;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-resources-index .lp-stop {
+    margin-left: 0;
+  }
+
+  .page-resources-index .lp-node {
+    left: 1.5rem;
+    top: -2.5rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-resources-index .lp-tabs {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .page-resources-index .lp-tab {
+    flex-direction: column;
+    align-items: flex-start;
+    height: 100%;
+  }
+}
+
+/* ---------- resources/insurance-guides.html ---------- */
+@media (min-width: 768px) {
+  .page-resources-insurance-guides .gs-shelf {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-resources-insurance-guides .gs-stepper {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+
+  .page-resources-insurance-guides .gs-step {
+    display: block;
+  }
+
+  .page-resources-insurance-guides .gs-step-n {
+    display: block;
+    margin-bottom: 0.75rem;
+  }
+
+  .page-resources-insurance-guides .gs-shelf {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ---------- resources/articles.html ---------- */
+@media (min-width: 992px) {
+  .page-resources-articles .sp-card {
+    grid-template-columns: 1.35fr 1fr;
+    gap: 3.5rem;
+    align-items: center;
+  }
+
+  .page-resources-articles .sp-sheet::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 100%;
+    width: 3.5rem;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-resources-articles .sp-sheet::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: calc(100% + 17px);
+    width: 22px;
+    height: 22px;
+    margin-top: -11px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 5px solid var(--primary);
+    box-shadow: 0 0 0 6px rgba(var(--primary-rgb), 0.14);
+  }
+}
+
+/* ---------- resources/faq.html ---------- */
+@media (min-width: 768px) {
+  .page-resources-faq .tp-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+/* ---------- resources/policyholder-rights.html ---------- */
+@media (min-width: 768px) {
+
+  /* Rights list: the moment on the left, its rights on the right, with small column headings above */
+  .page-resources-policyholder-rights .rights-cols {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 1.5rem;
+    margin-bottom: 0.75rem;
+    padding-inline: calc(clamp(1.1rem, 0.9rem + 1vw, 1.5rem) + 1px);
+    font-family: var(--font-heading);
+    font-size: var(--fs-xs);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .page-resources-policyholder-rights .rights-row {
+    grid-template-columns: 250px 1fr;
+    align-items: center;
+    gap: 1.5rem;
+  }
+}
+
+@media (min-width: 992px) {
+
+  .page-resources-policyholder-rights .rights-cols,
+  .page-resources-policyholder-rights .rights-row {
+    grid-template-columns: 290px 1fr;
+  }
+}
+
+/* ---------- resources/fraud-awareness.html ---------- */
+@media (min-width: 992px) {
+  .page-resources-fraud-awareness .rf-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+/* ---------- company/about.html ---------- */
+@media (min-width: 992px) {
+  .page-company-about .sig-story {
+    --story-gap: 3.5rem;
+  }
+
+  .page-company-about .story-chapters {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+  }
+
+  .page-company-about .story-chapter::after {
+    left: 100%;
+    top: calc(2rem + 28px);
+    width: var(--story-gap);
+    height: 0;
+    border-left: 0;
+    border-top: 2px dashed rgba(var(--primary-rgb), 0.38);
+  }
+
+  .page-company-about .story-chapter::before {
+    left: calc(100% + var(--story-gap) / 2);
+    top: calc(2rem + 28px);
+  }
+
+  .page-company-about .story-note {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+/* ---------- company/why-us.html ---------- */
+@media (min-width: 992px) {
+  .page-company-why-us .sig-routes {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+@media (min-width: 992px) {
+  @supports (grid-template-rows: subgrid) {
+    .page-company-why-us .sig-routes {
+      row-gap: 0;
+    }
+
+    .page-company-why-us .route-col {
+      grid-row: span 7;
+      display: grid;
+      grid-template-rows: subgrid;
+      row-gap: 0;
+    }
+
+    .page-company-why-us .route-rows {
+      grid-row: span 6;
+      display: grid;
+      grid-template-rows: subgrid;
+      gap: 1.1rem;
+      margin-top: 0;
+    }
+
+    .page-company-why-us .route-head {
+      margin-bottom: 1.1rem;
+    }
+  }
+}
+
+/* ---------- company/how-we-are-paid.html ---------- */
+@media (min-width: 992px) {
+  .page-company-how-we-are-paid .sig-money-flow {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+  }
+
+  .page-company-how-we-are-paid .mf-customer {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .page-company-how-we-are-paid .mf-premium {
+    grid-column: 2;
+    grid-row: 1;
+    justify-content: center;
+    padding: 0 1.25rem;
+  }
+
+  .page-company-how-we-are-paid .mf-insurer {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .page-company-how-we-are-paid .mf-fee {
+    grid-column: 1;
+    grid-row: 2;
+    padding: 0;
+  }
+
+  .page-company-how-we-are-paid .mf-legend {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: center;
+    margin: 0 1.25rem;
+  }
+
+  .page-company-how-we-are-paid .mf-remuneration {
+    grid-column: 3;
+    grid-row: 2;
+    padding: 0;
+  }
+
+  .page-company-how-we-are-paid .mf-broker {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    text-align: left;
+  }
+
+  .page-company-how-we-are-paid .mf-broker .mf-icon {
+    margin: 0;
+    flex: none;
+  }
+
+  .page-company-how-we-are-paid .mf-broker p {
+    max-width: 60ch;
+  }
+
+  .page-company-how-we-are-paid .mf-premium .mf-line {
+    align-self: stretch;
+    width: auto;
+    height: 2px;
+    margin-top: 0.9rem;
+  }
+
+  .page-company-how-we-are-paid .mf-premium .mf-line::before {
+    left: 0;
+    top: 50%;
+    margin: -6px 0 0 -6px;
+    transform: none;
+  }
+
+  .page-company-how-we-are-paid .mf-premium .mf-line::after {
+    left: auto;
+    right: -1px;
+    bottom: auto;
+    top: 50%;
+    margin: -7px 0 0;
+    border: 7px solid transparent;
+    border-left: 11px solid var(--primary);
+    border-right: 0;
+  }
+
+  .page-company-how-we-are-paid .mf-remuneration,
+  .page-company-how-we-are-paid .mf-fee {
+    justify-content: flex-start;
+  }
+
+  .page-company-how-we-are-paid .mf-remuneration {
+    padding-top: 1.25rem;
+  }
+
+  .page-company-how-we-are-paid .mf-fee {
+    padding-top: 1.25rem;
+  }
+
+  .page-company-how-we-are-paid .mf-remuneration .mf-line,
+  .page-company-how-we-are-paid .mf-fee .mf-line {
+    flex: 1;
+    min-height: 42px;
+    height: auto;
+  }
+
+  .page-company-how-we-are-paid .mf-fee .mf-line {
+    display: block;
+  }
+}
+
+/* ---------- company/partners.html ---------- */
+@media (min-width: 992px) {
+  .page-company-partners .sig-roles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: auto 11rem auto;
+    gap: 0 1.5rem;
+  }
+
+  .page-company-partners .tri-lines {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    color: var(--primary);
+    z-index: 0;
+  }
+
+  .page-company-partners .tri-lines line {
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-dasharray: 8 8;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+    opacity: 0.45;
+  }
+
+  .page-company-partners .tri-insurer {
+    grid-column: 2;
+    grid-row: 1;
+    min-height: 15rem;
+  }
+
+  .page-company-partners .tri-broker {
+    grid-column: 1;
+    grid-row: 3;
+    min-height: 15rem;
+  }
+
+  .page-company-partners .tri-customer {
+    grid-column: 3;
+    grid-row: 3;
+    min-height: 15rem;
+  }
+
+  .page-company-partners .tri-edge {
+    position: absolute;
+    width: min(16rem, 24%);
+    flex-direction: column;
+    gap: 0.25rem;
+    border-radius: 14px;
+    transform: translate(-50%, -50%);
+  }
+
+  .page-company-partners .tri-edge::before,
+  .page-company-partners .tri-edge:not(:last-child)::after {
+    display: none;
+  }
+
+  .page-company-partners .tri-edge i {
+    transform: none;
+  }
+
+  .page-company-partners .tri-edge--left {
+    left: 33.3%;
+    top: 50%;
+  }
+
+  .page-company-partners .tri-edge--right {
+    left: 66.7%;
+    top: 50%;
+  }
+
+  .page-company-partners .tri-edge--bottom {
+    left: 50%;
+    top: 80%;
+  }
+}
+
+/* ---------- company/careers.html ---------- */
+@media (min-width: 992px) {
+
+  /* Closing call to action: photo on the left, words and buttons on the right */
+  .page-company-careers .join-cta {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: 2.5rem;
+  }
+
+  .page-company-careers .join-copy {
+    padding: 1rem 1.5rem 1rem 0;
+  }
+}
+
+/* ---------- company/contact.html ---------- */
+@media (max-width: 575.98px) {
+  .map-box--embed {
+    min-height: 0;
+  }
+
+  .map-box--embed .map-frame {
+    height: 280px;
+    min-height: 280px;
+  }
+}
+
+@media (min-width: 576px) {
+  .page-company-contact .sig-reach {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .page-company-contact .sig-reach {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .page-company-contact .reach-tile {
+    padding: 1.9rem 1.6rem 1.6rem;
+  }
+}
+
+/* ---------- legal/regulatory-disclosures.html ---------- */
+@media (min-width: 768px) {
+  .page-legal-regulatory-disclosures .lic-head {
+    gap: 1.25rem;
+    padding: 1.75rem 2rem;
+  }
+
+  .page-legal-regulatory-disclosures .lic-body {
+    padding: 1.75rem 2rem 1rem;
+  }
+
+  .page-legal-regulatory-disclosures .lic-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem;
+  }
+
+  .page-legal-regulatory-disclosures .lic-field--wide {
+    grid-column: 1 / -1;
+  }
+
+  .page-legal-regulatory-disclosures .lic-foot {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 2rem 1.75rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-legal-regulatory-disclosures .lic-seal {
+    width: 68px;
+    height: 68px;
+    font-size: 2rem;
+  }
+
+  .page-legal-regulatory-disclosures .lic-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .res-article-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .res-filter-bar {
+    grid-template-columns: minmax(260px, 340px) 1fr;
+    justify-items: stretch;
+    align-items: center;
+  }
+
+  .res-filter-bar .chip-row {
+    justify-content: flex-end;
+  }
+
+  .res-article-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
